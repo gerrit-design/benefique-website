@@ -11,12 +11,17 @@ import RadiologyIntelligencePack from './components/RadiologyIntelligencePack';
 import { IntelligenceLayerSection, IntelligenceLayerDiagram, BeyondDashboardsSection, ExamJourneySection, DecisionToActionSection } from './components/ConnectedIntelligence';
 import { homeHero, caseSection, foundationSection, homeFaqs, radiologyOpening, intelligencePageCopy, aboutIntelligenceSection, decisionSection, journeySection } from './data/connected-intelligence';
 import { trackFormSubmit, trackFormStart, trackEvent, trackOnce, attributionParams, newSubmissionId, useAnalyticsRoute } from './analytics';
-import BOOKING_DATA from './booking-slots.json';
 import { radiologyHero, radiologyServices, radiologyClusters, radiologyFaqs, radiologyPackPromo, radiologyProof } from './data/radiology';
 import { industries as industriesData } from './data/industries';
 import { intelligenceMethods, intelligenceIntro } from './data/intelligence';
 import { locations as locationsData } from './data/locations';
+import { useLeadSubmit, Turnstile, WorkEmailField } from './components/LeadKit';
+import { FounderCard, ComparisonTable, DataSecurityBlock, OutcomeProof } from './components/TrustBlocks';
+import { Services, FractionalCfoPage, Testimonials, Contact, Apply, ThankYou, FIELD, SELECT } from './MarketingPages';
+import { CENTER_OPTIONS, ORG_TYPES } from './data/lead-options';
+import { CALL_PHRASE, realTimeCopy, founder } from './data/site-copy';
 import {
+  ATTEST_FAQ,
   AUDIENCE_ONE_LINE,
   AUDIENCE_FAQ_ANSWER,
   REVENUE_BAND,
@@ -29,68 +34,6 @@ import {
 // BENEFIQUE WEBSITE - Davie Design Style
 // Built: 2026-01-28 | Restyled: 2026-01-29
 // ============================================================
-
-// ------------------------------------------------------------
-// Formspree AJAX submit hook
-// Formspree ignores the `_next` field on its free plan and force-
-// redirects standard form POSTs to its own logo'd /thanks page,
-// which kills the /thank-you slot-picker funnel. Submitting via
-// fetch (Accept: application/json) lets us keep the user on-site
-// and navigate to our own /thank-you page ourselves.
-// ------------------------------------------------------------
-function useFormspreeAjax(endpoint, formId, nextPath, extra = {}) {
-  const navigate = useNavigate();
-  const [submitting, setSubmitting] = React.useState(false);
-  const [error, setError] = React.useState(null);
-  // GA: form_start once per form per page view; one form_submit per attempt.
-  const started = React.useRef(false);
-  const inFlight = React.useRef(false);
-
-  const onFocus = () => {
-    if (started.current) return;
-    started.current = true;
-    trackFormStart(formId, extra);
-  };
-
-  const onSubmit = async (e) => {
-    e.preventDefault();
-    if (inFlight.current) return;
-    inFlight.current = true;
-    const form = e.currentTarget;
-    const submissionId = newSubmissionId();
-    trackFormSubmit(formId, { ...extra, submission_id: submissionId })();
-    setSubmitting(true);
-    setError(null);
-    try {
-      const resp = await fetch(endpoint, {
-        method: 'POST',
-        body: new FormData(form),
-        headers: { Accept: 'application/json' },
-      });
-      if (!resp.ok) throw new Error('Formspree returned ' + resp.status);
-      // Fired here, on Formspree's 200, not on /thank-you mount: a reload,
-      // restored tab or direct visit to /thank-you is not an application.
-      trackOnce(`application_confirmed:${submissionId}`, 'application_confirmed', {
-        form_source: formSourceOf(nextPath),
-        form_id: formId,
-        submission_id: submissionId,
-        ...attributionParams(),
-        ...extra,
-      });
-      navigate(nextPath);
-    } catch (err) {
-      inFlight.current = false;
-      setSubmitting(false);
-      setError("Something went wrong submitting the form. Please email hello@benefique.com and we'll follow up.");
-    }
-  };
-
-  return { onSubmit, onFocus, submitting, error };
-}
-
-function formSourceOf(path) {
-  try { return new URLSearchParams(path.split('?')[1] || '').get('form') || 'unknown'; } catch (e) { return 'unknown'; }
-}
 
 // Navigation Component
 function Nav() {
@@ -227,6 +170,18 @@ function Footer() {
                 <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
               </svg>
             </a>
+            {/* X */}
+            <a
+              href={founder.x}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-400 hover:text-white transition"
+              aria-label="Follow Gerrit on X (@GerritBenefique)"
+            >
+              <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </a>
           </div>
           <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-gray-300">
             <Link to="/testimonials" className="hover:text-white">Testimonials</Link>
@@ -234,6 +189,7 @@ function Footer() {
             <Link to="/careers" className="hover:text-white">Careers</Link>
             <Link to="/terms" className="hover:text-white">Terms of Service</Link>
             <Link to="/privacy" className="hover:text-white">Privacy Policy</Link>
+            <Link to="/apply" className="hover:text-white">Apply</Link>
             <Link to="/contact" className="hover:text-white">Contact</Link>
           </div>
         </div>
@@ -260,9 +216,8 @@ function Footer() {
             <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
               <Link to="/intelligence" className="text-gray-400 hover:text-white transition">Benefique Intelligence&trade;</Link>
               <Link to="/radiology" className="text-gray-400 hover:text-white transition">Radiology CFO</Link>
-              <Link to="/industries/dental" className="text-gray-400 hover:text-white transition">Dental</Link>
-              <Link to="/industries/veterinary" className="text-gray-400 hover:text-white transition">Veterinary</Link>
-              <Link to="/industries/marine-services" className="text-gray-400 hover:text-white transition">Marine Services</Link>
+              <Link to="/services" className="text-gray-400 hover:text-white transition">Services</Link>
+              <Link to="/services/fractional-cfo" className="text-gray-400 hover:text-white transition">Fractional CFO</Link>
               <Link to="/services/real-time-accounting" className="text-gray-400 hover:text-white transition">Real-Time Accounting</Link>
             </div>
           </div>
@@ -304,7 +259,7 @@ const HOME_CASES = [
 ];
 
 function Home() {
-  const homeForm = useFormspreeAjax('https://formspree.io/f/mzdjjprp', 'homepage-quick-application', '/thank-you?form=homepage');
+  const homeForm = useLeadSubmit('homepage', 'homepage-quick-application', '/thank-you?form=homepage');
   const localBusinessSchema = {
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
@@ -567,8 +522,8 @@ function Home() {
           
           <div className="grid md:grid-cols-3 gap-8">
             {[
-              { num: '1', title: 'Quick Application', desc: 'Fill out the short form below. Takes 60 seconds. Tells us about your business and what you\'re dealing with.' },
-              { num: '2', title: 'Discovery Call', desc: 'We\'ll schedule a 20-minute call. You\'ll tell us about your situation. We\'ll tell you honestly if we can help — and how.' },
+              { num: '1', title: 'Quick Application', desc: 'Fill out the short form below. Takes about a minute. Tells us about your group and what you\'re dealing with.' },
+              { num: '2', title: 'Discovery Call', desc: `If the fit is there, you can book a ${CALL_PHRASE} straight away. You\'ll tell us about your situation. We\'ll tell you honestly if we can help — and how.` },
               { num: '3', title: 'Custom Proposal', desc: 'If we\'re a fit, you\'ll get a clear proposal with exactly what\'s included. No surprises. No hidden fees. Decide on your timeline.' },
             ].map((step) => (
               <div key={step.num} className="text-center">
@@ -581,6 +536,12 @@ function Home() {
             ))}
           </div>
         </div>
+      </section>
+
+      <OutcomeProof />
+      <ComparisonTable />
+      <section className="pb-16 bg-white">
+        <div className="max-w-4xl mx-auto px-4"><FounderCard /></div>
       </section>
 
       {/* Intelligence Library — compact pointer; full curated index lives on /blog (Resources) */}
@@ -604,7 +565,7 @@ function Home() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-benefique-navy text-center mb-10">Frequently Asked Questions</h2>
           <div className="space-y-4">
-            {homeFaqs.map((faq) => (
+            {[...homeFaqs, ATTEST_FAQ].map((faq) => (
               <div key={faq.q} className="bg-white rounded-xl p-6 border border-gray-100">
                 <h3 className="font-bold text-benefique-navy mb-2">{faq.q}</h3>
                 <p className="text-gray-600 text-sm">{faq.a}</p>
@@ -617,8 +578,8 @@ function Home() {
       {/* CTA / Application */}
       <section className="py-16 bg-white">
         <div className="max-w-6xl mx-auto px-4">
-          <div className="grid md:grid-cols-2 gap-12 items-start">
-            <div>
+          <div className="grid lg:grid-cols-5 gap-12 items-start">
+            <div className="lg:col-span-2">
               <h2 className="text-3xl font-bold text-benefique-navy mb-6">Let&apos;s See What Your Numbers Are Hiding</h2>
               <p className="text-gray-600 mb-6">
                 We work with {AUDIENCE_ONE_LINE} &mdash; owners who are past backward-looking reports and want financial intelligence that actually moves the needle.
@@ -649,71 +610,56 @@ function Home() {
               </div>
             </div>
             
-            <div className="bg-gray-50 rounded-xl p-8">
+            <div className="lg:col-span-3 bg-gray-50 rounded-xl p-6 md:p-8">
               <h3 className="text-xl font-bold text-benefique-navy mb-2">Quick Application</h3>
-              <p className="text-gray-600 text-sm mb-6">Takes 60 seconds. We'll reach out within 24 hours.</p>
-              
+              <p className="text-gray-600 text-sm mb-6">Takes about a minute. Qualified groups can book a call straight away; everyone hears back within 24 hours.</p>
+
               <form onSubmit={homeForm.onSubmit} onFocus={homeForm.onFocus} className="space-y-4">
-                <input type="hidden" name="_subject" value="New Benefique Application" />
-                <input type="text" name="_gotcha" style={{display: 'none'}} />
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">Your Name</label>
-                  <input
-                    type="text"
-                    name="name"
-                    required
-                    placeholder="John Smith"
-                    className="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-benefique-orange focus:border-transparent"
-                  />
+                <input type="text" name="_gotcha" style={{display: 'none'}} tabIndex={-1} autoComplete="off" />
+                <div className="grid md:grid-cols-2 gap-4">
+                  <div>
+                    <label className="block text-sm font-medium text-gray-700 mb-1">Your Name</label>
+                    <input type="text" name="name" required autoComplete="name" placeholder="Jane Smith" className={FIELD} />
+                  </div>
+                  <WorkEmailField className={FIELD} />
+                  <div>
+                    <label className="block text-sm font-medium text-gray-700 mb-1">Organization Name</label>
+                    <input type="text" name="business" required autoComplete="organization" placeholder="Acme Imaging Group" className={FIELD} />
+                  </div>
+                  <div>
+                    <label className="block text-sm font-medium text-gray-700 mb-1">Annual Revenue</label>
+                    <select name="revenue" required defaultValue="" className={SELECT}>
+                      <option value="" disabled>Select range...</option>
+                      {REVENUE_BANDS.map((band) => (
+                        <option key={band}>{band}</option>
+                      ))}
+                    </select>
+                  </div>
+                  <div>
+                    <label className="block text-sm font-medium text-gray-700 mb-1">Organization Type</label>
+                    <select name="org_type" required defaultValue="" className={SELECT}>
+                      <option value="" disabled>Select one...</option>
+                      {ORG_TYPES.map((o) => <option key={o}>{o}</option>)}
+                    </select>
+                  </div>
+                  <div>
+                    <label className="block text-sm font-medium text-gray-700 mb-1">Number of Centers</label>
+                    <select name="centers" required defaultValue="" className={SELECT}>
+                      <option value="" disabled>Select...</option>
+                      {CENTER_OPTIONS.map((o) => <option key={o}>{o}</option>)}
+                    </select>
+                  </div>
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
-                  <input
-                    type="email"
-                    name="email"
-                    required
-                    placeholder="john@company.com"
-                    className="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-benefique-orange focus:border-transparent"
-                  />
-                </div>
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">Business Name</label>
-                  <input
-                    type="text"
-                    name="business"
-                    required
-                    placeholder="Acme Medical Group"
-                    className="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-benefique-orange focus:border-transparent"
-                  />
-                </div>
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">Annual Revenue</label>
-                  <select name="revenue" className="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-benefique-orange focus:border-transparent text-gray-600">
-                    <option>Select range...</option>
-                    {REVENUE_BANDS.map((band) => (
-                      <option key={band}>{band}</option>
-                    ))}
-                  </select>
-                </div>
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">Current Accounting Situation</label>
-                  <select name="current_situation" className="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-benefique-orange focus:border-transparent text-gray-600">
-                    <option>Select one...</option>
-                    <option>Doing it myself</option>
-                    <option>Have a bookkeeper</option>
-                    <option>Have an accountant/CPA</option>
-                    <option>Nothing in place</option>
-                  </select>
-                </div>
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">What would change if you knew exactly where your cash is going?</label>
+                  <label className="block text-sm font-medium text-gray-700 mb-1">What would change if you knew exactly where your cash is going? <span className="text-gray-400 font-normal">(optional)</span></label>
                   <textarea
-                    rows={3}
+                    rows={2}
                     name="headache"
                     placeholder="Tell us what you'd do differently..."
-                    className="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-benefique-orange focus:border-transparent"
+                    className={FIELD}
                   />
                 </div>
+                <Turnstile action="homepage" {...homeForm.turnstileProps} />
                 <button
                   type="submit"
                   disabled={homeForm.submitting}
@@ -739,425 +685,10 @@ function Home() {
 // ============================================================
 // SERVICES PAGE
 // ============================================================
-function Services() {
-  return (
-    <div>
-      <Helmet>
-        <title>Fractional CFO, Tax Planning & Bookkeeping for Healthcare Practices | Benefique</title>
-        <meta name="description" content="Fractional CFO services, tax planning, and real-time bookkeeping for healthcare practices and service businesses in South Florida. Based in Davie, FL." />
-        <link rel="canonical" href="https://www.benefique.com/services" />
-      </Helmet>
-      <section className="bg-white py-16">
-        <div className="max-w-6xl mx-auto px-4">
-          <div className="inline-flex items-center gap-2 bg-benefique-orange/10 text-benefique-orange px-3 py-1 rounded-full text-sm font-medium mb-6">
-            <span>📋</span> Our Services
-          </div>
-          <h1 className="text-4xl font-bold text-benefique-navy mb-4">Fractional CFO, Tax Planning &amp; Accounting for South Florida Businesses</h1>
-          <p className="text-xl text-gray-600 max-w-2xl">
-            Financial intelligence for {AUDIENCE_ONE_LINE}.
-            Real-time books, proactive tax strategy, and CFO-grade analysis &mdash; designed to work together as a single data intelligence system.
-          </p>
-        </div>
-      </section>
-
-      {/* How They Connect */}
-      <section className="py-10 bg-white border-b border-gray-100">
-        <div className="max-w-4xl mx-auto px-4">
-          <div className="flex flex-col md:flex-row items-center justify-center gap-3 text-center">
-            <div className="bg-gray-100 rounded-lg px-5 py-3">
-              <div className="text-xs text-gray-500 uppercase tracking-wide font-semibold">Foundation</div>
-              <div className="font-bold text-benefique-navy text-sm">Real-Time Accounting</div>
-            </div>
-            <div className="text-gray-300 text-xl hidden md:block">&rarr;</div>
-            <div className="bg-gray-100 rounded-lg px-5 py-3">
-              <div className="text-xs text-gray-500 uppercase tracking-wide font-semibold">Multiplier</div>
-              <div className="font-bold text-benefique-navy text-sm">Proactive Tax Planning</div>
-            </div>
-            <div className="text-gray-300 text-xl hidden md:block">&rarr;</div>
-            <div className="bg-benefique-navy rounded-lg px-5 py-3">
-              <div className="text-xs text-benefique-orange uppercase tracking-wide font-semibold">Intelligence</div>
-              <div className="font-bold text-white text-sm">Fractional CFO</div>
-            </div>
-          </div>
-          <p className="text-gray-500 text-sm text-center mt-4 max-w-xl mx-auto">
-            Each layer feeds the next. Clean real-time books enable proactive tax strategy. Tax-ready data powers AI-driven financial intelligence. The result: an accounting function that pays for itself — and then some.
-          </p>
-        </div>
-      </section>
-
-      <section className="py-16 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-4 space-y-16">
-          {/* Fractional CFO */}
-          <div className="bg-white rounded-2xl p-8 border border-gray-100">
-            <div className="flex items-start gap-4 mb-6">
-              <div className="text-4xl">📊</div>
-              <div>
-                <h2 className="text-2xl font-bold text-benefique-navy">Fractional CFO Services</h2>
-                <p className="text-gray-600">You stop guessing whether next quarter is a cash crunch.</p>
-              </div>
-            </div>
-            <p className="text-gray-700 mb-6">
-              Most small businesses generate enough data in QuickBooks to make Fortune 500-level financial decisions — they just don't have anyone mining it. Our fractional CFO service uses AI-assisted analysis to turn your existing accounting data into cash flow forecasts, working capital insights, and actionable financial intelligence. We close your books by the 7th, deliver a CFO-grade report by the 10th, and meet with you to discuss what the numbers mean for your business. Clients typically discover $20K-$350K in trapped cash, tax savings, or operational improvements within the first 90 days.
-            </p>
-            <div className="grid md:grid-cols-2 gap-8">
-              <ul className="space-y-3">
-                {[
-                  'Monthly financial closes by the 7th business day',
-                  'Custom CFO dashboards with real-time metrics',
-                  'AI-assisted cash flow forecasting and management',
-                  'Strategic planning and budgeting',
-                  'Bank and investor relations support',
-                  'DSO tracking and accounts receivable optimization',
-                  'Owner draw sustainability analysis',
-                ].map((item, i) => (
-                  <li key={i} className="flex items-start gap-2">
-                    <span className="text-benefique-orange">✓</span>
-                    <span className="text-gray-700">{item}</span>
-                  </li>
-                ))}
-              </ul>
-              <div className="bg-gray-50 rounded-xl p-6">
-                <div className="text-sm text-benefique-orange uppercase tracking-wide font-semibold mb-2">Every CFO Client Gets</div>
-                <div className="space-y-3 mb-3">
-                  <div>
-                    <h3 className="text-sm font-bold text-benefique-navy">CFO Deep Dive</h3>
-                    <p className="text-gray-500 text-xs">Monthly/quarterly — 13-section analysis with cash waterfall, 3-lens framework, and prescriptive actions.</p>
-                  </div>
-                  <div>
-                    <h3 className="text-sm font-bold text-benefique-navy">CFO Weekly Pulse</h3>
-                    <p className="text-gray-500 text-xs">Every Monday — key metrics, alerts, and trends at a glance.</p>
-                  </div>
-                </div>
-                <Link to="/radiology/intelligence-pack" className="text-benefique-orange text-sm font-semibold hover:underline inline-block">
-                  See a sample Intelligence Pack →
-                </Link>
-                <br />
-                <Link to="/blog/accountant-cost-center-roi-center" className="text-gray-500 text-sm hover:text-benefique-orange hover:underline mt-1 inline-block">
-                  Read: Cost Center vs. ROI Center →
-                </Link>
-              </div>
-            </div>
-          </div>
-
-          {/* Full-Service Accounting */}
-          <div className="bg-white rounded-2xl p-8 border border-gray-100">
-            <div className="flex items-start gap-4 mb-6">
-              <div className="text-4xl">📚</div>
-              <div>
-                <h2 className="text-2xl font-bold text-benefique-navy">Full-Service Accounting</h2>
-                <p className="text-gray-600">Real-time books, not year-old history</p>
-              </div>
-            </div>
-            <p className="text-gray-700 mb-6">
-              Your books should tell you what's happening in your business right now — not what happened six months ago. We handle everything from daily transaction coding and bank reconciliations to payroll processing and month-end close. Every client gets books closed by the 7th business day of the following month, with a 24-hour response guarantee on all questions. We work inside QuickBooks Online so your data is always accessible, always current, and always tax-ready. No more scrambling at year-end. No more surprises from your tax preparer.
-            </p>
-            <div className="grid md:grid-cols-2 gap-8">
-              <ul className="space-y-3">
-                {[
-                  'Bookkeeping and transaction coding',
-                  'Accounts payable and receivable management',
-                  'Payroll processing and compliance',
-                  'Bank and credit card reconciliations',
-                  'Month-end and year-end close',
-                  'Financial statement preparation',
-                  '1099 preparation and vendor compliance',
-                ].map((item, i) => (
-                  <li key={i} className="flex items-start gap-2">
-                    <span className="text-benefique-orange">✓</span>
-                    <span className="text-gray-700">{item}</span>
-                  </li>
-                ))}
-              </ul>
-              <div className="bg-gray-50 rounded-xl p-6">
-                <div className="text-sm text-benefique-orange uppercase tracking-wide font-semibold mb-2">Our Promise</div>
-                <h3 className="text-lg font-bold text-benefique-navy mb-2">Send the Question. Move On.</h3>
-                <p className="text-gray-600 text-sm">
-                  Questions don't wait. Neither do we. Every client inquiry gets a response
-                  within one business day, guaranteed.
-                </p>
-                <Link to="/blog/stop-doing-your-own-books" className="text-gray-500 text-sm hover:text-benefique-orange hover:underline mt-2 inline-block">
-                  Read: The Real Cost of DIY Bookkeeping →
-                </Link>
-                <br />
-                <Link to="/testimonials" className="text-gray-500 text-sm hover:text-benefique-orange hover:underline mt-1 inline-block">
-                  Hear from our clients →
-                </Link>
-              </div>
-            </div>
-          </div>
-
-          {/* Tax Planning */}
-          <div className="bg-white rounded-2xl p-8 border border-gray-100">
-            <div className="flex items-start gap-4 mb-6">
-              <div className="text-4xl">🎯</div>
-              <div>
-                <h2 className="text-2xl font-bold text-benefique-navy">Proactive Tax Planning</h2>
-                <p className="text-gray-600">Year-round strategies, not April surprises</p>
-              </div>
-            </div>
-            <p className="text-gray-700 mb-6">
-              The average small business overpays $15,000-$50,000 in taxes annually because their accountant is reactive instead of proactive. We build tax strategy into your monthly financial rhythm — not as a once-a-year scramble. That means entity structure reviews (S-Corp election timing alone can save $5K-$20K/year), R&D tax credit identification for healthcare and tech businesses, retirement plan optimization that can shelter $200K+ annually, and quarterly estimate projections so you never face a surprise tax bill. Because we do your books, we see the tax implications in real time — not after the year is over.
-            </p>
-            <div className="grid md:grid-cols-2 gap-8">
-              <ul className="space-y-3">
-                {[
-                  'Entity structure optimization (S-Corp, LLC, partnership)',
-                  'R&D tax credit identification and documentation',
-                  'Retirement plan stacking (401k + Cash Balance)',
-                  'State and local tax compliance',
-                  'Quarterly estimates and projections',
-                  'Year-end tax planning and acceleration strategies',
-                  'Multi-entity tax coordination',
-                ].map((item, i) => (
-                  <li key={i} className="flex items-start gap-2">
-                    <span className="text-benefique-orange">✓</span>
-                    <span className="text-gray-700">{item}</span>
-                  </li>
-                ))}
-              </ul>
-              <div className="bg-gray-50 rounded-xl p-6">
-                <div className="text-sm text-benefique-orange uppercase tracking-wide font-semibold mb-2">Focus Areas</div>
-                <h3 className="text-lg font-bold text-benefique-navy mb-2">Healthcare & Service SMBs</h3>
-                <p className="text-gray-600 text-sm">
-                  We specialize in healthcare practices, professional services, and service-based
-                  businesses. We understand your industry's unique tax challenges — from physician compensation structuring to R&D credits for clinical workflows.
-                </p>
-                <Link to="/blog/s-corp-election-guide" className="text-gray-500 text-sm hover:text-benefique-orange hover:underline mt-2 inline-block">
-                  Read: Is S-Corp Election Right for Your Business? →
-                </Link>
-                <br />
-                <Link to="/tools/concierge-simulator" className="text-gray-500 text-sm hover:text-benefique-orange hover:underline mt-1 inline-block">
-                  Try: Concierge Medicine Tax Simulator →
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* The Result */}
-      <section className="py-12 bg-white">
-        <div className="max-w-4xl mx-auto px-4">
-          <div className="bg-gradient-to-br from-benefique-navy to-slate-800 rounded-2xl p-8 text-white">
-            <h2 className="text-2xl font-bold mb-4">The Result: Financial Intelligence, Not Just Financial Reporting</h2>
-            <p className="text-blue-100 mb-4">
-              Most accounting firms deliver compliance — books closed, taxes filed. Necessary work. But when your books are real-time, your tax strategy is proactive, and AI is mining your operational QuickBooks data, you stop paying for accounting and start getting paid by it.
-            </p>
-            <p className="text-blue-100 mb-6">
-              Our clients typically discover $20K–$350K in trapped cash, tax savings, or operational improvements within the first 90 days. Not because the data wasn&apos;t there — because nobody was looking.
-            </p>
-            <div className="flex flex-wrap gap-4">
-              <Link to="/about" className="bg-white/10 hover:bg-white/20 text-white px-5 py-2.5 rounded-lg font-semibold text-sm transition inline-flex items-center gap-2">
-                Read our story &rarr;
-              </Link>
-              <Link to="/blog/three-views-one-business" className="bg-white/10 hover:bg-white/20 text-white px-5 py-2.5 rounded-lg font-semibold text-sm transition inline-flex items-center gap-2">
-                Same data, three verdicts &rarr;
-              </Link>
-              <Link to="/radiology/intelligence-pack" className="bg-benefique-orange hover:bg-orange-600 text-white px-5 py-2.5 rounded-lg font-semibold text-sm transition inline-flex items-center gap-2">
-                See a sample Intelligence Pack &rarr;
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Trust Bar */}
-      <section className="py-10 bg-white border-b border-gray-100">
-        <div className="max-w-4xl mx-auto px-4">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-            <div>
-              <div className="text-3xl font-bold text-benefique-navy">33+</div>
-              <div className="text-sm text-gray-500">Businesses Served</div>
-            </div>
-            <div>
-              <div className="text-3xl font-bold text-benefique-navy">73</div>
-              <div className="text-sm text-gray-500">QBO Entities Managed</div>
-            </div>
-            <div>
-              <div className="text-3xl font-bold text-benefique-navy">7th</div>
-              <div className="text-sm text-gray-500">Books Closed by Day 7</div>
-            </div>
-            <div>
-              <div className="text-3xl font-bold text-benefique-navy">$350K</div>
-              <div className="text-sm text-gray-500">Largest Cash Finding (90 Days)</div>
-            </div>
-          </div>
-          <p className="text-center text-xs text-gray-400 mt-4">
-            Based in Davie, FL &middot; Serving healthcare practices and service businesses across South Florida &middot; QuickBooks Online ProAdvisor
-          </p>
-        </div>
-      </section>
-
-      {/* FAQ */}
-      <section className="py-12 bg-white">
-        <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-benefique-navy mb-8 text-center">Frequently Asked Questions</h2>
-          <div className="space-y-6">
-            {[
-              { q: 'How quickly can I get started?', a: 'Most onboardings take 5\u201310 business days. We connect to your QuickBooks Online, review your chart of accounts, and deliver your first clean monthly close within 30 days.' },
-              { q: 'What if I already have a bookkeeper?', a: 'Many CFO-only clients keep their existing bookkeeper. We layer analysis, tax strategy, and advisory on top of their work. If the books need cleanup first, we handle that during onboarding.' },
-              { q: 'Do you work with businesses outside of healthcare?', a: 'Yes. About half our clients are service-based businesses \u2014 marine services, IT, law firms, and professional services. Healthcare is our largest vertical, but the CFO methodology works across industries.' },
-              { q: 'What does "AI-assisted" actually mean?', a: 'We connect directly to your QuickBooks via API and run automated financial diagnostics \u2014 cash flow waterfalls, working capital analysis, DSO tracking, break-even modeling. It means you get Fortune 500-level analysis at a fraction of the cost, delivered in plain English.' },
-              { q: 'Is there a minimum contract term?', a: 'Month-to-month. We earn your business every month. Most clients stay 3+ years because the value compounds \u2014 the longer we have your data, the better the insights.' },
-              { q: 'How is Benefique different from my current CPA?', a: 'Most CPAs are reactive \u2014 they file your taxes after the year ends. We build tax strategy into your monthly rhythm and use AI to mine your operational data for cash flow improvements, tax savings, and growth insights in real time.' },
-            ].map((faq, i) => (
-              <div key={i} className="border-b border-gray-100 pb-4">
-                <h3 className="font-semibold text-benefique-navy mb-1">{faq.q}</h3>
-                <p className="text-gray-600 text-sm">{faq.a}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* CTA */}
-      <section className="py-16 bg-benefique-navy text-white">
-        <div className="max-w-4xl mx-auto px-4 text-center">
-          <h2 className="text-3xl font-bold mb-4">Find Out What Your QuickBooks Data Is Hiding</h2>
-          <p className="text-blue-100 mb-8 max-w-xl mx-auto">
-            Most businesses have $20K&ndash;$350K in trapped cash, missed tax savings, or operational improvements sitting in their existing data. A 15-minute call tells us if we can find yours.
-          </p>
-          <div className="flex flex-wrap justify-center gap-4">
-            <Link
-              to="/contact"
-              className="inline-block bg-benefique-orange text-white px-8 py-3 rounded-lg font-semibold hover:bg-orange-600 transition"
-            >
-              Book a Free 15-Minute Call
-            </Link>
-            <Link
-              to="/radiology/intelligence-pack"
-              className="inline-block bg-white/10 hover:bg-white/20 text-white px-8 py-3 rounded-lg font-semibold transition"
-            >
-              See a Sample Intelligence Pack First
-            </Link>
-          </div>
-        </div>
-      </section>
-    </div>
-  );
-}
 
 // ============================================================
 // TESTIMONIALS PAGE - Grouped by Healthcare & Services
 // ============================================================
-function Testimonials() {
-  const helmet = (
-    <Helmet>
-      <title>Client Testimonials | Healthcare & Service Business Owners | Benefique</title>
-      <meta name="description" content="See what healthcare practice owners and service business operators say about working with Benefique Tax & Accounting in Davie, FL." />
-      <link rel="canonical" href="https://www.benefique.com/testimonials" />
-    </Helmet>
-  );
-  const healthcareTestimonials = [
-    { name: 'Mark', industry: 'Multi-Location Radiology', quote: 'Benefique gives us visibility across all our locations. We finally know which centers are performing and which need attention.' },
-    { name: 'Daryl', industry: 'Diagnostic Imaging', quote: 'They showed us the levers we could pull to improve profitability. Not just reports—actionable insights.' },
-    { name: 'Humberto', industry: 'Radiology Operations', quote: 'The monthly CFO dashboard changed how we run the business. We make decisions based on data now, not gut feel.' },
-    { name: 'Flavio', industry: 'Remote Radiology', quote: 'As a remote practice, having a team that truly understands healthcare billing was crucial. Benefique delivers.' },
-    { name: 'Brandon', industry: 'Veterinary Practice', quote: 'They handle everything—books, taxes, payroll. I can focus on my patients instead of spreadsheets.' },
-    { name: 'Eddie', industry: 'Dental Brokerage', quote: 'Complex multi-entity structure, and they keep it all organized. Tax planning alone has saved us significantly.' },
-  ];
-
-  const servicesTestimonials = [
-    { name: 'Jamel', industry: 'IT Services', quote: 'Fast, responsive, and actually understands tech businesses. The monthly close is always on time.' },
-    { name: 'Kobus', industry: 'Marine Services', quote: 'We went from chaos to clarity. Now I know exactly where we stand financially at any moment.' },
-    { name: 'Natasha', industry: 'Healthcare Group', quote: "Multiple locations, different specialties, one clear financial picture. That's what Benefique built for us." },
-  ];
-
-  const TestimonialCard = ({ t }) => (
-    <div className="bg-white rounded-xl p-6 border border-gray-100 hover:shadow-lg transition">
-      <div className="text-benefique-orange text-4xl mb-4">"</div>
-      <p className="text-gray-700 mb-6 leading-relaxed">{t.quote}</p>
-      <div className="border-t border-gray-100 pt-4">
-        <div className="font-semibold text-benefique-navy">{t.name}</div>
-        <div className="text-sm text-gray-500">{t.industry}</div>
-      </div>
-    </div>
-  );
-
-  return (
-    <div>
-      {helmet}
-      {/* Header */}
-      <section className="bg-white py-16">
-        <div className="max-w-6xl mx-auto px-4">
-          <div className="inline-flex items-center gap-2 bg-benefique-orange/10 text-benefique-orange px-3 py-1 rounded-full text-sm font-medium mb-6">
-            <span>⭐</span> Client Success Stories
-          </div>
-          <h1 className="text-4xl font-bold text-benefique-navy mb-4">What Our Clients Say</h1>
-          <p className="text-xl text-gray-600 max-w-2xl">
-            We specialize in <strong>healthcare practices</strong> and <strong>service-based businesses</strong>. 
-            Here's what they say about working with us.
-          </p>
-        </div>
-      </section>
-
-      {/* Healthcare Section */}
-      <section className="py-16 bg-gray-50">
-        <div className="max-w-6xl mx-auto px-4">
-          <div className="flex items-center gap-3 mb-8">
-            <span className="text-3xl">🏥</span>
-            <div>
-              <h2 className="text-2xl font-bold text-benefique-navy">Healthcare Practices</h2>
-              <p className="text-gray-600">Radiology, dental, veterinary, and medical practices</p>
-            </div>
-          </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {healthcareTestimonials.map((t, i) => <TestimonialCard key={i} t={t} />)}
-          </div>
-        </div>
-      </section>
-
-      {/* Services Section */}
-      <section className="py-16 bg-white">
-        <div className="max-w-6xl mx-auto px-4">
-          <div className="flex items-center gap-3 mb-8">
-            <span className="text-3xl">🏢</span>
-            <div>
-              <h2 className="text-2xl font-bold text-benefique-navy">Service-Based Businesses</h2>
-              <p className="text-gray-600">IT, marine, legal, and professional services</p>
-            </div>
-          </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {servicesTestimonials.map((t, i) => <TestimonialCard key={i} t={t} />)}
-          </div>
-        </div>
-      </section>
-
-      {/* See Our Reports CTA */}
-      <section className="py-12 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-4 text-center">
-          <h3 className="text-xl font-bold text-benefique-navy mb-4">See the reporting behind an engagement</h3>
-          <p className="text-gray-600 mb-6">
-            A quarterly deep dive and a weekly pulse, both built from your own books &mdash; the cash answer,
-            the tax answer and the operational answer, without another report to read.
-          </p>
-          <Link
-            to="/radiology/intelligence-pack"
-            className="inline-flex items-center gap-2 bg-white text-benefique-navy border-2 border-benefique-navy px-6 py-3 rounded-lg font-semibold hover:bg-benefique-navy hover:text-white transition"
-          >
-            📊 See a Sample Intelligence Pack
-          </Link>
-        </div>
-      </section>
-
-      {/* CTA */}
-      <section className="py-16 bg-benefique-navy text-white">
-        <div className="max-w-4xl mx-auto px-4 text-center">
-          <h2 className="text-2xl font-bold mb-4">Ready to join them?</h2>
-          <p className="text-blue-100 mb-8">
-            Let's talk about your business and see how we can help.
-          </p>
-          <Link
-            to="/contact"
-            className="inline-block bg-benefique-orange text-white px-8 py-3 rounded-lg font-semibold hover:bg-orange-600 transition"
-          >
-            Apply to Work With Us
-          </Link>
-        </div>
-      </section>
-    </div>
-  );
-}
 
 // ============================================================
 // ABOUT PAGE - With Dashboard Links
@@ -1781,109 +1312,6 @@ function Blog() {
 // ============================================================
 // CONTACT PAGE
 // ============================================================
-function Contact() {
-  const contactForm = useFormspreeAjax('https://formspree.io/f/xlgvzwyo', 'contact-page-application', '/thank-you?form=contact');
-  return (
-    <div>
-      <Helmet>
-        <title>Schedule a Consultation | Benefique Tax & Accounting | Davie, FL</title>
-        <meta name="description" content="Ready to get clarity on your finances? Schedule a free consultation with Benefique Tax & Accounting in Davie, FL. Serving Broward, Miami-Dade, and Palm Beach." />
-        <link rel="canonical" href="https://www.benefique.com/contact" />
-      </Helmet>
-      <section className="bg-white py-16">
-        <div className="max-w-6xl mx-auto px-4">
-          <div className="inline-flex items-center gap-2 bg-benefique-orange/10 text-benefique-orange px-3 py-1 rounded-full text-sm font-medium mb-6">
-            <span>✉️</span> Contact
-          </div>
-          <h1 className="text-4xl font-bold text-benefique-navy mb-4">Let's Talk</h1>
-          <p className="text-xl text-gray-600">See if we're the right fit for your business</p>
-        </div>
-      </section>
-
-      <section className="py-16 bg-gray-50">
-        <div className="max-w-6xl mx-auto px-4">
-          <div className="grid md:grid-cols-2 gap-12 items-start">
-            <div>
-              <h2 className="text-2xl font-bold text-benefique-navy mb-6">Get in Touch</h2>
-              <p className="text-gray-600 mb-8">
-                Ready to gain clarity in your finances? Fill out the application and we'll 
-                reach out within 24 hours to schedule a discovery call.
-              </p>
-              
-              <div className="space-y-6">
-                <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 bg-benefique-orange/10 rounded-lg flex items-center justify-center text-2xl">📍</div>
-                  <div>
-                    <div className="font-semibold text-benefique-navy">Location</div>
-                    <div className="text-gray-600">Davie, Florida</div>
-                  </div>
-                </div>
-                <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 bg-benefique-orange/10 rounded-lg flex items-center justify-center text-2xl">📧</div>
-                  <div>
-                    <div className="font-semibold text-benefique-navy">Email</div>
-                    <div className="text-gray-600">hello@benefique.com</div>
-                  </div>
-                </div>
-                <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 bg-benefique-orange/10 rounded-lg flex items-center justify-center text-2xl">🌐</div>
-                  <div>
-                    <div className="font-semibold text-benefique-navy">Website</div>
-                    <div className="text-gray-600">www.benefique.com</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-white rounded-xl p-8 border border-gray-100">
-              <h3 className="text-xl font-bold text-benefique-navy mb-2">Quick Application</h3>
-              <p className="text-gray-600 text-sm mb-6">Takes 60 seconds. We'll reach out within 24 hours.</p>
-              
-              <form onSubmit={contactForm.onSubmit} onFocus={contactForm.onFocus} className="space-y-4">
-                <input type="hidden" name="_subject" value="New Benefique Contact Application" />
-                <input type="text" name="_gotcha" style={{display: 'none'}} />
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">Your Name</label>
-                  <input type="text" name="name" required placeholder="John Smith" className="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-benefique-orange focus:border-transparent" />
-                </div>
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
-                  <input type="email" name="email" required placeholder="john@company.com" className="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-benefique-orange focus:border-transparent" />
-                </div>
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">Business Name</label>
-                  <input type="text" name="business" required placeholder="Acme Medical Group" className="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-benefique-orange focus:border-transparent" />
-                </div>
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">Annual Revenue</label>
-                  <select name="revenue" className="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-benefique-orange focus:border-transparent text-gray-600">
-                    <option>Select range...</option>
-                    {REVENUE_BANDS.map((band) => (
-                      <option key={band}>{band}</option>
-                    ))}
-                  </select>
-                </div>
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">Biggest Financial Headache Right Now?</label>
-                  <textarea rows={3} name="headache" placeholder="What's keeping you up at night?" className="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-benefique-orange focus:border-transparent" />
-                </div>
-                <button type="submit" disabled={contactForm.submitting} className="w-full bg-benefique-orange text-white py-3 rounded-lg font-semibold hover:bg-orange-600 transition disabled:opacity-60">
-                  {contactForm.submitting ? 'Submitting…' : 'Submit Application'}
-                </button>
-                {contactForm.error && (
-                  <p className="text-sm text-red-600 text-center">{contactForm.error}</p>
-                )}
-                <p className="text-xs text-gray-500 text-center">
-                  No spam. No sales pressure. Just an honest conversation about your numbers.
-                </p>
-              </form>
-            </div>
-          </div>
-        </div>
-      </section>
-    </div>
-  );
-}
 
 // ============================================================
 // DEMO PAGE - CFO Deep Dive & Weekly Pulse samples
@@ -3197,29 +2625,7 @@ function IndustryPage({ industry, icon, services, challenges, testimonial, tool 
 // SERVICE PAGE COMPONENT - Real-Time Accounting
 // ============================================================
 function RealTimeAccountingPage() {
-  const faqs = [
-    {
-      q: 'What is real-time accounting?',
-      a: 'Real-time accounting means your books are updated continuously throughout the month, not just at year-end. You always know your exact financial position — cash, revenue, expenses, profitability — without waiting or asking.'
-    },
-    {
-      q: 'How is this different from traditional bookkeeping?',
-      a: 'Traditional bookkeeping often runs 30-90 days behind. Real-time accounting keeps you current. Books are closed by the 7th of each month, with a review call by the 10th. You make decisions based on current data, not history.'
-    },
-    {
-      q: 'What technology do you use for real-time accounting?',
-      a: 'We use cloud-based accounting platforms (QuickBooks Online, Xero) with bank feeds, automated categorization, and custom dashboards. You can see your numbers anytime from any device.'
-    },
-    {
-      q: 'Is real-time accounting more expensive?',
-      a: 'Our full-service accounting includes real-time capabilities at no extra cost. You get bookkeeping, payroll, tax preparation, and dashboards — a complete accounting department for one predictable monthly fee.'
-    },
-    {
-      q: 'How quickly can you get my books current?',
-      a: 'Most clients are fully onboarded and current within 30-60 days. We handle the cleanup and catch-up work, then maintain real-time accuracy going forward.'
-    }
-  ];
-
+  const faqs = realTimeCopy.faqs;
   return (
     <div>
       {/* Hero */}
@@ -3230,15 +2636,13 @@ function RealTimeAccountingPage() {
           </div>
           
           <h1 className="text-4xl md:text-5xl font-bold text-benefique-navy leading-tight mb-6">
-            Real-Time Accounting<br />for South Florida Businesses
+            {realTimeCopy.h1}
           </h1>
           
           {/* Direct Answer Block */}
           <div className="bg-gray-50 border-l-4 border-benefique-orange p-6 rounded-r-xl mb-8 max-w-3xl">
             <p className="text-lg text-gray-700 leading-relaxed">
-              <strong>Real-time accounting</strong> means your books are always current — not 30, 60, or 90 days behind. 
-              At Benefique, we close books by the 7th of every month, provide decision-ready dashboards, and guarantee 
-              24-hour response times. Know your numbers today, not next quarter.
+              {realTimeCopy.lede}
             </p>
           </div>
 
@@ -3266,13 +2670,7 @@ function RealTimeAccountingPage() {
             <div>
               <h2 className="text-2xl font-bold text-red-600 mb-6">❌ The Old Way</h2>
               <ul className="space-y-4">
-                {[
-                  'Books are 2-3 months behind',
-                  'No idea if you\'re actually profitable',
-                  'Tax time is a scramble',
-                  'Cash flow surprises',
-                  'Decisions based on gut, not data',
-                ].map((item, i) => (
+                {realTimeCopy.oldWay.map((item, i) => (
                   <li key={i} className="flex items-start gap-3 text-gray-600">
                     <span className="text-red-500">✗</span>
                     {item}
@@ -3283,13 +2681,7 @@ function RealTimeAccountingPage() {
             <div>
               <h2 className="text-2xl font-bold text-green-600 mb-6">✓ The Benefique Way</h2>
               <ul className="space-y-4">
-                {[
-                  'Books closed by the 7th every month',
-                  'Real-time profitability visibility',
-                  'Tax-ready any day of the year',
-                  'Cash flow forecasting & alerts',
-                  'Decisions backed by current data',
-                ].map((item, i) => (
+                {realTimeCopy.newWay.map((item, i) => (
                   <li key={i} className="flex items-start gap-3 text-gray-700">
                     <span className="text-green-500">✓</span>
                     {item}
@@ -3307,14 +2699,7 @@ function RealTimeAccountingPage() {
           <h2 className="text-3xl font-bold text-benefique-navy text-center mb-12">What's Included</h2>
           
           <div className="grid md:grid-cols-3 gap-6">
-            {[
-              { icon: '📚', title: 'Full Bookkeeping', desc: 'All transactions categorized, bank accounts reconciled, credit cards matched — every month.' },
-              { icon: '💰', title: 'Payroll Processing', desc: 'Employees and contractors paid on time, all filings handled, year-end W-2s and 1099s included.' },
-              { icon: '📋', title: 'AP Management', desc: 'Bills tracked, approved, and paid. No missed payments, no late fees.' },
-              { icon: '📊', title: 'Monthly Close by 7th', desc: 'Complete financial statements ready by the 7th business day. Review call by the 10th.' },
-              { icon: '📱', title: 'Real-Time Dashboard', desc: 'See cash, revenue, expenses, and KPIs anytime from your phone or computer.' },
-              { icon: '🎯', title: 'Tax Preparation', desc: 'Business and personal tax returns included. Quarterly estimates. Year-round planning.' },
-            ].map((item) => (
+            {realTimeCopy.included.map((item) => (
               <div key={item.title} className="bg-gray-50 rounded-xl p-6 border border-gray-100">
                 <div className="text-3xl mb-3">{item.icon}</div>
                 <h3 className="text-lg font-bold text-benefique-navy mb-2">{item.title}</h3>
@@ -3818,7 +3203,7 @@ function RadiologyLandingPage() {
               to="/services/radiology/intake?ref=hero"
               className="bg-benefique-orange text-white px-6 py-3 rounded-lg font-semibold hover:bg-orange-600 transition inline-flex items-center gap-2"
             >
-              Book a 20-Minute Call <span aria-hidden="true">→</span>
+              Book a 30-Minute Call <span aria-hidden="true">→</span>
             </Link>
             <Link
               to="/radiology/intelligence-pack"
@@ -4064,6 +3449,14 @@ function RadiologyLandingPage() {
         </div>
       </section>
 
+      <OutcomeProof />
+      <section className="py-16 bg-white">
+        <div className="max-w-4xl mx-auto px-4 space-y-8">
+          <DataSecurityBlock />
+          <FounderCard />
+        </div>
+      </section>
+
       {/* FAQ */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
@@ -4107,7 +3500,7 @@ function RadiologyLandingPage() {
 function RadiologyIntake() {
   const [params] = [new URLSearchParams(typeof window !== 'undefined' ? window.location.search : '')];
   const ref = params.get('ref') || 'direct';
-  const intakeForm = useFormspreeAjax('https://formspree.io/f/mzdjjprp', 'radiology-intake', `/thank-you?form=radiology-${ref}`, { intake_ref: ref });
+  const intakeForm = useLeadSubmit('radiology-intake', 'radiology-intake', `/thank-you?form=radiology-${ref}`, { intake_ref: ref });
   const field = 'w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-benefique-orange focus:border-transparent';
   const select = `${field} text-gray-700`;
 
@@ -4136,9 +3529,8 @@ function RadiologyIntake() {
         <div className="max-w-3xl mx-auto px-4">
           <div className="bg-white rounded-2xl p-8 border border-gray-100">
             <form onSubmit={intakeForm.onSubmit} onFocus={intakeForm.onFocus} className="space-y-5">
-              <input type="hidden" name="_subject" value="New Radiology Engagement Intake" />
               <input type="hidden" name="source" value={`radiology-intake-${ref}`} />
-              <input type="text" name="_gotcha" style={{ display: 'none' }} />
+              <input type="text" name="_gotcha" style={{ display: 'none' }} tabIndex={-1} autoComplete="off" />
 
               <div className="grid md:grid-cols-2 gap-4">
                 <div>
@@ -4160,10 +3552,7 @@ function RadiologyIntake() {
               </div>
 
               <div className="grid md:grid-cols-2 gap-4">
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">Email</label>
-                  <input type="email" name="email" required className={field} />
-                </div>
+                <WorkEmailField className={field} label="Work Email" placeholder="" />
                 <div>
                   <label className="block text-sm font-medium text-gray-700 mb-1">Phone</label>
                   <input type="tel" name="phone" className={field} />
@@ -4180,10 +3569,7 @@ function RadiologyIntake() {
                   <label className="block text-sm font-medium text-gray-700 mb-1">Number of Centers</label>
                   <select name="centers" required className={select}>
                     <option value="">Select...</option>
-                    <option>1</option>
-                    <option>2–3</option>
-                    <option>4–6</option>
-                    <option>7+</option>
+                    {CENTER_OPTIONS.map((o) => <option key={o}>{o}</option>)}
                   </select>
                 </div>
                 <div>
@@ -4270,6 +3656,7 @@ function RadiologyIntake() {
                 <textarea name="context" rows={4} placeholder="What is driving this conversation? What have you tried already?" className={field} />
               </div>
 
+              <Turnstile action="radiology_intake" {...intakeForm.turnstileProps} />
               <button type="submit" disabled={intakeForm.submitting} className="w-full bg-benefique-orange text-white py-3 rounded-lg font-semibold hover:bg-orange-600 transition disabled:opacity-60">
                 {intakeForm.submitting ? 'Sending…' : 'Send'}
               </button>
@@ -4282,6 +3669,7 @@ function RadiologyIntake() {
               </p>
             </form>
           </div>
+          <DataSecurityBlock className="mt-8" />
         </div>
       </section>
     </div>
@@ -4299,246 +3687,9 @@ const locations = locationsData;
 const industries = industriesData;
 
 // ============================================================
-// THANK YOU PAGE (post-submission landing + slot booking)
-// Slots come from src/booking-slots.json, regenerated weekly by
-// scripts/update-booking-slots.py from Gerrit's Google Calendar.
+// THANK YOU PAGE: moved to src/MarketingPages.jsx (live slots from
+// /api/available-slots, shown only to server-qualified leads).
 // ============================================================
-const BOOKING_SLOTS = BOOKING_DATA.slots || [];
-
-function groupSlotsByDate(slots) {
-  const groups = [];
-  const seen = new Map();
-  for (const s of slots) {
-    if (!seen.has(s.date)) {
-      seen.set(s.date, groups.length);
-      groups.push({ date: s.date, slots: [] });
-    }
-    groups[seen.get(s.date)].slots.push(s);
-  }
-  return groups;
-}
-
-function ThankYou() {
-  const [params] = useSearchParams();
-  const navigate = useNavigate();
-  const formSource = params.get('form') || 'unknown';
-  const booked = params.get('booked') === '1';
-  const slotIso = params.get('slot') || '';
-
-  const [booking, setBooking] = React.useState(false);
-  const [bookingError, setBookingError] = React.useState(null);
-  const bookingStarted = React.useRef(false);
-  const bookingInFlight = React.useRef(false);
-  // application_confirmed now fires in useFormspreeAjax on a successful submit;
-  // slot_booked fires below on the booking API's success, deduped by eventId.
-  const onBookingFocus = () => {
-    if (bookingStarted.current) return;
-    bookingStarted.current = true;
-    trackFormStart('thank-you-slot-booking', { form_source: formSource });
-  };
-
-  async function handleBookingSubmit(e) {
-    e.preventDefault();
-    setBookingError(null);
-    setBooking(true);
-
-    const fd = new FormData(e.currentTarget);
-    const email = (fd.get('email') || '').toString().trim();
-    const slot = (fd.get('slot') || '').toString();
-
-    if (!email || !slot) {
-      setBookingError('Pick a slot and enter your email.');
-      setBooking(false);
-      return;
-    }
-
-    if (bookingInFlight.current) return;
-    bookingInFlight.current = true;
-    trackEvent('slot_booking_attempt', { form_source: formSource, slot_iso: slot });
-
-    try {
-      const resp = await fetch('/api/book-slot', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, slot, original_form: formSource }),
-      });
-      if (!resp.ok) {
-        const data = await resp.json().catch(() => ({}));
-        throw new Error(data.detail || data.error || `Server returned ${resp.status}`);
-      }
-      const data = await resp.json().catch(() => ({}));
-      trackOnce(`slot_booked:${data.eventId || slot}`, 'slot_booked', {
-        form_source: formSource,
-        slot_iso: slot,
-        booking_id: data.eventId || '',
-        ...attributionParams(),
-      });
-      navigate(`/thank-you?booked=1&slot=${encodeURIComponent(slot)}&form=${encodeURIComponent(formSource)}`);
-    } catch (err) {
-      bookingInFlight.current = false;
-      setBookingError(err?.message || 'Booking failed');
-      setBooking(false);
-    }
-  }
-
-  if (booked) {
-    const slot = BOOKING_SLOTS.find((s) => s.iso === slotIso);
-    return (
-      <div>
-        <Helmet>
-          <title>You're Booked | Benefique Tax & Accounting</title>
-          <meta name="robots" content="noindex" />
-        </Helmet>
-        <section className="bg-white py-20">
-          <div className="max-w-2xl mx-auto px-4 text-center">
-            <div className="text-5xl mb-6">📅</div>
-            <h1 className="text-4xl font-bold text-benefique-navy mb-4">You're booked.</h1>
-            <p className="text-xl text-gray-700 mb-6">
-              {slot ? <>Gerrit will see you on <strong>{slot.date}</strong> at <strong>{slot.display}</strong>.</> : 'Gerrit will be in touch shortly.'}
-            </p>
-            <p className="text-gray-600 mb-8">
-              Within the next hour you'll get a confirmation email with a Google Meet link and a quick 3-question prep doc so the 30 minutes is well-spent.
-            </p>
-            <div className="bg-benefique-orange/10 border border-benefique-orange/30 rounded-xl p-6 text-left">
-              <h3 className="font-bold text-benefique-navy mb-2">While you wait — see what we actually deliver:</h3>
-              <Link to="/radiology/intelligence-pack" className="text-benefique-orange font-semibold hover:underline">See a sample Intelligence Pack →</Link>
-            </div>
-          </div>
-        </section>
-      </div>
-    );
-  }
-
-  const slotGroups = groupSlotsByDate(BOOKING_SLOTS);
-  const hasSlots = slotGroups.length > 0;
-  const gridCols = slotGroups.length >= 2 ? 'md:grid-cols-2' : 'md:grid-cols-1';
-
-  return (
-    <div>
-      <Helmet>
-        <title>Thanks — Your Application Is In | Benefique Tax & Accounting</title>
-        <meta name="robots" content="noindex" />
-      </Helmet>
-
-      <section className="bg-white py-16">
-        <div className="max-w-3xl mx-auto px-4 text-center">
-          <div className="inline-flex items-center gap-2 bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-medium mb-6">
-            <span>✓</span> Got it
-          </div>
-          <h1 className="text-4xl md:text-5xl font-bold text-benefique-navy mb-4">
-            Thanks — your note's in.
-          </h1>
-          <p className="text-xl text-gray-700 mb-3">
-            Within 24 hours, Gerrit will email you back personally.
-          </p>
-          <p className="text-gray-600">
-            (Usually within the same business day — sometimes faster.)
-          </p>
-        </div>
-      </section>
-
-      {hasSlots && (
-        <section className="py-12 bg-gray-50">
-          <div className="max-w-3xl mx-auto px-4">
-            <div className="bg-white rounded-2xl p-8 border border-gray-100">
-              <div className="text-center mb-8">
-                <h2 className="text-2xl font-bold text-benefique-navy mb-2">
-                  Want to skip the back-and-forth?
-                </h2>
-                <p className="text-gray-600">
-                  Pick a 30-minute slot now and we'll talk live. No prep needed.
-                </p>
-                <p className="text-sm text-gray-500 mt-2">
-                  These are the next available openings on Gerrit's calendar.
-                </p>
-              </div>
-
-              <form
-                className="space-y-6"
-                onSubmit={handleBookingSubmit}
-                onFocus={onBookingFocus}
-              >
-                <input type="text" name="_gotcha" style={{ display: 'none' }} />
-
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">
-                    Your email <span className="text-red-500">*</span>
-                  </label>
-                  <input
-                    type="email"
-                    name="email"
-                    required
-                    placeholder="Same one you used a moment ago"
-                    className="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-benefique-orange focus:border-transparent"
-                  />
-                </div>
-
-                <div>
-                  <p className="text-sm font-medium text-gray-700 mb-3">Pick the next available slot:</p>
-
-                  <div className={`grid ${gridCols} gap-6`}>
-                    {slotGroups.map((group) => (
-                      <fieldset key={group.date}>
-                        <legend className="font-semibold text-benefique-navy mb-3">{group.date}</legend>
-                        <div className="space-y-2">
-                          {group.slots.map((slot) => (
-                            <label
-                              key={slot.iso}
-                              className="flex items-center gap-3 p-3 border border-gray-200 rounded-lg cursor-pointer hover:border-benefique-orange hover:bg-benefique-orange/5 transition"
-                            >
-                              <input type="radio" name="slot" value={slot.iso} required className="text-benefique-orange focus:ring-benefique-orange" />
-                              <span className="text-gray-700 font-medium">{slot.display}</span>
-                            </label>
-                          ))}
-                        </div>
-                      </fieldset>
-                    ))}
-                  </div>
-                </div>
-
-                {bookingError && (
-                  <div className="bg-red-50 border border-red-200 text-red-800 rounded-lg px-4 py-3 text-sm">
-                    Something went wrong: {bookingError}. Gerrit will reach out within 24 hours regardless.
-                  </div>
-                )}
-
-                <button
-                  type="submit"
-                  disabled={booking}
-                  className="w-full bg-benefique-orange text-white px-6 py-4 rounded-lg font-bold text-lg hover:bg-orange-600 transition disabled:opacity-60 disabled:cursor-not-allowed"
-                >
-                  {booking ? 'Booking...' : 'Book This Slot →'}
-                </button>
-
-                <p className="text-xs text-gray-500 text-center">
-                  All times Eastern. You'll get a Google Meet invite by email immediately.
-                </p>
-              </form>
-            </div>
-
-            <div className="text-center mt-8">
-              <p className="text-gray-600 text-sm">
-                Prefer to keep it async? No action needed — Gerrit will reach out within 24 hours.
-              </p>
-            </div>
-          </div>
-        </section>
-      )}
-
-      {!hasSlots && (
-        <section className="py-12 bg-gray-50">
-          <div className="max-w-2xl mx-auto px-4 text-center">
-            <div className="bg-white rounded-2xl p-8 border border-gray-100">
-              <p className="text-gray-700">
-                No open slots this week — Gerrit will be in touch within 24 hours to find a time.
-              </p>
-            </div>
-          </div>
-        </section>
-      )}
-    </div>
-  );
-}
 
 // ============================================================
 // CAREERS PAGE
@@ -4879,7 +4030,7 @@ export default function App() {
             <Route path="/blog" element={<Blog />} />
             <Route path="/blog/:slug" element={<BlogPost />} />
             <Route path="/contact" element={<Contact />} />
-            <Route path="/apply" element={<Navigate to="/contact" replace />} />
+            <Route path="/apply" element={<Apply />} />
             <Route path="/careers" element={<Careers />} />
             <Route path="/jobs" element={<Navigate to="/careers" replace />} />
             <Route path="/thank-you" element={<ThankYou />} />
@@ -4906,7 +4057,7 @@ export default function App() {
             
             {/* Service Pages */}
             <Route path="/services/real-time-accounting" element={<RealTimeAccountingPage />} />
-            <Route path="/services/fractional-cfo" element={<Services />} />
+            <Route path="/services/fractional-cfo" element={<FractionalCfoPage />} />
             <Route path="/radiology" element={<RadiologyLandingPage />} />
             <Route path="/radiology/intelligence-pack" element={<RadiologyIntelligencePack />} />
             <Route path="/radiology/line" element={<ReferralLinePage posts={blogPosts} />} />
