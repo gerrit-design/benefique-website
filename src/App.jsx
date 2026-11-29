@@ -45,7 +45,7 @@ function Nav() {
     <nav className="bg-white border-b border-gray-100 sticky top-0 z-50">
       <div className="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
         <Link to="/" className="flex flex-col">
-          <span className="text-2xl md:text-3xl font-black text-benefique-navy tracking-wider" style={{ fontFamily: 'Georgia, Times, serif' }}>BENEFIQUE<sup className="text-[0.45em] align-top ml-0.5 font-semibold tracking-normal">&trade;</sup></span>
+          <span className="text-2xl md:text-3xl font-black text-benefique-navy tracking-wider" style={{ fontFamily: 'Georgia, Times, serif' }}>BENEFIQUE<span className="font-semibold tracking-normal ml-0.5" style={{ fontSize: '0.38em', verticalAlign: '1.15em', lineHeight: 0 }}>&trade;</span></span>
           <span className="text-xs md:text-sm text-benefique-navy tracking-[0.3em] uppercase font-semibold">Intelligence</span>
           <span className="text-[10px] md:text-xs text-benefique-orange font-semibold italic mt-0.5">Accounting, tax and fractional CFO for multi-center imaging groups</span>
         </Link>
