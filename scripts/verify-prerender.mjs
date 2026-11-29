@@ -17,6 +17,7 @@ import { industries } from '../src/data/industries.js';
 import { locations } from '../src/data/locations.js';
 import { intelligenceIntro, intelligenceMethods } from '../src/data/intelligence.js';
 import { REVENUE_BAND, REVENUE_FLOOR, whoWeServe } from '../src/data/positioning.js';
+import { servicesCopy, fractionalCfoCopy, contactCopy, testimonialsCopy, realTimeCopy, comparison, dataSecurity, founder, scopeCard, outcomeProof } from '../src/data/site-copy.js';
 import { homeH1, homeHero, differenceSection, radiologyOpening, intelligencePageCopy, aboutIntelligenceSection } from '../src/data/connected-intelligence.js';
 
 const decode = (s) =>
@@ -428,6 +429,38 @@ for (const page of ['dist/radiology/index.html', 'dist/radiology/intelligence-pa
   );
 }
 
+
+// --- Lead-gating / differentiation pages (2026-11-29) ------------------------
+// These used to prerender an <h1> + one <p>. Each must now carry its real copy,
+// and none may carry a claim we have ruled out (HIPAA/BAA) or a dropped client.
+{
+  const pages = {
+    '/services': { min: 600, must: [servicesCopy.intro, comparison.heading, servicesCopy.layers[1].body, outcomeProof.caption] },
+    '/services/fractional-cfo': { min: 600, must: [fractionalCfoCopy.intro, fractionalCfoCopy.scope[1].body, founder.bio[0], dataSecurity.lead] },
+    '/services/real-time-accounting': { min: 250, must: [realTimeCopy.lede, realTimeCopy.faqs[0].a] },
+    '/contact': { min: 200, must: [contactCopy.intro, scopeCard.forHeading, scopeCard.notItems[0], founder.bio[0]] },
+    '/testimonials': { min: 200, must: [testimonialsCopy.intro, testimonialsCopy.healthcare[0].quote, outcomeProof.stats[3].label] },
+    '/': { min: 600, must: [comparison.heading, founder.bio[0]] },
+    '/radiology': { min: 600, must: [dataSecurity.lead, dataSecurity.points[1], founder.bio[0]] },
+  };
+  const bannedNew = ['HIPAA', 'BAA', 'Business Associate', 'Jamel', 'Longhorn', 'Insite', 'Eber', 'CPA firm Benefique', 'Benefique CPA'];
+  for (const [route, spec] of Object.entries(pages)) {
+    const file = route === '/' ? 'dist/index.html' : `dist${route}/index.html`;
+    if (!existsSync(dist(file))) { check(`${route} prerendered`, false, file); continue; }
+    const page = rootText(file);
+    const words = page.text.split(' ').length;
+    check(`${route} prerender has full body (${words} words >= ${spec.min})`, words >= spec.min);
+    check(`${route} prerender has exactly one <h1>`, (page.frag.match(/<h1[\s>]/g) || []).length === 1);
+    for (const sentence of spec.must) {
+      check(`${route} prerender contains "${norm(sentence).slice(0, 40)}…"`, page.text.includes(norm(sentence)));
+    }
+    const html = readFileSync(dist(file), 'utf-8');
+    const hits = bannedNew.filter((b) => new RegExp(`\\b${b}\\b`).test(html));
+    check(`no ruled-out terms in ${route}`, hits.length === 0, hits.join(', '));
+  }
+  // The intake and /apply exist as routes in the bundle
+  check('/apply prerendered', existsSync(dist('dist/apply/index.html')));
+}
 
 console.log(`\nwords: /radiology ${rad.text.split(' ').length}, pack ${pack.text.split(' ').length}`);
 console.log(failures === 0 ? '\nALL CHECKS PASSED' : `\n${failures} CHECK(S) FAILED`);

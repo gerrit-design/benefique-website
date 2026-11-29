@@ -1,3 +1,4 @@
+import { ATTEST_FAQ } from './positioning.js';
 // radiology.js — single source of truth for the /radiology hub.
 //
 // Imported by BOTH src/App.jsx (what a browser renders) and
@@ -181,6 +182,7 @@ export const radiologyFaqs = [
     q: 'Can you help us prepare for a lender or line-of-credit conversation?',
     a: 'Yes. We have built triple-reconciliation methodologies that align operational billing data, the accounting system, and bank-grade aged receivables — typically within 0.5% variance. This is the difference between a lender funding a seven-figure facility and a lender asking for another quarter of data.',
   },
+  ATTEST_FAQ,
 ];
 
 // The Intelligence Pack promo. Rendered as a card on /radiology and as a

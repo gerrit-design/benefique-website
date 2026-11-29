@@ -78,3 +78,9 @@ export const REVENUE_BANDS = [
 export const AUDIENCE_FAQ_ANSWER = `${
   AUDIENCE_PHRASE.charAt(0).toUpperCase() + AUDIENCE_PHRASE.slice(1)
 } doing ${REVENUE_BAND} in revenue, usually across two or more locations, who are profitable on paper but unclear on cash, unit economics or exit value — and whose accountant and billing company cannot answer per-payer, per-modality or per-claim profitability questions between them. Delivered as a flat-fee engagement, never billed by the hour.`;
+
+/** FAQ: how we work with an attest CPA firm. Used on /, /services, /services/fractional-cfo and /radiology. */
+export const ATTEST_FAQ = {
+  q: 'Do you work with our audit CPA firm?',
+  a: 'Yes. Benefique does not issue audit or review opinions; that is the attest CPA firm\u2019s role. When a lender, investor or buyer requires a GAAP audit or review, we deliver the audit-ready close, the supporting schedules and the PBC (prepared-by-client) list, and coordinate directly with your attest CPA through fieldwork.',
+};

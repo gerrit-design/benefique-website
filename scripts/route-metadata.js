@@ -22,6 +22,20 @@ import { locations } from '../src/data/locations.js';
 import { LINES, LINE_PATH, LINE_NAME, LINE_POSTS, postsAtStop } from '../src/data/referral-line.js';
 import { readFileSync } from 'fs';
 import {
+  servicesCopy,
+  fractionalCfoCopy,
+  realTimeCopy,
+  contactCopy,
+  testimonialsCopy,
+  applyCopy,
+  comparisonTableBlock,
+  founderBlocks,
+  dataSecurityBlocks,
+  outcomeProofBlocks,
+  scopeCardBlocks,
+} from '../src/data/site-copy.js';
+import { ATTEST_FAQ } from '../src/data/positioning.js';
+import {
   AUDIENCE_ONE_LINE,
   AUDIENCE_FAQ_ANSWER,
   whoWeServe,
@@ -82,8 +96,11 @@ const homeBody = [
   { p: foundationSection.intro },
   ...foundationSection.capabilities.map((c) => ({ h3: c.title, p: c.body })),
   { p: foundationSection.closing },
+  ...outcomeProofBlocks(),
+  comparisonTableBlock(),
+  ...founderBlocks(),
   { h2: 'Frequently Asked Questions' },
-  ...homeFaqs.map((f) => ({ h3: f.q, p: f.a })),
+  ...[...homeFaqs, ATTEST_FAQ].map((f) => ({ h3: f.q, p: f.a })),
 ];
 
 // The crawlable body for /radiology, assembled from the SAME arrays the React
@@ -119,6 +136,9 @@ const radiologyBody = [
   { links: [{ href: LINE_PATH, text: `Read the articles on the ${LINE_NAME}, stop by stop` }] },
   { h2: 'Proof' },
   { ul: radiologyProof.stats.map((stat) => `${stat.value} — ${stat.label}`) },
+  ...outcomeProofBlocks(),
+  ...dataSecurityBlocks(),
+  ...founderBlocks(),
   { p: radiologyProof.caption },
   {
     h2: radiologyPackPromo.heading,
@@ -319,12 +339,26 @@ const routes = [
     h1: homeH1,
     description: 'Benefique connects operational, billing and financial data for independent radiology and healthcare groups. Outsourced accounting, tax and fractional CFO expertise.',
     body: homeBody,
-    faq: homeFaqs.map((f) => ({ q: f.q, a: f.a })),
+    faq: [...homeFaqs, ATTEST_FAQ].map((f) => ({ q: f.q, a: f.a })),
   },
   {
     path: '/services',
-    title: 'Accounting & CFO Services | Benefique Tax & Accounting',
-    description: 'Stop touching QuickBooks. Stop guessing about cash. Stop being surprised in April. The accounting team that closes your books before you ask, and tells you what to do next — for healthcare practices and service businesses in South Florida.',
+    title: servicesCopy.title,
+    h1: servicesCopy.h1,
+    description: servicesCopy.description,
+    body: [
+      { p: servicesCopy.intro },
+      ...servicesCopy.layers.flatMap((l) => [
+        { h2: `${l.label}: ${l.title}`, p: l.tagline },
+        { p: l.body, ul: l.items },
+        ...(l.link ? [{ links: [{ href: l.link.href, text: l.link.text }] }] : []),
+      ]),
+      comparisonTableBlock(),
+      ...outcomeProofBlocks(),
+      { h2: 'Frequently Asked Questions', qa: servicesCopy.faqs },
+      { h2: servicesCopy.cta.heading, p: servicesCopy.cta.body, links: [{ href: '/apply', text: 'Apply for a discovery call' }, { href: '/radiology/intelligence-pack', text: 'See a sample Intelligence Pack' }] },
+    ],
+    faq: servicesCopy.faqs,
   },
   {
     path: '/about',
@@ -363,8 +397,23 @@ const routes = [
   },
   {
     path: '/contact',
-    title: 'Contact Benefique Tax & Accounting | Davie FL',
-    description: 'Get in touch with Benefique Tax & Accounting. Fractional CFO services, tax planning, and real-time accounting for healthcare practices and service businesses in South Florida.',
+    title: contactCopy.title,
+    h1: contactCopy.h1,
+    description: contactCopy.description,
+    body: [
+      { p: contactCopy.intro },
+      { links: [{ href: '/services/radiology/intake?ref=contact', text: contactCopy.imagingNote }] },
+      ...scopeCardBlocks(),
+      ...founderBlocks(),
+      { segs: [{ t: 'Or email ' }, { t: 'hello@benefique.com', href: 'mailto:hello@benefique.com' }, { t: '.' }] },
+    ],
+  },
+  {
+    path: '/apply',
+    title: applyCopy.title,
+    h1: applyCopy.h1,
+    description: applyCopy.description,
+    body: [{ links: applyCopy.paths.map((p) => ({ href: p.href, text: `${p.title}: ${p.body}` })) }],
   },
   {
     path: '/careers',
@@ -390,8 +439,17 @@ const routes = [
   },
   {
     path: '/testimonials',
-    title: 'Client Testimonials | Benefique Tax & Accounting',
-    description: 'Hear from healthcare practices and service businesses across South Florida about their experience with Benefique Tax & Accounting. Real results, real clients.',
+    title: testimonialsCopy.title,
+    h1: testimonialsCopy.h1,
+    description: testimonialsCopy.description,
+    body: [
+      { p: testimonialsCopy.intro },
+      ...outcomeProofBlocks(),
+      { h2: testimonialsCopy.healthcareHeading },
+      ...testimonialsCopy.healthcare.map((t) => ({ p: `\u201c${t.quote}\u201d — ${t.name}, ${t.industry}` })),
+      { h2: testimonialsCopy.legacyHeading, p: testimonialsCopy.legacyNote },
+      ...testimonialsCopy.legacy.map((t) => ({ p: `\u201c${t.quote}\u201d — ${t.name}, ${t.industry}` })),
+    ],
   },
 
   // Location pages
@@ -632,23 +690,38 @@ const routes = [
   // Service pages
   {
     path: '/services/real-time-accounting',
-    title: 'Real-Time Accounting Services | Benefique Tax & Accounting',
-    description: 'Stop waiting for monthly reports. Benefique delivers real-time financial dashboards, books closed by the 7th, and 24-hour response times for healthcare practices and service businesses.',
-    faq: [
-      { q: 'What does real-time accounting mean?', a: 'Real-time accounting means your books are updated continuously, not monthly. You have access to live dashboards showing cash position, receivables, payables, and profitability -- updated daily, not 30 days after the fact.' },
-      { q: 'How quickly are books closed each month?', a: 'We close books by the 7th of each month and schedule a review call by the 10th. You get actionable financial data while it\'s still relevant to current decisions.' },
-      { q: 'Do I need special software for real-time accounting?', a: 'No. We work with QuickBooks Online and build custom dashboards on top of your existing data. No new software to learn, no migration required.' },
+    title: 'Real-Time Accounting for Multi-Center Healthcare Groups | Benefique',
+    h1: realTimeCopy.h1,
+    description: 'Books closed by the 7th, decision-ready dashboards and answers within one business day, for multi-center imaging and healthcare groups.',
+    body: [
+      { p: realTimeCopy.lede },
+      { h2: 'The Old Way', ul: realTimeCopy.oldWay },
+      { h2: 'The Benefique Way', ul: realTimeCopy.newWay },
+      { h2: "What's Included" },
+      ...realTimeCopy.included.map((i) => ({ h3: i.title, p: i.desc })),
+      { h2: 'Frequently Asked Questions', qa: realTimeCopy.faqs },
+      { links: [{ href: '/apply', text: 'Apply for a discovery call' }, { href: '/services', text: 'All services' }] },
     ],
+    faq: realTimeCopy.faqs,
   },
   {
     path: '/services/fractional-cfo',
-    title: 'Fractional CFO Services | Benefique Tax & Accounting',
-    description: `Fractional CFO services for ${AUDIENCE_ONE_LINE}. Cash flow forecasting, financial strategy, KPI dashboards, and tax planning -- without the full-time CFO cost.`,
-    faq: [
-      { q: 'What does a fractional CFO do?', a: 'A fractional CFO provides executive-level financial strategy on a part-time basis. This includes cash flow forecasting, financial modeling, KPI development, tax strategy, and board-ready reporting -- without the $200K+ salary of a full-time CFO.' },
-      { q: 'How is a fractional CFO different from a bookkeeper or CPA?', a: 'A bookkeeper records transactions. A CPA files taxes. A fractional CFO provides forward-looking financial strategy -- helping you make better decisions about hiring, expansion, pricing, and cash management before problems arise.' },
-      { q: 'What size business needs a fractional CFO?', a: `We take new engagements from $5M in revenue, and most of our work is with ${AUDIENCE_ONE_LINE} across two or more locations. Below that, a good bookkeeper and an annual tax planner usually serve an owner better than a fractional CFO does.` },
+    title: fractionalCfoCopy.title,
+    h1: fractionalCfoCopy.h1,
+    description: fractionalCfoCopy.description,
+    body: [
+      { p: fractionalCfoCopy.intro },
+      { h2: fractionalCfoCopy.problemsHeading, ul: fractionalCfoCopy.problems },
+      { h2: fractionalCfoCopy.scopeHeading },
+      ...fractionalCfoCopy.scope.map((x) => ({ h3: x.title, p: x.body })),
+      { h2: fractionalCfoCopy.rhythmHeading, ul: fractionalCfoCopy.rhythm },
+      { links: [{ href: '/services#compare', text: 'How this compares with a generalist CFO, a dashboard or the three-vendor setup' }] },
+      ...outcomeProofBlocks(),
+      ...founderBlocks(),
+      { h2: 'Frequently Asked Questions', qa: fractionalCfoCopy.faqs },
+      { links: [{ href: '/services/radiology/intake?ref=fractional-cfo', text: 'Start the imaging intake' }, { href: '/apply', text: 'Apply for a discovery call' }] },
     ],
+    faq: fractionalCfoCopy.faqs,
   },
   {
     path: '/radiology',

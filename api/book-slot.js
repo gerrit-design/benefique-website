@@ -1,60 +1,55 @@
-// Books a 30-minute discovery call on Gerrit's Google Calendar.
-// Called by the slot picker on /thank-you. Creates the event with
-// the prospect as attendee, auto-generates a Google Meet link, and
-// fires Calendar's native email invite to both sides.
+// POST /api/book-slot — books a 30-minute discovery call on Gerrit's calendar.
 //
-// Required Vercel env vars (Production + Preview):
-//   GOOGLE_CLIENT_ID
-//   GOOGLE_CLIENT_SECRET
-//   GOOGLE_REFRESH_TOKEN     (one-time generated via scripts/get-production-token.py)
-//   GOOGLE_CALENDAR_OWNER    (optional, defaults to 'primary' — the calendar to book on)
-//   BOOKING_NOTIFY_FORMSPREE (optional, Formspree endpoint to also notify by email; default xlgvzwyo)
+// Body: { leadToken, email, slot }
+// Accepts a booking only when ALL of these hold:
+//   - leadToken is valid, unexpired, qualified, and its email matches `email`
+//     (the token is only minted by /api/submit-lead after Turnstile + scoring)
+//   - the slot passes the ET business-hours / weekday / lead-time rules
+//     (api/_lib/booking-rules.js — same rules the picker is built from)
+//   - the lead has no other upcoming booking
+//   - the slot is free on the live calendar at this moment
+// The event id is derived from (email, slot), so a double-click or a second
+// tab returns the same booking instead of creating a duplicate.
+//
+// Env (Production + Preview):
+//   GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, GOOGLE_REFRESH_TOKEN (calendar.events)
+//   GOOGLE_CALENDAR_OWNER    optional, default 'primary'
+//   LEAD_TOKEN_SECRET
+//   BOOKING_NOTIFY_FORMSPREE optional, default xlgvzwyo
 
-import { google } from 'googleapis';
+import crypto from 'node:crypto';
+import { calendarClient, busyForDay, CALENDAR_ID } from './_lib/google.js';
+import { slotRuleViolation, etParts, overlaps, SLOT_MINUTES, TZ, toEtIso, dateLabel, timeLabel } from './_lib/booking-rules.js';
+import { verifyLeadToken, emailKey, isValidEmail } from './_lib/lead.js';
 
-const TZ = 'America/New_York';
-const SLOT_MINUTES = 30;
 const NOTIFY_FORMSPREE = process.env.BOOKING_NOTIFY_FORMSPREE || 'https://formspree.io/f/xlgvzwyo';
 
-function getOAuthClient() {
-  const { GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, GOOGLE_REFRESH_TOKEN } = process.env;
-  if (!GOOGLE_CLIENT_ID || !GOOGLE_CLIENT_SECRET || !GOOGLE_REFRESH_TOKEN) {
-    throw new Error('Server not configured: missing GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, or GOOGLE_REFRESH_TOKEN');
-  }
-  const client = new google.auth.OAuth2(GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET);
-  client.setCredentials({ refresh_token: GOOGLE_REFRESH_TOKEN });
-  return client;
-}
-
-function isValidEmail(s) {
-  return typeof s === 'string' && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s);
-}
-
-function isValidIso(s) {
-  if (typeof s !== 'string') return false;
-  const t = Date.parse(s);
-  return Number.isFinite(t);
-}
-
+// Awaited (with a timeout): Vercel may freeze the function once the response
+// is sent, which would silently drop the "booking failed" alert.
 async function notifyByEmail(payload) {
   try {
     await fetch(NOTIFY_FORMSPREE, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams({
-        _subject: payload.subject,
-        email: payload.email,
-        slot: payload.slot,
-        original_form: payload.original_form || 'unknown',
-        booking_status: payload.status,
-        ...(payload.event_link ? { event_link: payload.event_link } : {}),
-        ...(payload.error ? { error_message: payload.error } : {}),
-      }).toString(),
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify(payload),
+      signal: AbortSignal.timeout(5000),
     });
   } catch (e) {
-    // best-effort notification; do not block on this failing
     console.error('Formspree notify failed:', e?.message);
   }
+}
+
+function eventIdFor(email, slotIso) {
+  // Calendar ids allow base32hex (0-9, a-v); hex is a subset.
+  return 'bq' + crypto.createHash('sha256').update(`${email}|${slotIso}`).digest('hex').slice(0, 40);
+}
+
+function slotInfo(start) {
+  return { iso: toEtIso(start), date: dateLabel(start), display: timeLabel(start) };
+}
+
+function meetLinkOf(ev) {
+  return ev.hangoutLink || ev.conferenceData?.entryPoints?.find((e) => e.entryPointType === 'video')?.uri || '';
 }
 
 export default async function handler(req, res) {
@@ -62,93 +57,136 @@ export default async function handler(req, res) {
     res.setHeader('Allow', 'POST');
     return res.status(405).json({ error: 'method_not_allowed' });
   }
+  res.setHeader('Cache-Control', 'no-store');
 
-  const body = req.body || {};
-  const email = (body.email || '').trim();
-  const slot = (body.slot || '').trim();
-  const original_form = (body.original_form || 'unknown').toString().slice(0, 80);
+  const body = req.body && typeof req.body === 'object' ? req.body : {};
+  const email = String(body.email || '').trim().toLowerCase();
+  const slotRaw = String(body.slot || '').trim();
 
-  if (!isValidEmail(email)) return res.status(400).json({ error: 'invalid_email' });
-  if (!isValidIso(slot)) return res.status(400).json({ error: 'invalid_slot' });
+  const lead = verifyLeadToken(body.leadToken);
+  if (!lead || lead.q !== true) return res.status(403).json({ error: 'not_authorized' });
+  if (!isValidEmail(email) || email !== lead.e) return res.status(403).json({ error: 'email_mismatch' });
 
-  const start = new Date(slot);
+  const start = new Date(slotRaw);
+  const violation = slotRuleViolation(start);
+  if (violation) return res.status(400).json({ error: violation });
   const end = new Date(start.getTime() + SLOT_MINUTES * 60_000);
+  const slot = slotInfo(start);
 
-  // Sanity bounds: not in the past, not more than 90 days out
-  const now = Date.now();
-  if (start.getTime() < now - 60_000) return res.status(400).json({ error: 'slot_in_past' });
-  if (start.getTime() > now + 90 * 86_400_000) return res.status(400).json({ error: 'slot_too_far_out' });
+  let calendar;
+  try {
+    calendar = calendarClient();
+  } catch {
+    return res.status(503).json({ error: 'booking_unavailable' });
+  }
+  const calendarId = CALENDAR_ID();
+  const eventId = eventIdFor(email, slot.iso);
+  const leadKey = emailKey(email);
 
   try {
-    const auth = getOAuthClient();
-    const calendar = google.calendar({ version: 'v3', auth });
+    // 1. Idempotency: this exact booking already exists?
+    try {
+      const existing = await calendar.events.get({ calendarId, eventId });
+      if (existing.data && existing.data.status !== 'cancelled') {
+        return res.status(200).json({ ok: true, duplicate: true, eventId, meetLink: meetLinkOf(existing.data), slot });
+      }
+    } catch (e) {
+      const st = e?.code || e?.response?.status;
+      if (st !== 404 && st !== 410) throw e;
+    }
 
-    const event = await calendar.events.insert({
-      calendarId: process.env.GOOGLE_CALENDAR_OWNER || 'primary',
-      conferenceDataVersion: 1,
-      sendUpdates: 'all',
-      requestBody: {
-        summary: `Benefique discovery call — ${email}`,
-        description: [
-          'Booked from benefique.com/thank-you',
-          `Original form: ${original_form}`,
-          `Prospect email: ${email}`,
-        ].join('\n'),
-        start: { dateTime: start.toISOString(), timeZone: TZ },
-        end: { dateTime: end.toISOString(), timeZone: TZ },
-        attendees: [{ email }],
-        conferenceData: {
-          createRequest: {
-            requestId: `bk-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
-            conferenceSolutionKey: { type: 'hangoutsMeet' },
-          },
-        },
-        reminders: {
-          useDefault: false,
-          overrides: [
-            { method: 'email', minutes: 60 },
-            { method: 'popup', minutes: 10 },
-          ],
-        },
+    // 2. One upcoming call per lead.
+    const prior = await calendar.events.list({
+      calendarId,
+      privateExtendedProperty: [`bq_lead=${leadKey}`],
+      timeMin: new Date().toISOString(),
+      singleEvents: true,
+      maxResults: 5,
+    });
+    const upcoming = (prior.data.items || []).find((ev) => ev.status !== 'cancelled');
+    if (upcoming) {
+      const s = new Date(upcoming.start?.dateTime || upcoming.start?.date);
+      return res.status(409).json({ error: 'already_booked', slot: slotInfo(s) });
+    }
+
+    // 3. Live availability for that exact half hour.
+    const p = etParts(start);
+    const busy = await busyForDay(calendar, { y: p.year, m: p.month, d: p.day });
+    if (overlaps(busy, start.getTime(), end.getTime())) return res.status(409).json({ error: 'slot_taken' });
+
+    // 4. Book. Description is visible to the prospect on their invite: context only, never the score.
+    const requestBody = {
+      id: eventId,
+      summary: `Benefique discovery call — ${lead.b || email}`,
+      description: [
+        'Booked from benefique.com/thank-you',
+        `Name: ${lead.n || ''}`,
+        `Organisation: ${lead.b || ''}`,
+        lead.ro ? `Role: ${lead.ro}` : null,
+        `Type: ${lead.o || ''}`,
+        `Centers: ${lead.c || ''}`,
+        `Revenue: ${lead.r || ''}`,
+        `Form: ${lead.f || ''}`,
+      ].filter(Boolean).join('\n'),
+      start: { dateTime: start.toISOString(), timeZone: TZ },
+      end: { dateTime: end.toISOString(), timeZone: TZ },
+      attendees: [{ email, displayName: lead.n || undefined }],
+      extendedProperties: { private: { bq_lead: leadKey, bq_source: 'thank-you' } },
+      conferenceData: {
+        createRequest: { requestId: eventId, conferenceSolutionKey: { type: 'hangoutsMeet' } },
       },
-    });
+      reminders: {
+        useDefault: false,
+        overrides: [
+          { method: 'email', minutes: 60 },
+          { method: 'popup', minutes: 10 },
+        ],
+      },
+    };
 
-    const eventLink = event.data.htmlLink || '';
-    const meetLink =
-      event.data.hangoutLink ||
-      event.data.conferenceData?.entryPoints?.find((e) => e.entryPointType === 'video')?.uri ||
-      '';
+    let event;
+    try {
+      event = await calendar.events.insert({ calendarId, conferenceDataVersion: 1, sendUpdates: 'all', requestBody });
+    } catch (e) {
+      const status = e?.code || e?.response?.status;
+      if (status !== 409) throw e;
+      // Same id exists: a concurrent request just created it (return it), or it
+      // was booked and later deleted (ids stay reserved) — rebook under a fresh id.
+      const existing = await calendar.events.get({ calendarId, eventId });
+      if (existing.data.status !== 'cancelled') {
+        return res.status(200).json({ ok: true, duplicate: true, eventId, meetLink: meetLinkOf(existing.data), slot });
+      }
+      requestBody.id = eventId + Date.now().toString(32);
+      requestBody.conferenceData.createRequest.requestId = requestBody.id;
+      event = await calendar.events.insert({ calendarId, conferenceDataVersion: 1, sendUpdates: 'all', requestBody });
+    }
 
-    // Fire-and-forget notification to Gerrit so it lands in the new Booking inbox too.
-    notifyByEmail({
-      subject: '📅 Auto-booked: discovery call confirmed',
+    await notifyByEmail({
+      _subject: `Auto-booked: discovery call — ${lead.b || email} — ${slot.date} ${slot.display}`,
       email,
-      slot,
-      original_form,
-      status: 'auto_booked',
-      event_link: eventLink,
+      name: lead.n,
+      business: lead.b,
+      slot: slot.iso,
+      original_form: lead.f,
+      booking_status: 'auto_booked',
+      event_link: event.data.htmlLink || '',
     });
 
-    return res.status(200).json({
-      ok: true,
-      eventId: event.data.id,
-      eventLink,
-      meetLink,
-    });
+    return res.status(200).json({ ok: true, eventId: event.data.id, meetLink: meetLinkOf(event.data), slot });
   } catch (err) {
     const message = err?.message || 'unknown_error';
     console.error('book-slot error:', message);
-
-    // Notify Gerrit so the booking isn't silently lost.
-    notifyByEmail({
-      subject: '⚠️ BOOKING FAILED — manual action needed',
+    await notifyByEmail({
+      _subject: 'BOOKING FAILED — manual action needed',
       email,
-      slot,
-      original_form,
-      status: 'auto_book_failed',
-      error: message,
+      name: lead.n,
+      business: lead.b,
+      slot: slot.iso,
+      original_form: lead.f,
+      booking_status: 'auto_book_failed',
+      error_message: message.slice(0, 500),
     });
-
-    return res.status(500).json({ error: 'booking_failed', detail: message });
+    // Never echo Google's error text to the browser.
+    return res.status(500).json({ error: 'booking_failed' });
   }
 }
