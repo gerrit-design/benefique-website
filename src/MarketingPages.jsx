@@ -140,7 +140,7 @@ export function FractionalCfoPage() {
     '@type': 'Service',
     name: 'Fractional CFO for Multi-Center Imaging & Healthcare Groups',
     serviceType: 'Fractional CFO',
-    provider: { '@type': 'Organization', name: 'Benefique Tax & Accounting', url: SITE },
+    provider: { '@type': 'Organization', name: 'Benefique Intelligence', url: SITE },
     areaServed: 'US',
     description: c.description,
   };

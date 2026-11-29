@@ -161,7 +161,7 @@ const radiologyBody = [
 ];
 
 const SITE = 'https://www.benefique.com';
-const DEFAULT_OG_IMAGE = `${SITE}/images/logo-full.jpg`;
+const DEFAULT_OG_IMAGE = `${SITE}/images/brand/benefique-intelligence-og.png`;
 
 // Crawlable body for /radiology/intelligence-pack. Same computed model the
 // React page renders, so the numbers a crawler reads are the numbers a visitor
@@ -392,8 +392,8 @@ const routes = [
   },
   {
     path: '/blog',
-    title: 'Blog | Tax Tips & Financial Insights | Benefique',
-    description: 'Expert tax tips, cash flow strategies, and financial insights for healthcare practices and service businesses. Practical advice from Benefique Tax & Accounting in Davie, FL.',
+    title: 'The Intelligence Library | Benefique Intelligence',
+    description: 'Case studies and frameworks on profit, cash, payers, collections and tax for independent, multi-center imaging and healthcare groups, from Benefique Intelligence.',
   },
   {
     path: '/contact',
@@ -428,9 +428,9 @@ const routes = [
       employmentType: 'FULL_TIME',
       hiringOrganization: {
         '@type': 'Organization',
-        name: 'Benefique Tax & Accounting',
+        name: 'Benefique Intelligence',
         sameAs: 'https://www.benefique.com',
-        logo: `${SITE}/images/logo-full.jpg`,
+        logo: `${SITE}/images/brand/benefique-intelligence-logo.png`,
       },
       jobLocationType: 'TELECOMMUTE',
       applicantLocationRequirements: { '@type': 'Country', name: 'South Africa' },
@@ -638,7 +638,7 @@ const routes = [
   // Tool pages
   {
     path: '/tools/concierge-simulator',
-    title: 'Concierge Medicine Financial Simulator | Benefique Tax & Accounting',
+    title: 'Concierge Medicine Financial Simulator | Benefique Intelligence',
     description: 'Interactive financial model for concierge medical practices. See how your P&L and cash flow change as you grow your patient panel. Adjust membership fees, costs, and physician salary.',
     schema: {
       '@context': 'https://schema.org',
@@ -649,13 +649,13 @@ const routes = [
       applicationCategory: 'FinanceApplication',
       operatingSystem: 'Web',
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-      author: { '@type': 'Organization', name: 'Benefique Tax & Accounting', url: SITE },
+      author: { '@type': 'Organization', name: 'Benefique Intelligence', url: SITE },
     },
   },
 
   {
     path: '/tools/radiology-profit-simulator',
-    title: 'Radiology Profit Simulator | Benefique Tax & Accounting',
+    title: 'Radiology Profit Simulator | Benefique Intelligence',
     description: 'Interactive contribution-margin and cash-timing simulator for outpatient imaging centers. Move volume, price, cost per scan and DSO to see why cutting "below-cost" scans can halve your profit, and whether that profit turns into cash.',
     schema: {
       '@context': 'https://schema.org',
@@ -666,7 +666,7 @@ const routes = [
       applicationCategory: 'FinanceApplication',
       operatingSystem: 'Web',
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-      author: { '@type': 'Organization', name: 'Benefique Tax & Accounting', url: SITE },
+      author: { '@type': 'Organization', name: 'Benefique Intelligence', url: SITE },
     },
   },
 
@@ -683,7 +683,7 @@ const routes = [
       applicationCategory: 'FinanceApplication',
       operatingSystem: 'Web',
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-      author: { '@type': 'Organization', name: 'Benefique Tax & Accounting', url: SITE },
+      author: { '@type': 'Organization', name: 'Benefique Intelligence', url: SITE },
     },
   },
 
@@ -739,8 +739,8 @@ const routes = [
           name: 'Radiology CFO Intelligence — Case Studies & Frameworks',
           description: 'Financial intelligence case studies for multi-center radiology and imaging groups: PET tracer economics, revenue cycle and DSO, payer mix, per-claim profitability, multi-site scaling, and M&A / exit readiness.',
           about: ['Radiology', 'Diagnostic imaging center', 'Fractional CFO', 'Medical revenue cycle', 'PET imaging'],
-          isPartOf: { '@type': 'WebSite', name: 'Benefique Tax & Accounting', url: SITE },
-          publisher: { '@type': 'Organization', name: 'Benefique Tax & Accounting', url: SITE },
+          isPartOf: { '@type': 'WebSite', name: 'Benefique Intelligence', url: SITE },
+          publisher: { '@type': 'Organization', name: 'Benefique Intelligence', url: SITE },
         },
         {
           '@type': 'BreadcrumbList',
@@ -795,8 +795,8 @@ const routes = [
           name: `The ${LINE_NAME}`,
           description: 'Radiology articles mapped to the stop they address on the imaging center operations line and financial line.',
           about: ['Imaging center data analytics', 'Radiology revenue cycle', 'Diagnostic imaging center operations'],
-          isPartOf: { '@type': 'WebSite', name: 'Benefique Tax & Accounting', url: SITE },
-          publisher: { '@type': 'Organization', name: 'Benefique Tax & Accounting', url: SITE },
+          isPartOf: { '@type': 'WebSite', name: 'Benefique Intelligence', url: SITE },
+          publisher: { '@type': 'Organization', name: 'Benefique Intelligence', url: SITE },
         },
         {
           '@type': 'BreadcrumbList',
@@ -832,7 +832,7 @@ const routes = [
           url: `${SITE}/intelligence`,
           name: ic.h1,
           description: ic.description,
-          isPartOf: { '@type': 'WebSite', name: 'Benefique Tax & Accounting', url: SITE },
+          isPartOf: { '@type': 'WebSite', name: 'Benefique Intelligence', url: SITE },
           about: { '@type': 'Thing', name: 'Benefique Intelligence' },
         },
         {
@@ -848,7 +848,7 @@ const routes = [
           name: 'Benefique Intelligence',
           serviceType: 'Financial and operational intelligence within an accounting, tax and fractional CFO engagement',
           description: ic.lede,
-          provider: { '@type': 'Organization', name: 'Benefique Tax & Accounting', url: SITE },
+          provider: { '@type': 'Organization', name: 'Benefique Intelligence', url: SITE },
           audience: { '@type': 'BusinessAudience', name: 'Independent, multi-center imaging and healthcare groups' },
         },
         {
@@ -891,7 +891,7 @@ const routes = [
           url: `${SITE}/knowledge`,
           name: 'Benefique Knowledge Map',
           description: 'A two-branch map of Benefique financial intelligence: Healthcare (radiology, veterinary, concierge, dental) and Services (fractional CFO, tax, bookkeeping, M&A, R&D, and the industries we serve).',
-          isPartOf: { '@type': 'WebSite', name: 'Benefique Tax & Accounting', url: SITE },
+          isPartOf: { '@type': 'WebSite', name: 'Benefique Intelligence', url: SITE },
         },
         {
           '@type': 'BreadcrumbList',

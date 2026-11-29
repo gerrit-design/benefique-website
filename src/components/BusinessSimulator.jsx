@@ -1062,7 +1062,7 @@ export default function BusinessSimulator() {
         <p className="text-xs text-gray-400 text-center">
           This tool is for educational purposes only and does not constitute financial or tax advice.
           Industry benchmarks are illustrative. Consult a qualified professional before making business decisions.
-          &copy; {new Date().getFullYear()} Benefique Tax & Accounting, Davie, FL.
+          &copy; {new Date().getFullYear()} Benefique Intelligence, Davie, FL.
         </p>
       </div>
     </div>

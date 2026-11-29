@@ -482,7 +482,7 @@ export default function ConciergeSimulator() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-slate-50 to-white">
       <Helmet>
-        <title>Concierge Medicine Financial Simulator | Benefique Tax & Accounting</title>
+        <title>Concierge Medicine Financial Simulator | Benefique Intelligence</title>
         <meta name="description" content="Interactive financial model for concierge medical practices. See how your P&L and cash flow change as you grow your patient panel. Adjust membership fees, costs, and physician salary to model your practice." />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://www.benefique.com/tools/concierge-simulator" />
@@ -875,7 +875,7 @@ export default function ConciergeSimulator() {
         <p className="text-xs text-gray-400 text-center">
           This tool is for educational purposes only and does not constitute financial or tax advice.
           Consult a qualified professional before making business decisions.
-          &copy; {new Date().getFullYear()} Benefique Tax & Accounting, Davie, FL.
+          &copy; {new Date().getFullYear()} Benefique Intelligence, Davie, FL.
         </p>
       </div>
     </div>
