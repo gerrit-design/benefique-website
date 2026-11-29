@@ -146,7 +146,7 @@ export default function RadiologySimulator() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-slate-50 to-white">
       <Helmet>
-        <title>Radiology Profit Simulator | Benefique Tax & Accounting</title>
+        <title>Radiology Profit Simulator | Benefique Intelligence</title>
         <meta name="description" content="Interactive contribution-margin and cash-timing simulator for outpatient imaging centers. Move volume, price, variable and fixed cost per scan, and DSO to see what drives profit — and whether it turns into cash." />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://www.benefique.com/tools/radiology-profit-simulator" />
@@ -432,7 +432,7 @@ export default function RadiologySimulator() {
         {/* ==================== FOOTER NOTE ==================== */}
         <p className="text-xs text-gray-400 text-center">
           This tool is for educational purposes only and uses generic, anonymized industry anchors — not any single practice's data.
-          It does not constitute financial or tax advice. &copy; {new Date().getFullYear()} Benefique Tax &amp; Accounting, Davie, FL.
+          It does not constitute financial or tax advice. &copy; {new Date().getFullYear()} Benefique Intelligence, Davie, FL.
         </p>
       </div>
     </div>

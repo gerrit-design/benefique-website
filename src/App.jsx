@@ -45,7 +45,7 @@ function Nav() {
     <nav className="bg-white border-b border-gray-100 sticky top-0 z-50">
       <div className="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
         <Link to="/" className="flex flex-col">
-          <span className="text-2xl md:text-3xl font-black text-benefique-navy tracking-wider" style={{ fontFamily: 'Georgia, Times, serif' }}>BENEFIQUE</span>
+          <span className="text-2xl md:text-3xl font-black text-benefique-navy tracking-wider" style={{ fontFamily: 'Georgia, Times, serif' }}>BENEFIQUE<sup className="text-[0.45em] align-top ml-0.5 font-semibold tracking-normal">&trade;</sup></span>
           <span className="text-xs md:text-sm text-benefique-navy tracking-[0.3em] uppercase font-semibold">Intelligence</span>
           <span className="text-[10px] md:text-xs text-benefique-orange font-semibold italic mt-0.5">Accounting, tax and fractional CFO for multi-center imaging groups</span>
         </Link>
@@ -263,11 +263,12 @@ function Home() {
   const localBusinessSchema = {
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
-    'name': 'Benefique Tax & Accounting',
+    'name': 'Benefique Intelligence',
+    'alternateName': 'Benefique Tax & Accounting',
     'description': 'Full-service accounting, tax planning, and fractional CFO services for healthcare practices and service businesses in South Florida.',
     'url': 'https://www.benefique.com',
-    'logo': 'https://www.benefique.com/images/logo-full.jpg',
-    'image': 'https://www.benefique.com/images/logo-full.jpg',
+    'logo': 'https://www.benefique.com/images/brand/benefique-intelligence-logo.png',
+    'image': 'https://www.benefique.com/images/brand/benefique-intelligence-og.png',
     'email': 'hello@benefique.com',
     'address': {
       '@type': 'PostalAddress',
@@ -2811,7 +2812,7 @@ function KnowledgeMap() {
         url: `${SITE}/knowledge`,
         name: 'Benefique Knowledge Map',
         description: 'A two-branch map of Benefique financial intelligence: Healthcare (radiology, veterinary, concierge, dental) and Services (fractional CFO, tax, bookkeeping, M&A, R&D, and the industries we serve).',
-        isPartOf: { '@type': 'WebSite', name: 'Benefique Tax & Accounting', url: SITE },
+        isPartOf: { '@type': 'WebSite', name: 'Benefique Intelligence', url: SITE },
       },
       {
         '@type': 'BreadcrumbList',
@@ -2941,7 +2942,7 @@ function IntelligencePage() {
         url: `${SITE}/intelligence`,
         name: c.h1,
         description: c.description,
-        isPartOf: { '@type': 'WebSite', name: 'Benefique Tax & Accounting', url: SITE },
+        isPartOf: { '@type': 'WebSite', name: 'Benefique Intelligence', url: SITE },
         about: { '@type': 'Thing', name: 'Benefique Intelligence' },
       },
       {
@@ -2957,7 +2958,7 @@ function IntelligencePage() {
         name: 'Benefique Intelligence',
         serviceType: 'Financial and operational intelligence within an accounting, tax and fractional CFO engagement',
         description: c.lede,
-        provider: { '@type': 'Organization', name: 'Benefique Tax & Accounting', url: SITE },
+        provider: { '@type': 'Organization', name: 'Benefique Intelligence', url: SITE },
         audience: { '@type': 'BusinessAudience', name: 'Independent, multi-center imaging and healthcare groups' },
       },
       {
@@ -3154,8 +3155,8 @@ function RadiologyLandingPage() {
         name: 'Radiology CFO Intelligence — Case Studies & Frameworks',
         description: 'Financial intelligence case studies for multi-center radiology and imaging groups: PET tracer economics, revenue cycle and DSO, payer mix, per-claim profitability, multi-site scaling, and M&A/exit readiness.',
         about: ['Radiology', 'Diagnostic imaging center', 'Fractional CFO', 'Medical revenue cycle', 'PET imaging'],
-        isPartOf: { '@type': 'WebSite', name: 'Benefique Tax & Accounting', url: SITE },
-        publisher: { '@type': 'Organization', name: 'Benefique Tax & Accounting', url: SITE },
+        isPartOf: { '@type': 'WebSite', name: 'Benefique Intelligence', url: SITE },
+        publisher: { '@type': 'Organization', name: 'Benefique Intelligence', url: SITE },
       },
       {
         '@type': 'BreadcrumbList',
@@ -3770,7 +3771,7 @@ function Careers() {
     employmentType: 'FULL_TIME',
     hiringOrganization: {
       '@type': 'Organization',
-      name: 'Benefique Tax & Accounting',
+      name: 'Benefique Intelligence',
       sameAs: 'https://www.benefique.com',
     },
     jobLocationType: 'TELECOMMUTE',

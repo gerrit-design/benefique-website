@@ -220,19 +220,19 @@ function buildArticleSchema(slug, meta) {
           honorificSuffix: 'EA',
           jobTitle: 'Founder & Fractional CFO',
           url: `${SITE}/about`,
-          worksFor: { '@type': 'Organization', name: 'Benefique Tax & Accounting', url: SITE },
+          worksFor: { '@type': 'Organization', name: 'Benefique Intelligence', url: SITE },
         }
       : {
           '@type': 'Organization',
-          name: 'Benefique Tax & Accounting',
+          name: 'Benefique Intelligence',
           url: SITE,
         },
     datePublished: meta.date,
     dateModified: meta.date,
     publisher: {
       '@type': 'Organization',
-      name: 'Benefique Tax & Accounting',
-      logo: { '@type': 'ImageObject', url: `${SITE}/images/logo-full.jpg` },
+      name: 'Benefique Intelligence',
+      logo: { '@type': 'ImageObject', url: `${SITE}/images/brand/benefique-intelligence-logo.png` },
     },
     image: `${SITE}${meta.featuredImage}`,
     mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE}/blog/${slug}` },
@@ -270,7 +270,7 @@ function generateHTML({ title, description, canonical, ogType, ogImage, schemas,
     <meta property="og:description" content="${safeDesc}">
     <meta property="og:image" content="${safeOgImage}">
     <meta property="og:locale" content="en_US">
-    <meta property="og:site_name" content="Benefique Tax & Accounting">
+    <meta property="og:site_name" content="Benefique Intelligence">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="${safeTitle}">
     <meta name="twitter:description" content="${safeDesc}">

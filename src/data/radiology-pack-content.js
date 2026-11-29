@@ -249,7 +249,7 @@ export const packFaqs = [
   },
   {
     q: 'Who does the work?',
-    a: 'Benefique Tax & Accounting, led by Gerrit Disbergen, EA. Engagements run remotely off the systems you already have; our current imaging work spans Florida and Texas.',
+    a: 'Benefique Intelligence, led by Gerrit Disbergen, EA. Engagements run remotely off the systems you already have; our current imaging work spans Florida and Texas.',
   },
   {
     q: 'What does an engagement cost?',
@@ -267,9 +267,9 @@ export const packSchema = {
       name: 'The Radiology Intelligence Pack — a worked, illustrative example',
       description:
         'A fully illustrative walkthrough of the reporting an independent multi-center imaging group receives from Benefique: net revenue per scan by center, days to cash by payer rail, and the complete report library. All figures are synthetic; no client, payer or patient data is used.',
-      isPartOf: { '@type': 'WebSite', name: 'Benefique Tax & Accounting', url: SITE },
+      isPartOf: { '@type': 'WebSite', name: 'Benefique Intelligence', url: SITE },
       about: ['Diagnostic imaging center', 'Radiology practice management', 'Revenue cycle management', 'Fractional CFO'],
-      publisher: { '@type': 'Organization', name: 'Benefique Tax & Accounting', url: SITE },
+      publisher: { '@type': 'Organization', name: 'Benefique Intelligence', url: SITE },
     },
     {
       '@type': 'BreadcrumbList',

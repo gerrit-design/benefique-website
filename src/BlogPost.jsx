@@ -995,7 +995,7 @@ export const blogPosts = {
     file: '/content/blogs/davie-accounting-services.md',
     title: 'Davie Accounting Services for Healthcare Practices & Service-Based Businesses',
     date: '2026-02-12',
-    author: 'Benefique Tax & Accounting',
+    author: 'Benefique Intelligence',
     excerpt: 'Expert accounting services in Davie, FL for healthcare practices (radiology, surgery, dental, vet, pain clinics) and service businesses (law, marine, IT). Real-time reporting, monthly closes, 24-hour response. Tax planning + bookkeeping.',
     categories: ['Accounting Services', 'Local Business', 'Tax Planning'],
     readTime: '14 min read',
@@ -1005,7 +1005,7 @@ export const blogPosts = {
     file: '/content/blogs/radiology-collections-dashboard-case-study.md',
     title: 'Case Study: Real-Time Collections Intelligence System for Multi-Center Radiology Group',
     date: '2026-02-23',
-    author: 'Benefique Tax & Accounting',
+    author: 'Benefique Intelligence',
     excerpt: 'How we built interactive dashboards that identified a 30% revenue decline, eliminated the \'seasonality excuse,\' and quantified a multi-million dollar A/R crisis for a six-center diagnostic imaging group.',
     categories: ['Case Studies', 'CFO Services', 'Healthcare'],
     readTime: '14 min read',
@@ -1015,7 +1015,7 @@ export const blogPosts = {
     file: '/content/blogs/dashboards-that-get-used.md',
     title: 'Real-Time Dashboards That Actually Get Used',
     date: '2026-01-31',
-    author: 'Benefique Tax & Accounting',
+    author: 'Benefique Intelligence',
     excerpt: 'Most business owners ignore their financial reports because they\'re boring PDFs full of numbers. Here\'s how we designed dashboards that clients check daily—and why it matters.',
     categories: ['Best Practices', 'CFO Services', 'Financial Reporting'],
     readTime: '18 min read',
@@ -1025,7 +1025,7 @@ export const blogPosts = {
     file: '/content/blogs/ai-powered-cash-flow-intelligence.md',
     title: 'AI-Powered Cash Flow Intelligence: How Real-Time Data Fixes Your Biggest Business Problem',
     date: '2026-03-01',
-    author: 'Benefique Tax & Accounting',
+    author: 'Benefique Intelligence',
     excerpt: 'Your biggest business problem isn\'t profit. It\'s cash flow. Discover how AI-powered data synthesis and real-time financial intelligence give SMB owners Fortune 500-level visibility into cash conversion cycles, working capital, and the metrics that actually control their cash position.',
     categories: ['Cash Flow Advisory', 'AI Accounting', 'Financial Intelligence'],
     readTime: '22 min read',
@@ -1035,7 +1035,7 @@ export const blogPosts = {
     file: '/content/blogs/improve-dso-without-sacrificing-relationships.md',
     title: '5 Ways to Reduce DSO in 30 Days Without Losing Clients',
     date: '2026-03-03',
-    author: 'Benefique Tax & Accounting',
+    author: 'Benefique Intelligence',
     excerpt: 'The average small business has $84,000 in unpaid invoices. These 5 strategies cut collection time without damaging relationships \u2014 most see results within 30 days. Includes the email template that works.',
     categories: ['Cash Flow Advisory', 'Accounts Receivable'],
     readTime: '10 min read',
@@ -1045,7 +1045,7 @@ export const blogPosts = {
     file: '/content/blogs/real-time-financial-dashboards-healthcare-practices.md',
     title: '10 KPIs Every Healthcare Practice Should Track Daily (Not Monthly)',
     date: '2026-03-05',
-    author: 'Benefique Tax & Accounting',
+    author: 'Benefique Intelligence',
     excerpt: 'Collection rate, AR aging, overhead ratio, DSO, cash runway \u2014 these 10 KPIs should update daily, not monthly. With specific benchmarks for dental, radiology, and physician practices so you know exactly where your numbers should be.',
     categories: ['Cash Flow Advisory', 'Healthcare Finance', 'Financial Intelligence'],
     readTime: '11 min read',
@@ -1055,7 +1055,7 @@ export const blogPosts = {
     file: '/content/blogs/how-to-calculate-cash-conversion-cycle.md',
     title: 'Cash Conversion Cycle: How to Calculate CCC for Service Businesses',
     date: '2026-03-04',
-    author: 'Benefique Tax & Accounting',
+    author: 'Benefique Intelligence',
     excerpt: 'The Cash Conversion Cycle tells you how many days cash is trapped between paying expenses and collecting revenue. For service businesses: CCC = DSO - DPO. Calculate yours in 5 minutes from QuickBooks.',
     categories: ['Cash Flow Advisory', 'Financial Intelligence'],
     readTime: '9 min read',
@@ -1086,7 +1086,7 @@ export const blogPosts = {
     file: '/content/blogs/why-monthly-reports-too-late.md',
     title: 'Why Monthly Financial Reports Are Already Too Late',
     date: '2026-03-03',
-    author: 'Benefique Tax & Accounting',
+    author: 'Benefique Intelligence',
     excerpt: 'By the time your accountant sends last month\'s P&L, the cash problem it reveals has been compounding for 30 days. One client discovered a $41K cash drain that a monthly report caught 3 weeks too late. Here\'s what real-time visibility looks like instead.',
     categories: ['Cash Flow Advisory', 'Financial Intelligence'],
     readTime: '10 min read',
@@ -1116,7 +1116,7 @@ export const blogPosts = {
     file: '/content/blogs/cash-flow-management-healthcare-service-businesses-broward-county.md',
     title: 'Why Your Broward County Practice Is Profitable on Paper but Can\'t Make Payroll',
     date: '2026-02-26',
-    author: 'Gerrit Disbergen, Benefique Tax & Accounting',
+    author: 'Gerrit Disbergen, Benefique Intelligence',
     excerpt: 'Medical practices wait 30-90 days for insurance reimbursement. Service firms chase invoices for months. Learn how Davie-based Benefique helps healthcare and professional services businesses across Broward County fix cash flow, collect faster, and stop running out of money.',
     categories: ['Cash Flow Advisory', 'Healthcare Finance', 'Professional Services'],
     readTime: '22 min read',
@@ -1908,7 +1908,7 @@ function BlogPost() {
               <div>
                 <h3 className="text-xl font-bold text-benefique-navy mb-2">{post.author}</h3>
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  Gerrit is an Enrolled Agent and founder of Benefique Tax & Accounting, specializing in helping South Florida business owners with tax strategy, CFO services, and financial clarity.
+                  Gerrit is an Enrolled Agent and founder of Benefique Intelligence: accounting, tax and fractional CFO for independent, multi-center imaging and healthcare groups.
                 </p>
                 <a 
                   href="/about" 
