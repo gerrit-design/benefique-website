@@ -14,6 +14,7 @@ import {
   radiologyProof,
 } from '../src/data/radiology.js';
 import { industries } from '../src/data/industries.js';
+import { NOINDEX_PATHS } from './route-metadata.js';
 import { locations } from '../src/data/locations.js';
 import { intelligenceIntro, intelligenceMethods } from '../src/data/intelligence.js';
 import { REVENUE_BAND, REVENUE_FLOOR, whoWeServe } from '../src/data/positioning.js';
@@ -460,6 +461,20 @@ for (const page of ['dist/radiology/index.html', 'dist/radiology/intelligence-pa
   }
   // The intake and /apply exist as routes in the bundle
   check('/apply prerendered', existsSync(dist('dist/apply/index.html')));
+}
+
+
+// Legacy city/industry pages: noindex in the HTML, X-Robots-Tag in vercel.json, absent from the sitemap
+{
+  const sitemap = readFileSync(dist('dist/sitemap.xml'), 'utf-8');
+  const vercel = JSON.parse(readFileSync(dist('vercel.json'), 'utf-8'));
+  for (const p of NOINDEX_PATHS) {
+    const file = dist(`dist${p}/index.html`);
+    check(`${p} prerendered with noindex`, existsSync(file) && readFileSync(file, 'utf-8').includes('<meta name="robots" content="noindex, follow">'));
+    check(`${p} absent from sitemap`, !sitemap.includes(`<loc>https://www.benefique.com${p}</loc>`));
+    check(`${p} has X-Robots-Tag noindex`, (vercel.headers || []).some((h) => h.source === p && h.headers.some((x) => x.key === 'X-Robots-Tag' && /noindex/.test(x.value))));
+  }
+  check('radiology still indexable', readFileSync(dist('dist/radiology/index.html'), 'utf-8').includes('<meta name="robots" content="index, follow">'));
 }
 
 console.log(`\nwords: /radiology ${rad.text.split(' ').length}, pack ${pack.text.split(' ').length}`);

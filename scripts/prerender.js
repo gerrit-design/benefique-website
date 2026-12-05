@@ -8,7 +8,7 @@ import { dirname, join, resolve } from 'path';
 import { fileURLToPath } from 'url';
 import matter from 'gray-matter';
 import { marked } from 'marked';
-import { routes, SITE, DEFAULT_OG_IMAGE } from './route-metadata.js';
+import { routes, SITE, DEFAULT_OG_IMAGE, NOINDEX_PATHS } from './route-metadata.js';
 import { LINE_PATH, LINE_NAME, LINE_POSTS, stopFor } from '../src/data/referral-line.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -240,7 +240,7 @@ function buildArticleSchema(slug, meta) {
   });
 }
 
-function generateHTML({ title, description, canonical, ogType, ogImage, schemas, rootContent }) {
+function generateHTML({ title, description, canonical, ogType, ogImage, schemas, rootContent, noindex }) {
   const safeTitle = escapeHtml(title);
   const safeDesc = escapeHtml(description);
   const safeCanonical = escapeHtml(canonical);
@@ -262,7 +262,7 @@ function generateHTML({ title, description, canonical, ogType, ogImage, schemas,
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>${safeTitle}</title>
     <meta name="description" content="${safeDesc}">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="${noindex ? 'noindex, follow' : 'index, follow'}">
     <link rel="canonical" href="${safeCanonical}">
     <meta property="og:type" content="${ogType || 'website'}">
     <meta property="og:url" content="${safeCanonical}">
@@ -386,6 +386,7 @@ for (const route of routes) {
     ogImage: route.ogImage || DEFAULT_OG_IMAGE,
     schemas,
     rootContent,
+    noindex: NOINDEX_PATHS.includes(route.path),
   });
 
   if (route.path === '/') {
