@@ -2,6 +2,19 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "trailingSlash": false,
+  "headers": [
+    { "source": "/davie-accounting", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }] },
+    { "source": "/plantation-accounting", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }] },
+    { "source": "/weston-accounting", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }] },
+    { "source": "/weston-bookkeeping", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }] },
+    { "source": "/miramar-accounting", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }] },
+    { "source": "/fort-lauderdale-accounting", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }] },
+    { "source": "/aventura-accounting", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }] },
+    { "source": "/hollywood-accounting", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }] },
+    { "source": "/industries/dental", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }] },
+    { "source": "/industries/veterinary", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }] },
+    { "source": "/industries/marine-services", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }] }
+  ],
   "redirects": [
     { "source": "/services/radiology", "destination": "/radiology", "statusCode": 301 },
     { "source": "/go/radiology-pl", "destination": "/blog/radiology-cost-per-scan-1d-2d-3d?utm_source=linkedin&utm_medium=social&utm_campaign=radiology-pl", "statusCode": 302 },

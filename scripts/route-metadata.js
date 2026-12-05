@@ -331,6 +331,23 @@ const referralLineBody = [
   ]),
 ];
 
+// Legacy local-generalist pages (8 city pages + dental, veterinary, marine).
+// Kept live for visitors and links, but out of search: noindex meta, an
+// X-Robots-Tag header in vercel.json, and no sitemap entry. (Gerrit, 5 Dec 2026)
+export const NOINDEX_PATHS = [
+  '/davie-accounting',
+  '/plantation-accounting',
+  '/weston-accounting',
+  '/weston-bookkeeping',
+  '/miramar-accounting',
+  '/fort-lauderdale-accounting',
+  '/aventura-accounting',
+  '/hollywood-accounting',
+  '/industries/dental',
+  '/industries/veterinary',
+  '/industries/marine-services',
+];
+
 const routes = [
   // Core pages
   {

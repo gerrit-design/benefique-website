@@ -16,7 +16,7 @@
  * - Integrates with every deploy
  */
 
-import { readFileSync, writeFileSync, readdirSync, statSync } from 'fs';
+import { readFileSync, writeFileSync, readdirSync, statSync, existsSync } from 'fs';
 import { join, resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import matter from 'gray-matter';
@@ -40,20 +40,7 @@ const staticRoutes = [
   { path: '/careers', priority: 0.7, changefreq: 'monthly', lastmod: new Date() },
   { path: '/blog', priority: 0.7, changefreq: 'weekly', lastmod: new Date() },
   
-  // Location pages
-  { path: '/davie-accounting', priority: 0.9, changefreq: 'monthly', lastmod: new Date() },
-  { path: '/plantation-accounting', priority: 0.8, changefreq: 'monthly', lastmod: new Date() },
-  { path: '/weston-accounting', priority: 0.8, changefreq: 'monthly', lastmod: new Date() },
-  { path: '/weston-bookkeeping', priority: 0.8, changefreq: 'monthly', lastmod: new Date() },
-  { path: '/miramar-accounting', priority: 0.8, changefreq: 'monthly', lastmod: new Date() },
-  { path: '/fort-lauderdale-accounting', priority: 0.8, changefreq: 'monthly', lastmod: new Date() },
-  { path: '/aventura-accounting', priority: 0.8, changefreq: 'monthly', lastmod: new Date() },
-  { path: '/hollywood-accounting', priority: 0.8, changefreq: 'monthly', lastmod: new Date() },
-  
-  // Industry pages
-  { path: '/industries/dental', priority: 0.8, changefreq: 'monthly', lastmod: new Date() },
-  { path: '/industries/veterinary', priority: 0.8, changefreq: 'monthly', lastmod: new Date() },
-  { path: '/industries/marine-services', priority: 0.8, changefreq: 'monthly', lastmod: new Date() },
+  // Location and dental/veterinary/marine pages: noindexed 5 Dec 2026 (NOINDEX_PATHS in route-metadata.js)
   
   // Service pages
   { path: '/services/real-time-accounting', priority: 0.9, changefreq: 'monthly', lastmod: new Date() },
@@ -217,6 +204,13 @@ ${entries.join('\n')}
   try {
     writeFileSync(OUTPUT_FILE, xml, 'utf-8');
     console.log(`✅ Sitemap generated: ${OUTPUT_FILE}`);
+    // The build runs this AFTER vite has copied public/ into dist/, so without
+    // this write the deployed sitemap is whatever copy was last committed.
+    const distDir = join(ROOT, 'dist');
+    if (existsSync(distDir)) {
+      writeFileSync(join(distDir, 'sitemap.xml'), xml, 'utf-8');
+      console.log(`✅ Sitemap copied to dist/sitemap.xml`);
+    }
     console.log(`   Total URLs: ${entries.length} (${staticRoutes.length} static + ${blogCount} blogs)`);
   } catch (err) {
     console.error(`❌ Error writing sitemap: ${err.message}`);
