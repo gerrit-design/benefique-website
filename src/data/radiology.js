@@ -76,7 +76,7 @@ export const radiologyClusters = [
     anchor: 'multi-site',
     blurb: 'Running more than one center? Portfolio and per-center P&L, COO accountability, and the math of adding the next location.',
     posts: [
-      { slug: 'multi-center-imaging-owner-income-2026-sefl', title: 'Multi-Center Imaging Owner Income: 2026 SE Florida Benchmarks' },
+      { slug: 'multi-center-imaging-owner-income-2026-sefl', title: 'Multi-Center Imaging Owner Income: 2026 SE Florida Model Ranges' },
       { slug: 'per-unit-pnl-multi-location-cost-analysis', title: 'Per-Unit P&L for Multi-Location Practices' },
       { slug: '6-financial-blockers-killing-healthcare-practices', title: 'The 6 Financial Blockers Killing Healthcare Practices' },
       { slug: 'real-time-financial-dashboards-healthcare-practices', title: '10 KPIs Every Healthcare Practice Should Track in Real Time' },
@@ -100,7 +100,7 @@ export const radiologyClusters = [
     blurb: 'Per-payer DSO, aging decomposition, the billing-fee-versus-collections trade-off, and A/R your lender will actually fund.',
     posts: [
       { slug: 'net-collection-rate-imaging-centers', title: 'Net Collection Rate for Imaging Centers: Formula & 2026 Benchmarks' },
-      { slug: 'dso-benchmarks-imaging-centers-2026-sefl', title: 'DSO Benchmarks for Imaging Centers: 2026 SE Florida Data' },
+      { slug: 'dso-benchmarks-imaging-centers-2026-sefl', title: 'DSO Targets for Imaging Centers by Payer Class: 2026 SE Florida' },
       { slug: 'imaging-rcm-glossary', title: 'The Imaging RCM Glossary: 16 Terms That Decide Whether Your Center Gets Paid' },
       { slug: 'radiology-accounts-receivable-line-of-credit', title: 'How to Reduce Radiology Accounts Receivable (and Why Banks Misread the Aging Report)' },
       { slug: 'dso-lying-medical-practice-cash-flow', title: 'Your DSO Is Lying to You — Why Averages Hide Your Real Cash Flow Problem' },
@@ -140,7 +140,7 @@ export const radiologyClusters = [
       { slug: 'selling-imaging-center-what-buyers-pay', title: 'Selling Your Imaging Center: What Buyers Actually Pay (SDE, EBITDA, Multiples)' },
       { slug: 'how-to-acquire-second-imaging-center', title: 'How to Acquire a Second Imaging Center: The Financial Roadmap' },
       { slug: 'cash-machine-vs-exit-machine', title: 'Cash Machine vs Exit Machine: Which Are You Building?' },
-      { slug: 'multi-center-imaging-owner-income-2026-sefl', title: 'Multi-Center Imaging Owner Income: 2026 SE Florida Benchmarks' },
+      { slug: 'multi-center-imaging-owner-income-2026-sefl', title: 'Multi-Center Imaging Owner Income: 2026 SE Florida Model Ranges' },
       { title: 'Building Wealth as an Imaging Center Owner: Beyond the Practice', comingSoon: true },
     ],
   },

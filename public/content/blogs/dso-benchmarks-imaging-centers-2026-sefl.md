@@ -1,21 +1,23 @@
 ---
-title: "DSO Benchmarks for Imaging Centers: 2026 SE Florida Data"
-description: "What's a healthy DSO for an imaging center in 2026? Five payer-class benchmarks for SE Florida, the weighted-DSO math, and 5 actions to compress yours."
+title: "DSO Targets for Imaging Centers by Payer Class: 2026 SE Florida"
+description: "What's a healthy DSO for an imaging center in 2026? Five payer-class targets for SE Florida, the weighted-DSO math, and 5 actions to compress yours."
 date: "2026-04-29"
 author: "Gerrit Disbergen, EA"
-excerpt: "A $4.2M SE Florida imaging center reports a 53-day DSO. Technically accurate. Operationally useless. Here are the five payer-class benchmarks for 2026 — Tier-1, Tier-2, Medicare/MA, Florida PIP, and LOP — calibrated to industry-defensible targets, with the weighted-DSO math and five actions to compress yours this quarter."
+excerpt: "A $4.2M SE Florida imaging center reports a 53-day DSO. Technically accurate. Operationally useless. Here are the five payer-class targets for 2026 — Tier-1, Tier-2, Medicare/MA, Florida PIP, and LOP — calibrated to industry-defensible targets, with the weighted-DSO math and five actions to compress yours this quarter."
 categories: ["Healthcare Finance", "Cash Flow Advisory"]
 readTime: "16 min read"
 featuredImage: "/images/blog/dso-benchmarks-imaging-centers-2026-sefl.jpg"
 slug: "dso-benchmarks-imaging-centers-2026-sefl"
-metaTitle: "DSO Benchmarks for Imaging Centers (2026) | Benefique"
-metaDescription: "Five payer-class DSO benchmarks for SE Florida imaging centers in 2026 — Tier-1, Tier-2, Medicare, PIP, and LOP — with the weighted-DSO math your accountant will not run."
+metaTitle: "Imaging Center DSO Targets by Payer Class (2026) | Benefique Intelligence"
+metaDescription: "Five payer-class DSO targets for SE Florida imaging centers in 2026 — Tier-1, Tier-2, Medicare, PIP, and LOP — with the weighted-DSO math your accountant will not run."
 keywords: "imaging center DSO benchmark, radiology days sales outstanding 2026, imaging A/R aging Florida, payer-class DSO, weighted DSO calculation, PIP DSO, LOP receivables"
 ---
 
 **Quick answer:** Aggregate DSO is a vanity number for SE Florida imaging in 2026. The five payer-class benchmarks that actually matter — target medians for well-managed operations, from date of service — are Tier-1 commercial (32–42 days), Tier-2 commercial (42–55 days), Medicare/MA (18–28 days), Florida PIP (90–150 days), and LOP/attorney-driven (270–540 days, yield-adjusted). Every day of weighted DSO at a $4M-revenue center represents roughly $11,000 in cash — compress weighted DSO by 10 days and you free $110,000 without raising fees, signing a contract, or scanning one more patient.
 
-# DSO Benchmarks for Imaging Centers: 2026 SE Florida Data
+> **How these figures were built.** These are management *targets* set by Benefique Intelligence, not survey results. They come from our engagement work with independent imaging centers in SE Florida and from the payment rules cited below (Medicare's clean-claim timing and Florida's PIP statute, F.S. 627.736). No sample of centers was surveyed, no client's figures are published, and the case example is an anonymized composite. "Median" and "75th percentile" describe the target for a well-managed operation, not a measured population. Compare them with your own aging, split by payer class.
+
+# DSO Targets for Imaging Centers by Payer Class: 2026 SE Florida
 
 A single-center SE Florida imaging operator running $4.2M in annual revenue reported a 53-day DSO at year-end. The CFO accepted it. The lender accepted it. Everyone moved on.
 

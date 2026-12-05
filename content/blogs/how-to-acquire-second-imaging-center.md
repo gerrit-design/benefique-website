@@ -55,7 +55,7 @@ The multiple is always a band, not a number. The right multiple inside the band 
 - **Real-estate situation** — owned vs leased, lease terms, whether the seller also owns the building
 - **Location density** — overlap with the buyer's existing patient draw can be either dilutive or accretive depending on referral patterns
 
-For a longer treatment of the underlying multiple drivers across SE Florida imaging, see [Multi-Center Imaging Owner Income: 2026 SE Florida Benchmarks](/blog/multi-center-imaging-owner-income-2026-sefl). For the same question from the seller's side of the table, including how the LOI-to-diligence reset moves the number, see [what buyers actually pay for an imaging center](/blog/selling-imaging-center-what-buyers-pay).
+For a longer treatment of the underlying multiple drivers across SE Florida imaging, see [Multi-Center Imaging Owner Income: 2026 SE Florida Model Ranges](/blog/multi-center-imaging-owner-income-2026-sefl). For the same question from the seller's side of the table, including how the LOI-to-diligence reset moves the number, see [what buyers actually pay for an imaging center](/blog/selling-imaging-center-what-buyers-pay).
 
 ## Decision 3 — Asset Deal vs Stock Deal vs Hybrid
 
