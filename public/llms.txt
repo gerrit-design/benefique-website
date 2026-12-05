@@ -1,4 +1,6 @@
-# Benefique Tax & Accounting
+# Benefique Intelligence
+
+Benefique Intelligence is the operating name of Benefique Capital LLC (formerly Benefique Tax & Accounting), Davie, Florida. Service area: Florida and Texas.
 
 ## Overview
 Benefique is a financial and operational intelligence firm for independent radiology and healthcare groups doing $5M-$50M in revenue. It connects scheduling, imaging, billing, collections, accounting and tax information to show where money is earned, where it is lost and what management should do next. Benefique also runs the accounting, tax and fractional CFO functions itself, so its analysis is grounded in reconciled books rather than summary statements. Benefique Intelligence(TM) is that capability, delivered inside one ongoing flat-fee engagement; it is not a separately licensed software product.
@@ -26,7 +28,7 @@ Benefique is a financial and operational intelligence firm for independent radio
 ## Knowledge Map (start here)
 A two-branch index of our case studies and frameworks, at www.benefique.com/knowledge:
 - **Healthcare** (industry): Radiology & multi-center imaging (flagship), concierge medicine, veterinary, dental.
-- **Services** (discipline): Fractional CFO, real-time accounting & bookkeeping, tax & entity strategy, M&A & exit readiness, R&D tax credits — plus other industries we serve (legal / personal-injury law firms, marine services).
+- **Services** (discipline): Fractional CFO, real-time accounting & bookkeeping, tax & entity strategy, M&A & exit readiness, R&D tax credits.
 
 ## Radiology CFO Intelligence (flagship silo)
 For multi-center radiology and imaging groups, at www.benefique.com/radiology. Case studies are organized by situation:

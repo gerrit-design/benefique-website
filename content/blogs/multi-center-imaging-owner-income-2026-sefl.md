@@ -1,21 +1,23 @@
 ---
-title: "Multi-Center Imaging Owner Income: 2026 SE Florida Benchmarks"
-description: "What does a SE Florida multi-center imaging owner actually take home in 2026? Real revenue, EBITDA, distributions, and net-net math at 2-, 3-, 4-, and 5-center scale."
+title: "Multi-Center Imaging Owner Income: 2026 SE Florida Model Ranges"
+description: "What does a SE Florida multi-center imaging owner actually take home in 2026? Modeled revenue, EBITDA, distributions, and net-net math at 2-, 3-, 4-, and 5-center scale — modeled ranges, not survey data."
 date: "2026-04-29"
 author: "Gerrit Disbergen, EA"
-excerpt: "What does a SE Florida multi-center imaging owner actually take home in 2026? The real math at 2-, 3-, 4-, and 5-center scale: revenue, EBITDA, distributions, and net-net of the owner's W-2 plus K-1 plus distribution stack — with the cash-flow constraints, debt service, and partner-distribution discipline that determine what hits the personal account."
+excerpt: "What does a SE Florida multi-center imaging owner actually take home in 2026? The modeled math at 2-, 3-, 4-, and 5-center scale: revenue, EBITDA, distributions, and net-net of the owner's W-2 plus K-1 plus distribution stack — with the cash-flow constraints, debt service, and partner-distribution discipline that determine what hits the personal account."
 categories: ["Healthcare Finance", "Business Strategy"]
 readTime: "16 min read"
 featuredImage: "/images/blog/multi-center-imaging-owner-income-2026-sefl.jpg"
 slug: "multi-center-imaging-owner-income-2026-sefl"
-metaTitle: "Multi-Center Imaging Owner Income (2026 SE Florida) | Benefique"
-metaDescription: "Real take-home math for multi-center imaging owners in SE Florida 2026. Revenue, EBITDA, distributions, debt service — what reaches the personal account at 2 to 5 centers."
+metaTitle: "Multi-Center Imaging Owner Income: 2026 SE Florida Model | Benefique Intelligence"
+metaDescription: "Modeled take-home math for multi-center imaging owners in SE Florida 2026. Revenue, EBITDA, distributions, debt service — what reaches the personal account at 2 to 5 centers."
 keywords: "imaging center owner income, multi-center radiology owner take home, imaging center owner salary, radiology center owner compensation, imaging center owner distributions, SE Florida imaging income"
 ---
 
 **Quick answer:** A SE Florida multi-center imaging owner's real take-home in 2026 ranges roughly from $280K–$425K at two centers, $475K–$725K at three, $700K–$1.1M at four, and $1.0M–$1.6M+ at five centers — measured as the residual after debt service, working-capital reinvestment, partner-distribution discipline, and personal tax. The biggest determinant is not center count. It is whether the operator has built distribution discipline that survives debt service and growth reinvestment, or is drawing against next year's working capital and calling it income.
 
-# Multi-Center Imaging Owner Income: 2026 SE Florida Benchmarks
+> **How these figures were built.** These are *modeled* ranges, not survey results. They combine typical SE Florida revenue per center, EBITDA margin, debt service, distribution policy and federal tax under the assumptions stated in this article, informed by our engagement work with multi-center imaging groups. No sample of owners was surveyed and no client's figures are published; operator examples are anonymized composites. Your own number depends on your payer mix, capital structure and distribution policy.
+
+# Multi-Center Imaging Owner Income: 2026 SE Florida Model Ranges
 
 A SE Florida imaging owner asked us a simple question last quarter: "How much should I be making?"
 

@@ -82,7 +82,7 @@ The economic reality:
 - **Slot time:** 10–25 minutes
 - **Payer-mix exposure:** Medicare-heavy in older-skewed catchments, with some PIP exposure on trauma
 
-CT is the workhorse modality. It rarely produces the headline-grabbing per-claim revenue of MRI or PET, but it produces predictable cash with relatively clean DSO. (For broader context on payer-class DSO behavior across modalities, see [DSO Benchmarks for Imaging Centers: 2026 SE Florida Data](/blog/dso-benchmarks-imaging-centers-2026-sefl).)
+CT is the workhorse modality. It rarely produces the headline-grabbing per-claim revenue of MRI or PET, but it produces predictable cash with relatively clean DSO. (For broader context on payer-class DSO behavior across modalities, see [DSO Targets for Imaging Centers by Payer Class: 2026 SE Florida](/blog/dso-benchmarks-imaging-centers-2026-sefl).)
 
 Healthy CT contribution margin: 40–60% of collected revenue.
 
