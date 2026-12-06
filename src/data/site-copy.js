@@ -71,18 +71,20 @@ export const dataSecurity = {
 
 export const outcomeProof = {
   heading: 'Radiology Outcomes',
-  intro: 'What connecting the ledger to operations has surfaced at imaging groups we work with.',
+  intro: 'What we found in the records of imaging groups we work with.',
   stats: [
     ...radiologyProof.stats,
     {
       value: '$109 vs $309',
       label: 'Cost per scan at two centers under the same owner, a gap the total P&L could not explain',
       href: '/blog/per-unit-pnl-multi-location-cost-analysis',
+      basis: 'Measured',
     },
     {
       value: '$55,832 vs $3,773',
       label: 'Drug cost against cash collected on 24 scans run after the payers had already been flagged',
       href: '/blog/expensive-2-minute-decision-medical-practice',
+      basis: 'Measured',
     },
   ],
   caption: `${radiologyProof.caption} Clients are never named.`,
@@ -135,7 +137,7 @@ export const servicesCopy = {
     },
     {
       key: 'intelligence',
-      label: 'Intelligence',
+      label: 'CFO',
       title: 'Fractional CFO, Off That Ledger',
       tagline: 'Profit and cash per center, modality, payer and claim.',
       body: 'A total P&L hides the center, the modality and the payer that lose money. We read each one every month, measure the billing company against the bank, and read the same numbers the way your lender and a buyer will.',
@@ -210,7 +212,7 @@ export const fractionalCfoCopy = {
   ],
   faqs: [
     { q: 'What does a fractional CFO do for an imaging group?', a: 'Reads the business per center, modality, payer and claim; holds the billing company to the bank; forecasts cash and covenants; and prepares the numbers a lender or buyer will test. Part-time, on a flat monthly fee.' },
-    { q: 'How is this different from a generalist fractional CFO?', a: 'A generalist reads someone else’s books and a total P&L. We keep the books, join them to scheduling and billing data, and work only with imaging and multi-site healthcare groups, so the analysis reaches the center, the payer and the referrer.' },
+    { q: 'How is this different from a generalist fractional CFO?', a: 'A generalist reads someone else’s books and a total P&L. We keep the books, join them to scheduling and billing data, and work only with imaging and multi-center healthcare groups, so the analysis reaches the center, the payer and the referrer.' },
     { q: 'What size group is this for?', a: `We take new engagements from ${REVENUE_FLOOR} in revenue, and most of our work is with groups across two or more locations. Below that, a good bookkeeper and an annual tax planner usually serve an owner better than a fractional CFO does.` },
     attestFaq,
     { q: 'Do we need to send patient data?', a: dataSecurity.lead },
@@ -279,7 +281,7 @@ export const applyCopy = {
   h1: 'Which Best Describes Your Group?',
   paths: [
     { href: '/services/radiology/intake?ref=apply', title: 'Multi-Center Imaging', body: 'Radiology and diagnostic imaging groups. Asks about your centers, modalities, systems and billing company.' },
-    { href: '/contact', title: 'General Healthcare / Other', body: 'Multi-site healthcare groups and other organisations. A shorter application.' },
+    { href: '/contact', title: 'General Healthcare / Other', body: 'Multi-center healthcare groups and other organisations. A shorter application.' },
   ],
 };
 
@@ -297,7 +299,7 @@ export const founderBlocks = () => [
 ];
 export const dataSecurityBlocks = () => [{ h2: dataSecurity.heading, p: dataSecurity.lead, ul: dataSecurity.points }];
 export const outcomeProofBlocks = () => [
-  { h2: outcomeProof.heading, p: outcomeProof.intro, ul: outcomeProof.stats.map((s) => `${s.value}: ${s.label}`) },
+  { h2: outcomeProof.heading, p: outcomeProof.intro, ul: outcomeProof.stats.map((s) => `${s.value}: ${s.label}${s.basis ? ` (${s.basis.toLowerCase()})` : ''}`) },
   { p: outcomeProof.caption },
 ];
 export const scopeCardBlocks = () => [

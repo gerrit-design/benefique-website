@@ -248,7 +248,7 @@ Most accounting firms that serve physicians operate in one mode:
 
 What high-income concierge physicians need is a **financial operating system** — continuous accounting, real-time reporting, and proactive strategy that runs throughout the year, not a once-a-year compliance exercise.
 
-At Benefique Tax & Accounting in Davie, FL, we function as the **outsourced finance department** for physician-owned practices across Broward County. We handle the accounting, reporting, tax strategy, and wealth coordination — so you can focus on patients and practice growth.
+At Benefique Intelligence in Davie, FL, we function as the **outsourced finance department** for physician-owned practices across Broward County. We handle the accounting, reporting, tax strategy, and wealth coordination — so you can focus on patients and practice growth.
 
 For concierge physicians building wealth, this means:
 

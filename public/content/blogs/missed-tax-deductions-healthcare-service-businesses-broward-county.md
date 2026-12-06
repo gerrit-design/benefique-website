@@ -373,10 +373,10 @@ Or email hello@benefique.com with "tax deduction audit" in the subject.
 
 ---
 
-**Benefique Tax & Accounting**
+**Benefique Intelligence**
 Davie, FL | Serving Healthcare Practices & Service Businesses Across Broward County and South Florida
 
-*Gerrit Disbergen, EA, is the founder of Benefique Tax & Accounting in Davie, FL. Benefique provides full-service accounting, tax planning, and advisory services to healthcare practices and professional services firms across Broward County and South Florida. We specialize in proactive tax planning -- not just filing your return, but actively finding every dollar you're entitled to keep.*
+*Gerrit Disbergen, EA, is the founder of Benefique Intelligence in Davie, FL. Benefique provides full-service accounting, tax planning, and advisory services to healthcare practices and professional services firms across Broward County and South Florida. We specialize in proactive tax planning -- not just filing your return, but actively finding every dollar you're entitled to keep.*
 
 ---
 

@@ -238,4 +238,4 @@ No obligation. No jargon. Just the math.
 
 ---
 
-*Disclaimer: This article is for general educational purposes only and does not constitute accounting, tax, or legal advice. DSO benchmarks and financial examples are illustrative. Every business has unique circumstances — consult a qualified accounting professional before making financial decisions based on this content. Gerrit Disbergen is an Enrolled Agent licensed to practice before the IRS. Benefique Tax & Accounting serves businesses in Florida and nationwide.*
+*Disclaimer: This article is for general educational purposes only and does not constitute accounting, tax, or legal advice. DSO benchmarks and financial examples are illustrative. Every business has unique circumstances — consult a qualified accounting professional before making financial decisions based on this content. Gerrit Disbergen is an Enrolled Agent licensed to practice before the IRS. Benefique Intelligence serves businesses in Florida and nationwide.*

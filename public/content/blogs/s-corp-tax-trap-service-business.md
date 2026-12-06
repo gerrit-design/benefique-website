@@ -181,7 +181,7 @@ In most cases, no. The 15.3% SE tax savings on distributions typically outweigh 
 
 ## How Benefique Handles This for Clients
 
-At [Benefique Tax & Accounting](/contact), we build the tax provision into your monthly accounting workflow — not as an afterthought at year-end, but as a standing line item that updates every time we close your books. Our fractional CFO reports include a rolling tax liability estimate so you always know what you owe before the IRS tells you. For S-Corp owners who are already behind, we pull transcripts, calculate the full exposure including penalties and interest, and negotiate installment agreements that align with your actual cash flow. The goal is simple: your S-Corp should save you money, not create a perpetual tax debt cycle.
+At [Benefique Intelligence](/contact), we build the tax provision into your monthly accounting workflow — not as an afterthought at year-end, but as a standing line item that updates every time we close your books. Our fractional CFO reports include a rolling tax liability estimate so you always know what you owe before the IRS tells you. For S-Corp owners who are already behind, we pull transcripts, calculate the full exposure including penalties and interest, and negotiate installment agreements that align with your actual cash flow. The goal is simple: your S-Corp should save you money, not create a perpetual tax debt cycle.
 
 ---
 

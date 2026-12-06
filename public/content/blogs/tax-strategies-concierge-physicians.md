@@ -261,7 +261,7 @@ Most accounting firms that serve physicians fall into a gap:
 | Local tax preparer | Annual tax prep, basic bookkeeping | Strategies identified too late to implement |
 | Large advisory firm | Full-service, proactive planning | Priced for $10M+ businesses, not $1M-$3M practices |
 
-At Benefique Tax & Accounting in Davie, FL, we fill that gap. We function as the **outsourced finance department** for physician-owned practices — providing continuous accounting, real-time financial reporting, and proactive tax strategy implementation throughout the year.
+At Benefique Intelligence in Davie, FL, we fill that gap. We function as the **outsourced finance department** for physician-owned practices — providing continuous accounting, real-time financial reporting, and proactive tax strategy implementation throughout the year.
 
 For concierge physicians, this means:
 

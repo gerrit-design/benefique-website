@@ -139,10 +139,10 @@ According to a [U.S. Bank study](https://www.usbank.com/financialiq/manage-your-
 
 If your P&L says one thing and your bank account says another, you don't have a revenue problem or even a profitability problem. You have a cash conversion problem. And it's fixable — usually within 90 days — once you can see the waterfall.
 
-**You need more than a bookkeeper.** You need someone who can build this waterfall for your business and show you exactly where cash is leaking. That's what we do at Benefique Tax & Accounting — fractional CFO services built for service businesses doing $2M-$15M in South Florida.
+**You need more than a bookkeeper.** You need someone who can build this waterfall for your business and show you exactly where cash is leaking. That's what we do at Benefique Intelligence — fractional CFO services built for service businesses doing $2M-$15M in South Florida.
 
 [Schedule a cash flow diagnostic](/contact) and we'll map your EBITDA-to-cash waterfall in the first session.
 
 ---
 
-*This article is for informational purposes only and does not constitute financial, tax, or legal advice. Every business situation is unique. Consult with a qualified professional before making decisions based on this content. Benefique Tax & Accounting provides tax preparation, tax planning, and fractional CFO services. Gerrit Disbergen is an IRS Enrolled Agent (EA), licensed to represent taxpayers before the Internal Revenue Service.*
+*This article is for informational purposes only and does not constitute financial, tax, or legal advice. Every business situation is unique. Consult with a qualified professional before making decisions based on this content. Benefique Intelligence provides tax preparation, tax planning, and fractional CFO services. Gerrit Disbergen is an IRS Enrolled Agent (EA), licensed to represent taxpayers before the Internal Revenue Service.*

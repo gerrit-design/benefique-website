@@ -233,7 +233,7 @@ export default function RadiologyIntelligencePack() {
               to="/radiology"
               className="border-2 border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-benefique-navy transition"
             >
-              Back to Radiology CFO Intelligence
+              Back to Radiology CFO
             </Link>
           </div>
         </div>

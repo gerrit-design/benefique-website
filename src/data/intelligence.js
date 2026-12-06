@@ -32,7 +32,7 @@ export const intelligenceMethods = [
     answers: 'Which structurally different engine is actually making the money?',
     desc: 'When one P&L line hides two economically different businesses — a high-input specialty unit and a general unit — we break them apart so the real profit (and the real leak) stops hiding in the blend.',
     link: '/radiology',
-    linkLabel: 'Radiology CFO Intelligence',
+    linkLabel: 'Radiology CFO',
   },
   {
     icon: '🏭',

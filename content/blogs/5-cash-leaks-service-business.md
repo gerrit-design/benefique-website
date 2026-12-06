@@ -192,4 +192,4 @@ We built this exact analysis for a client in two weeks. Every service business h
 
 ---
 
-*This article is for informational purposes only and does not constitute financial, tax, or legal advice. Every business situation is different. Consult with a qualified professional before making financial decisions. Benefique Tax & Accounting is based in Davie, FL and serves clients throughout South Florida.*
+*This article is for informational purposes only and does not constitute financial, tax, or legal advice. Every business situation is different. Consult with a qualified professional before making financial decisions. Benefique Intelligence is based in Davie, FL and serves clients throughout South Florida.*

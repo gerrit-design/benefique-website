@@ -432,5 +432,5 @@ Benefique uses [AI-powered cash flow forecasting](/blog/ai-cash-flow-forecasting
 
 *Disclaimer: This article is for informational purposes only and does not constitute tax, legal, or financial advice. All financial scenarios are anonymized composites based on real client engagements. Tax situations vary — consult a qualified tax professional for advice specific to your circumstances.*
 
-*Last updated: March 21, 2026 | Benefique Tax & Accounting | Davie, FL*
+*Last updated: March 21, 2026 | Benefique Intelligence | Davie, FL*
 *Serving healthcare practices and service businesses across South Florida*

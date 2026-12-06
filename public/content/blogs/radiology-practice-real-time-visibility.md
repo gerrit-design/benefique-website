@@ -2,7 +2,7 @@
 title: "How a Multi-Location Radiology Practice Got Real-Time Financial Visibility"
 description: "From 3-week closes to same-day financials: How a growing radiology practice transformed their financial operations with custom dashboards and automated reporting."
 date: "2026-01-31"
-author: "Benefique Tax & Accounting"
+author: "Benefique Intelligence"
 category: "Case Studies"
 tags: ["Healthcare", "Radiology", "Multi-Location", "CFO Services", "Dashboards"]
 featured: true

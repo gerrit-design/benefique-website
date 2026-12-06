@@ -147,6 +147,9 @@ export function OutcomeProof({ dark = false }) {
             <div key={s.value} className={`rounded-xl p-6 ${dark ? 'bg-white/10' : 'bg-white border border-gray-100'}`}>
               <div className="text-2xl font-bold text-benefique-orange mb-1">{s.value}</div>
               <p className={`text-sm ${dark ? 'text-blue-100' : 'text-gray-600'}`}>{s.label}</p>
+              {s.basis && (
+                <p className={`text-xs font-semibold uppercase tracking-wider mt-2 ${dark ? 'text-blue-200' : 'text-gray-500'}`}>{s.basis}</p>
+              )}
               {s.href && (
                 <Link to={s.href} className={`text-xs font-semibold mt-2 inline-block hover:underline ${dark ? 'text-orange-300' : 'text-benefique-orange'}`}>
                   Read the case &rarr;

@@ -2,7 +2,7 @@
 
 # Fixer Upper or Walk-In Ready? How to Prepare Your Business for Sale
 
-**Published:** March 22, 2026 | **Reading Time:** 14 minutes | **By:** Gerrit Disbergen, EA — Benefique Tax & Accounting
+**Published:** March 22, 2026 | **Reading Time:** 14 minutes | **By:** Gerrit Disbergen, EA — Benefique Intelligence
 
 ---
 
@@ -246,6 +246,6 @@ The businesses that get premium valuations, favorable loan terms, and clean part
 
 ---
 
-*Gerrit Disbergen is an Enrolled Agent and the founder of Benefique Tax & Accounting, a fractional CFO practice serving healthcare groups and service businesses. Benefique uses AI to analyze QuickBooks data and deliver prescriptive financial intelligence — showing clients the operator's, banker's, and buyer's view from a single data connection.*
+*Gerrit Disbergen is an Enrolled Agent and the founder of Benefique Intelligence, a fractional CFO practice serving healthcare groups and service businesses. Benefique uses AI to analyze QuickBooks data and deliver prescriptive financial intelligence — showing clients the operator's, banker's, and buyer's view from a single data connection.*
 
 *Disclaimer: This article is for informational purposes only and does not constitute financial, tax, or legal advice. All practice examples are anonymized composites based on real client engagements; identifying details including revenue figures, locations, specialties, and entity structures have been changed. Business valuations depend on numerous factors specific to each situation — consult a qualified M&A advisor or business appraiser for advice specific to your circumstances.*

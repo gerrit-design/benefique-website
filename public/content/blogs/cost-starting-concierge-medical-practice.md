@@ -226,7 +226,7 @@ Most accounting firms that serve physicians fall into two categories:
 
 What concierge physicians actually need is a **financial operating system** — continuous accounting, real-time reporting, and proactive tax strategy that runs throughout the year, not a compliance exercise that happens once.
 
-At Benefique Tax & Accounting in Davie, FL, we function as your **outsourced finance department**. We handle the accounting, financial reporting, tax planning, and operational analytics so you can focus on building your practice and treating patients.
+At Benefique Intelligence in Davie, FL, we function as your **outsourced finance department**. We handle the accounting, financial reporting, tax planning, and operational analytics so you can focus on building your practice and treating patients.
 
 For physicians launching a concierge practice, that means:
 
@@ -250,7 +250,7 @@ The tri-county area (Broward, Palm Beach, Miami-Dade) has one of the highest con
 
 For physicians launching a concierge practice in South Florida, this density is an advantage. The patient base already understands the model. The referral networks exist. The infrastructure — from concierge-friendly office spaces to medical support staffing agencies — is built around this ecosystem.
 
-At Benefique Tax & Accounting, we work from Davie, FL — in the center of this ecosystem. We see the financials of physician practices across Broward County. That proximity to the data is why the cost benchmarks, staffing ranges, and lease figures in this article reflect actual South Florida market conditions, not national averages.
+At Benefique Intelligence, we work from Davie, FL — in the center of this ecosystem. We see the financials of physician practices across Broward County. That proximity to the data is why the cost benchmarks, staffing ranges, and lease figures in this article reflect actual South Florida market conditions, not national averages.
 
 ## Are Concierge Medical Fees Tax Deductible?
 

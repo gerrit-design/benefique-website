@@ -1,13 +1,13 @@
 ---
 title: "AI-Powered Cash Flow Intelligence: How Real-Time Data Fixes Your Biggest Business Problem"
 date: "2026-03-01"
-author: "Benefique Tax & Accounting"
+author: "Benefique Intelligence"
 excerpt: "Your biggest business problem isn't profit. It's cash flow. Discover how AI-powered data synthesis and real-time financial intelligence give SMB owners Fortune 500-level visibility into cash conversion cycles, working capital, and the metrics that actually control their cash position."
 categories: ["Cash Flow Advisory", "AI Accounting", "Financial Intelligence"]
 readTime: "22 min read"
 featuredImage: "/images/blog/cash-flow-accounts-receivable.jpg"
 slug: "ai-powered-cash-flow-intelligence"
-metaTitle: "AI-Powered Cash Flow Intelligence for SMBs | Real-Time Financial Data | Benefique Tax & Accounting"
+metaTitle: "AI-Powered Cash Flow Intelligence for SMBs | Real-Time Financial Data | Benefique Intelligence"
 metaDescription: "Learn how AI and real-time data synthesis help SMB owners optimize cash conversion cycles, improve collections, and achieve Fortune 500-level cash flow control without Fortune 500 budgets."
 keywords: "cash flow management small business, AI accounting, real-time financial data, cash conversion cycle optimization, accounts receivable improvement, working capital management, financial intelligence, AI CFO services, SMB accounting"
 ---
@@ -194,7 +194,7 @@ Then your problem isn't revenue. **It's cash flow. And it's fixable.**
 
 ---
 
-*Benefique Tax & Accounting helps healthcare practices, consulting firms, and service-based SMBs across the U.S. achieve Fortune 500-level cash flow management and real-time financial intelligence. If you wait to get paid, we can help.*
+*Benefique Intelligence helps healthcare practices, consulting firms, and service-based SMBs across the U.S. achieve Fortune 500-level cash flow management and real-time financial intelligence. If you wait to get paid, we can help.*
 
 ---
 

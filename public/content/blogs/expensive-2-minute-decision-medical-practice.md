@@ -183,7 +183,7 @@ No. Insurance prior authorization is the payer's requirement — you still compl
 
 ---
 
-*Gerrit Disbergen is an Enrolled Agent and the founder of [Benefique Tax & Accounting](/about) in Davie, Florida. Benefique provides AI-powered financial intelligence for medical practices and service businesses across South Florida. [Schedule a conversation about your pre-authorization workflow](/contact).*
+*Gerrit Disbergen is an Enrolled Agent and the founder of [Benefique Intelligence](/about) in Davie, Florida. Benefique provides AI-powered financial intelligence for medical practices and service businesses across South Florida. [Schedule a conversation about your pre-authorization workflow](/contact).*
 
 ---
 

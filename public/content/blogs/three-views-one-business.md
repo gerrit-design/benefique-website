@@ -2,7 +2,7 @@
 
 # Same Business, Three Verdicts: What Operators, Bankers, and Buyers See in Your Financials
 
-**Published:** March 22, 2026 | **Reading Time:** 15 minutes | **By:** Gerrit Disbergen, EA — Benefique Tax & Accounting
+**Published:** March 22, 2026 | **Reading Time:** 15 minutes | **By:** Gerrit Disbergen, EA — Benefique Intelligence
 
 ---
 
@@ -287,6 +287,6 @@ We build all three views from a single QuickBooks connection. Same data. Three l
 
 ---
 
-*Gerrit Disbergen is an Enrolled Agent and the founder of Benefique Tax & Accounting, a fractional CFO firm serving healthcare practices and service businesses in South Florida. Benefique uses AI to analyze QuickBooks data and deliver financial intelligence that goes beyond traditional accounting.*
+*Gerrit Disbergen is an Enrolled Agent and the founder of Benefique Intelligence, a fractional CFO firm serving healthcare practices and service businesses in South Florida. Benefique uses AI to analyze QuickBooks data and deliver financial intelligence that goes beyond traditional accounting.*
 
 *Disclaimer: This article is for informational purposes only and does not constitute financial, tax, or legal advice. The case study uses anonymized client data. Consult a qualified professional before making financial decisions based on the concepts discussed here.*

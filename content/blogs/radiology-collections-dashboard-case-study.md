@@ -1,7 +1,7 @@
 ---
 title: "Case Study: Real-Time Collections Intelligence System for Multi-Center Radiology Group"
 date: "2026-02-23"
-author: "Benefique Tax & Accounting"
+author: "Benefique Intelligence"
 excerpt: "How we built interactive dashboards that identified a 30% revenue decline, eliminated the 'seasonality excuse,' and quantified a multi-million dollar A/R crisis for a six-center diagnostic imaging group."
 categories: ["Case Studies", "CFO Services", "Healthcare"]
 readTime: "14 min read"
@@ -256,7 +256,7 @@ If your business is growing but your financial visibility isn't keeping pace, we
 
 ---
 
-*Benefique Tax & Accounting — Outsourced Accounting, Fractional CFO, and Business Intelligence for growing businesses.*
+*Benefique Intelligence — Outsourced Accounting, Fractional CFO, and Business Intelligence for growing businesses.*
 
 ---
 

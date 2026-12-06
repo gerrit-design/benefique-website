@@ -361,4 +361,4 @@ For most physicians, yes. A mature concierge practice in South Florida generates
 
 ---
 
-*Benefique Tax & Accounting provides full-service accounting, tax, and CFO advisory for physician practices across South Florida. If you are planning a concierge practice launch and want the financial structure built correctly from day one, [contact us](/contact) for a consultation.*
+*Benefique Intelligence provides full-service accounting, tax, and CFO advisory for physician practices across South Florida. If you are planning a concierge practice launch and want the financial structure built correctly from day one, [contact us](/contact) for a consultation.*

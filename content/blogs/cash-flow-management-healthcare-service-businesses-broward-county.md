@@ -1,13 +1,13 @@
 ---
 title: "Why Your Broward County Practice Is Profitable on Paper but Can't Make Payroll"
 date: "2026-02-26"
-author: "Gerrit Disbergen, Benefique Tax & Accounting"
+author: "Gerrit Disbergen, Benefique Intelligence"
 excerpt: "Medical practices wait 30-90 days for insurance reimbursement. Service firms chase invoices for months. Learn how Davie-based Benefique helps healthcare and professional services businesses across Broward County fix cash flow, collect faster, and stop running out of money."
 categories: ["Cash Flow Advisory", "Healthcare Finance", "Professional Services"]
 readTime: "22 min read"
 featuredImage: "/images/blog/cash-flow-broward-county-healthcare.jpg"
 slug: "cash-flow-management-healthcare-service-businesses-broward-county"
-metaTitle: "Cash Flow Management for Healthcare & Service Businesses in Broward County | Benefique Tax & Accounting"
+metaTitle: "Cash Flow Management for Healthcare & Service Businesses in Broward County | Benefique Intelligence"
 metaDescription: "Medical practices wait 30-90 days for insurance reimbursement. Service firms chase invoices for months. Davie-based Benefique helps healthcare and professional services businesses across Broward County fix cash flow, collect faster, and stop running out of money."
 keywords: "cash flow management medical practice Broward County, healthcare cash flow problems South Florida, CPA for medical practice Fort Lauderdale, accounts receivable help healthcare Broward County, small business accountant Davie FL, professional services cash flow, insurance reimbursement delays Florida, fractional CFO healthcare Davie FL, dental practice cash flow, consulting firm accounts receivable"
 ---
@@ -104,7 +104,7 @@ Cash flow management looks forward. It answers questions like:
 
 ## How Benefique Does Cash Flow Advisory Differently
 
-At Benefique Tax & Accounting in Davie, FL, we built our Cash Flow Advisory service because we kept seeing the same problem: healthcare practice owners and service business operators across Broward County making good money but constantly stressed about cash.
+At Benefique Intelligence in Davie, FL, we built our Cash Flow Advisory service because we kept seeing the same problem: healthcare practice owners and service business operators across Broward County making good money but constantly stressed about cash.
 
 Here's what makes our approach different from a generic fractional CFO or business consultant:
 
@@ -194,7 +194,7 @@ If you run a healthcare practice or service business in Davie, Fort Lauderdale, 
 
 Then your problem isn't revenue. It's cash flow. And it's fixable.
 
-**We'll prove it. Book a free 30-minute Cash Flow Diagnostic with Benefique Tax & Accounting.** We'll pull your QBO data, calculate your Cash Conversion Cycle, break down your AR by payer or client, show you exactly how much cash is trapped in your receivables, and tell you the dollar amount you'd free up by collecting faster. No obligation. No pitch. Just numbers.
+**We'll prove it. Book a free 30-minute Cash Flow Diagnostic with Benefique Intelligence.** We'll pull your QBO data, calculate your Cash Conversion Cycle, break down your AR by payer or client, show you exactly how much cash is trapped in your receivables, and tell you the dollar amount you'd free up by collecting faster. No obligation. No pitch. Just numbers.
 
 **Ready to stop guessing and start knowing where your cash is?**
 
@@ -202,7 +202,7 @@ Then your problem isn't revenue. It's cash flow. And it's fixable.
 
 ---
 
-*Gerrit Disbergen is the founder of Benefique Tax & Accounting in Davie, FL, providing tax preparation, accounting, and cash flow advisory services to healthcare practices and professional services firms across Broward County and South Florida. Benefique specializes in helping practice owners and service business operators understand not just what they owe in taxes, but where their cash is and how to keep more of it.*
+*Gerrit Disbergen is the founder of Benefique Intelligence in Davie, FL, providing tax preparation, accounting, and cash flow advisory services to healthcare practices and professional services firms across Broward County and South Florida. Benefique specializes in helping practice owners and service business operators understand not just what they owe in taxes, but where their cash is and how to keep more of it.*
 
 ---
 

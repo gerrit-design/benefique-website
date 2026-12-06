@@ -229,6 +229,6 @@ Most accounting firms report revenue and expenses in aggregate. Per-encounter pr
 
 ---
 
-*Gerrit Disbergen, EA, is the founder of [Benefique Tax & Accounting](/about) in Davie, Florida. Benefique uses AI to analyze the financial data small businesses already generate — finding the patterns, gaps, and opportunities hiding in plain sight.*
+*Gerrit Disbergen, EA, is the founder of [Benefique Intelligence](/about) in Davie, Florida. Benefique uses AI to analyze the financial data small businesses already generate — finding the patterns, gaps, and opportunities hiding in plain sight.*
 
 *This article is for informational purposes only and does not constitute financial, tax, or medical billing advice. Specific reimbursement rates, payer policies, and procedure economics vary by market, contract, and specialty. Consult your financial advisor, billing specialist, and/or legal counsel before making changes to payer participation or scheduling practices.*

@@ -2,7 +2,7 @@
 title: "Real-Time Dashboards That Actually Get Used"
 description: "Most business owners ignore their financial reports because they're boring PDFs full of numbers. Here's how we designed dashboards that clients check daily—and why it matters."
 date: "2026-01-31"
-author: "Benefique Tax & Accounting"
+author: "Benefique Intelligence"
 category: "Best Practices"
 tags: ["Dashboards", "CFO Services", "Financial Reporting", "Business Intelligence", "Automation"]
 featured: true

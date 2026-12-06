@@ -2,7 +2,7 @@
 
 # Your Accountant Is a Cost Center. Here's What an ROI Center Looks Like.
 
-**Published:** March 22, 2026 | **Reading Time:** 16 minutes | **By:** Gerrit Disbergen, EA — Benefique Tax & Accounting
+**Published:** March 22, 2026 | **Reading Time:** 16 minutes | **By:** Gerrit Disbergen, EA — Benefique Intelligence
 
 ---
 
@@ -267,6 +267,6 @@ The difference between a cost center and an ROI center isn't the quality of the 
 
 ---
 
-*Gerrit Disbergen is an Enrolled Agent and the founder of Benefique Tax & Accounting, a fractional CFO practice serving healthcare groups and service businesses. Benefique uses AI to analyze QuickBooks data and deliver prescriptive financial intelligence across operational, banking, and acquisition lenses.*
+*Gerrit Disbergen is an Enrolled Agent and the founder of Benefique Intelligence, a fractional CFO practice serving healthcare groups and service businesses. Benefique uses AI to analyze QuickBooks data and deliver prescriptive financial intelligence across operational, banking, and acquisition lenses.*
 
 *Disclaimer: This article is for informational purposes only and does not constitute financial, tax, or legal advice. All practice examples are anonymized composites based on real client engagements; identifying details including revenue figures, locations, specialties, and entity structures have been changed. Consult a qualified professional before making financial decisions based on the concepts discussed here.*

@@ -229,6 +229,6 @@ At 500 patients, gross revenue at $350/month jumps to $2.1M. That sounds better,
 
 ---
 
-*Gerrit Disbergen is an Enrolled Agent (EA) and founder of Benefique Tax & Accounting, based in Davie, FL. Benefique specializes in accounting, tax strategy, and financial reporting for South Florida healthcare practices.*
+*Gerrit Disbergen is an Enrolled Agent (EA) and founder of Benefique Intelligence, based in Davie, FL. Benefique specializes in accounting, tax strategy, and financial reporting for South Florida healthcare practices.*
 
 *This article is for informational purposes only and does not constitute tax, legal, or financial advice. Practice economics vary based on geography, payer mix, lease terms, staffing costs, and individual circumstances. Consult a qualified tax professional before making structural or retirement plan decisions. Retirement plan contribution limits referenced are based on 2025 IRS guidance and subject to annual adjustment.*
