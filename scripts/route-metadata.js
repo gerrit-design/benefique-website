@@ -7,7 +7,6 @@ import {
   radiologyClusters,
   radiologyFaqs,
   radiologyPackPromo,
-  radiologyProof,
 } from '../src/data/radiology.js';
 import {
   packCenterRows,
@@ -72,7 +71,7 @@ const homeBody = [
   { h2: layerSection.headingLines.join(' ') },
   ...layerSection.intro.map((t) => ({ p: t })),
   { h3: layerSection.sourcesLabel, ul: layerSection.sources },
-  { h3: `${layerSection.coreName}: ${layerSection.coreSub}`, ul: layerSection.capabilities },
+  { h3: `${layerSection.coreName} — ${layerSection.coreSub}`, ul: layerSection.capabilities },
   { h3: layerSection.outcomesLabel, ul: layerSection.outcomes },
   ...layerSection.closing.map((t) => ({ p: t })),
   { h2: differenceSection.heading },
@@ -134,12 +133,9 @@ const radiologyBody = [
     })),
   ]),
   { links: [{ href: LINE_PATH, text: `Read the articles on the ${LINE_NAME}, stop by stop` }] },
-  { h2: 'Proof' },
-  { ul: radiologyProof.stats.map((stat) => `${stat.value} — ${stat.label}${stat.basis ? ` (${stat.basis.toLowerCase()})` : ''}`) },
   ...outcomeProofBlocks(),
   ...dataSecurityBlocks(),
   ...founderBlocks(),
-  { p: radiologyProof.caption },
   {
     h2: radiologyPackPromo.heading,
     p: radiologyPackPromo.body,
@@ -272,7 +268,7 @@ const intelligenceBody = [
   ...ic.problem.paras.map((t) => ({ p: t })),
   { h2: `2. ${ic.howHeading}` },
   { h3: layerSection.sourcesLabel, ul: layerSection.sources },
-  { h3: `${layerSection.coreName}: ${layerSection.coreSub}`, ul: layerSection.capabilities },
+  { h3: `${layerSection.coreName} — ${layerSection.coreSub}`, ul: layerSection.capabilities },
   { h3: layerSection.outcomesLabel, ul: layerSection.outcomes },
   { h2: `3. ${ic.systems.heading}` },
   { p: ic.systems.intro, ul: ic.systems.items },

@@ -121,7 +121,7 @@ export const journeySection = {
     { stage: 'Collections', q: 'How long does each payer take to convert an examination into cash?' },
     { stage: 'Finance', q: 'How much of reported profitability becomes actual cash after operating costs, debt service and owner distributions?' },
   ],
-  closing: 'One scan. Eleven stops. One question: was it paid?',
+  closing: 'One scan. Every stop. One question: was it paid?',
   cta: { label: 'Explore the 14-Stage Patient Referral-to-Cash Line', href: '/radiology#referral-to-cash' },
 };
 
