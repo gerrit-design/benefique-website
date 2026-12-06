@@ -7,7 +7,7 @@ export const CENTER_OPTIONS = ['1', '2–3', '4–6', '7+'];
 export const ORG_TYPES = [
   'Multi-center imaging / radiology group',
   'Single-site imaging center',
-  'Multi-site healthcare group (non-imaging)',
+  'Multi-center healthcare group (non-imaging)',
   'Single-location medical practice',
   'Non-healthcare business',
 ];

@@ -2,7 +2,7 @@
 title: "From Chaos to Clarity: How a Growing Dental Group Scaled Their Accounting"
 description: "When rapid growth turns your QuickBooks into a disaster and investors need financials yesterday, here's how one dental practice group went from chaos to investor-ready in 90 days."
 date: "2026-01-31"
-author: "Benefique Tax & Accounting"
+author: "Benefique Intelligence"
 category: "Case Studies"
 tags: ["Dental", "Healthcare", "Multi-Location", "QuickBooks Cleanup", "Investor Relations"]
 featured: true

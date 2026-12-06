@@ -217,7 +217,7 @@ The first step is a no-commitment financial review. We connect to your QBO, run 
 
 ---
 
-*Gerrit Disbergen, EA is the founder of Benefique Tax & Accounting, a Davie, Florida-based accounting firm serving established small businesses across South Florida. He is an Enrolled Agent licensed by the U.S. Department of the Treasury and authorized to represent clients before the IRS in all tax matters.*
+*Gerrit Disbergen, EA is the founder of Benefique Intelligence, a Davie, Florida-based accounting firm serving established small businesses across South Florida. He is an Enrolled Agent licensed by the U.S. Department of the Treasury and authorized to represent clients before the IRS in all tax matters.*
 
 ---
 

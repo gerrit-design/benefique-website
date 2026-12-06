@@ -199,7 +199,7 @@ EBITDA measures operating earnings before financing and accounting adjustments �
 
 ---
 
-*At [Benefique Tax & Accounting](https://www.benefique.com), we include cash flow waterfall analysis in every fractional CFO report. Built from your QuickBooks data using AI-powered analysis, the waterfall shows exactly where your operating profit goes — and what to do about it. [See what your banker really looks at](/blog/what-your-banker-sees-that-you-dont) or [learn how AI-assisted CFO analysis works](/blog/ai-cfo-analysis).*
+*At [Benefique Intelligence](https://www.benefique.com), we include cash flow waterfall analysis in every fractional CFO report. Built from your QuickBooks data using AI-powered analysis, the waterfall shows exactly where your operating profit goes — and what to do about it. [See what your banker really looks at](/blog/what-your-banker-sees-that-you-dont) or [learn how AI-assisted CFO analysis works](/blog/ai-cfo-analysis).*
 
 *Want to see your own cash waterfall? [Contact us](/contact) — we build it from your existing QBO data in about an hour.*
 

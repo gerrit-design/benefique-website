@@ -72,7 +72,7 @@ export const radiologyServices = [
 
 export const radiologyClusters = [
   {
-    title: 'Multi-Site & Scaling Operations',
+    title: 'Multi-Center & Scaling Operations',
     anchor: 'multi-site',
     blurb: 'Running more than one center? Portfolio and per-center P&L, COO accountability, and the math of adding the next location.',
     posts: [
@@ -199,10 +199,10 @@ export const radiologyPackPromo = {
 // the prerendered HTML — same figures, same caption, one source.
 export const radiologyProof = {
   stats: [
-    { value: '+$290K', label: 'Q1 NOI swing at a 4-center SE Florida imaging group' },
-    { value: '$597K', label: 'Collection momentum unlocked in 90 days at a regional operator' },
-    { value: '$154K/yr', label: 'Preventable PET Tracer Scan losses quantified at a single center' },
+    { value: '+$290K', label: 'Q1 NOI swing at a 4-center SE Florida imaging group', basis: 'Measured' },
+    { value: '$597K', label: 'Insurance claims found sitting past 120 days at a regional operator', basis: 'Measured' },
+    { value: '$154K/yr', label: 'Preventable PET Tracer Scan losses at a single center, annualized', basis: 'Modeled' },
   ],
   caption:
-    'Anonymized from active Benefique engagements. Specific client context available under NDA on the Review readout.',
+    'Anonymized from active Benefique engagements. Measured: found in the client’s own records. Modeled: projected, with stated assumptions; not a realized result. Specific client context available under NDA on the Review readout.',
 };

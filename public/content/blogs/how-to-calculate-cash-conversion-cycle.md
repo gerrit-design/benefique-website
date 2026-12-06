@@ -1,7 +1,7 @@
 ---
 title: "Cash Conversion Cycle: How to Calculate CCC for Service Businesses"
 date: "2026-03-04"
-author: "Benefique Tax & Accounting"
+author: "Benefique Intelligence"
 excerpt: "The Cash Conversion Cycle tells you how many days cash is trapped between paying expenses and collecting revenue. For service businesses: CCC = DSO - DPO. Calculate yours in 5 minutes from QuickBooks."
 categories: ["Cash Flow Advisory", "Financial Intelligence"]
 readTime: "9 min read"
@@ -235,5 +235,5 @@ This is the classic Cash Conversion Cycle problem. Profit measures revenue minus
 
 *Disclaimer: This article is for informational purposes only and does not constitute tax, legal, or financial advice. Tax situations vary -- consult a qualified tax professional for advice specific to your circumstances.*
 
-*Last updated: March 4, 2026 | Benefique Tax & Accounting | Davie, FL*
+*Last updated: March 4, 2026 | Benefique Intelligence | Davie, FL*
 *Serving healthcare practices and service businesses across South Florida*

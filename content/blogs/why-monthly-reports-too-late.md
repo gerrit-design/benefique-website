@@ -1,7 +1,7 @@
 ---
 title: "Your Monthly P&L Is 3 Weeks Late — Here's What It Already Cost You"
 date: "2026-03-03"
-author: "Benefique Tax & Accounting"
+author: "Benefique Intelligence"
 excerpt: "Your monthly P&L arrives 3-4 weeks after the month ends. By then, you've already made payroll, paid vendors, and committed to expenses on dead data. See what real-time cash visibility actually looks like."
 categories: ["Cash Flow Advisory", "Financial Intelligence"]
 readTime: "10 min read"
@@ -222,4 +222,4 @@ It depends on your accountant's capabilities. Traditional firms are set up for b
 
 *Disclaimer: This article is for informational purposes only and does not constitute tax, legal, or financial advice. Tax situations vary -- consult a qualified tax professional for advice specific to your circumstances.*
 
-*Benefique Tax & Accounting | Davie, FL | Serving healthcare practices and service businesses across South Florida*
+*Benefique Intelligence | Davie, FL | Serving healthcare practices and service businesses across South Florida*

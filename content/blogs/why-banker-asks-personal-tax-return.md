@@ -203,7 +203,7 @@ Start 30-60 days before applying: pull your credit report and dispute errors, co
 
 ---
 
-*At [Benefique Tax & Accounting](https://www.benefique.com), we prepare South Florida business owners for bank conversations on both the business and personal side. Our AI-powered analysis builds the cash waterfall, banker scorecard, and normalized earnings from your QuickBooks data — and flags the personal-side risks (tax obligations, draw sustainability, extraction pressure) before the bank does. [See what your banker evaluates](/blog/what-your-banker-sees-that-you-dont) or [learn how the cash waterfall works](/blog/cash-flow-waterfall-why-profit-doesnt-equal-cash).*
+*At [Benefique Intelligence](https://www.benefique.com), we prepare South Florida business owners for bank conversations on both the business and personal side. Our AI-powered analysis builds the cash waterfall, banker scorecard, and normalized earnings from your QuickBooks data — and flags the personal-side risks (tax obligations, draw sustainability, extraction pressure) before the bank does. [See what your banker evaluates](/blog/what-your-banker-sees-that-you-dont) or [learn how the cash waterfall works](/blog/cash-flow-waterfall-why-profit-doesnt-equal-cash).*
 
 *Need to prepare for a bank meeting? [Contact us](/contact) — we build the complete package from both sides.*
 

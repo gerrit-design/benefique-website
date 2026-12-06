@@ -146,8 +146,8 @@ Don't compete on price. Compete on response time, insurance coverage, equipment 
 
 ## Your Numbers Should Tell the Story
 
-At Benefique Tax & Accounting, we build the kind of financial reporting that makes your value impossible to argue with. Our real-time CFO dashboards show gross margin trends, cash conversion cycles, revenue concentration risk, and client profitability — the numbers that prove your pricing is right and your business is built to last. When a procurement manager asks why you're not the cheapest bid, your financials answer for you. [Let's talk about what that looks like for your business.](/contact)
+At Benefique Intelligence, we build the kind of financial reporting that makes your value impossible to argue with. Our real-time CFO dashboards show gross margin trends, cash conversion cycles, revenue concentration risk, and client profitability — the numbers that prove your pricing is right and your business is built to last. When a procurement manager asks why you're not the cheapest bid, your financials answer for you. [Let's talk about what that looks like for your business.](/contact)
 
 ---
 
-*Disclaimer: This article is for informational purposes only and does not constitute financial, legal, or professional advice. Industry benchmarks cited are approximations based on publicly available data and may not reflect your specific market, geography, or business model. Consult with a qualified financial advisor or CPA before making pricing or business strategy decisions. Benefique Tax & Accounting provides accounting, tax, and CFO advisory services — not contractor licensing or insurance advisory.*
+*Disclaimer: This article is for informational purposes only and does not constitute financial, legal, or professional advice. Industry benchmarks cited are approximations based on publicly available data and may not reflect your specific market, geography, or business model. Consult with a qualified financial advisor or CPA before making pricing or business strategy decisions. Benefique Intelligence provides accounting, tax, and CFO advisory services — not contractor licensing or insurance advisory.*

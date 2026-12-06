@@ -2,7 +2,7 @@
 slug: davie-accounting-services
 title: Davie Accounting Services for Healthcare Practices & Service-Based Businesses | Benefique
 meta_description: Expert accounting services in Davie, FL for healthcare practices and service-based businesses. Real-time reporting, monthly closes, 24-hour response. Tax planning + bookkeeping.
-author: Benefique Tax & Accounting
+author: Benefique Intelligence
 date: 2026-02-12
 categories:
   - Accounting Services

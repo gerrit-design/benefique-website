@@ -289,5 +289,5 @@ Yes, but the power is amplified with multiple locations because you generate you
 
 *Disclaimer: This article is for informational purposes only and does not constitute tax, legal, or financial advice. Tax situations vary — consult a qualified tax professional for advice specific to your circumstances. Practice examples are anonymized composites based on real client data; identifying details have been changed.*
 
-*Last updated: March 24, 2026 | Benefique Tax & Accounting | Davie, FL*
+*Last updated: March 24, 2026 | Benefique Intelligence | Davie, FL*
 *Serving healthcare practices and service businesses across South Florida*

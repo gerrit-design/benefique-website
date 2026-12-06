@@ -254,7 +254,7 @@ If your business generates over $1M in revenue and you're seeking $250K+ in fina
 
 ---
 
-*At [Benefique Tax & Accounting](https://www.benefique.com), we prepare South Florida businesses for bank conversations using AI-powered financial analysis built from your existing QuickBooks data. Our fractional CFO reports include the cash waterfall, banker scorecard, and normalized earnings analysis described in this article. [See what AI-assisted CFO analysis looks like](/blog/ai-cfo-analysis) or [learn how AI found $353K in trapped cash](/blog/ai-found-353k-trapped-cash) using data already in QuickBooks.*
+*At [Benefique Intelligence](https://www.benefique.com), we prepare South Florida businesses for bank conversations using AI-powered financial analysis built from your existing QuickBooks data. Our fractional CFO reports include the cash waterfall, banker scorecard, and normalized earnings analysis described in this article. [See what AI-assisted CFO analysis looks like](/blog/ai-cfo-analysis) or [learn how AI found $353K in trapped cash](/blog/ai-found-353k-trapped-cash) using data already in QuickBooks.*
 
 *Ready to prepare for your next bank conversation? [Contact us](/contact) to see what your banker will see — before they do.*
 

@@ -1,7 +1,7 @@
 ---
 title: "AI Cash Flow Forecasting: Predict Your Cash Position 30 Days Out"
 date: "2026-03-04"
-author: "Benefique Tax & Accounting"
+author: "Benefique Intelligence"
 excerpt: "AI analyzes your QuickBooks data to predict cash shortfalls 30-60 days before they hit. One analysis found $353K trapped in receivables. Here's how it works — and why your accountant matters more than the software."
 categories: ["Cash Flow Advisory", "AI Accounting", "Financial Intelligence"]
 readTime: "18 min read"
@@ -268,5 +268,5 @@ Yes. Enterprise AI tools from companies like Oracle, SAP, and Kyriba are built f
 
 *Disclaimer: This article is for informational purposes only and does not constitute tax, legal, or financial advice. Tax situations vary -- consult a qualified tax professional for advice specific to your circumstances.*
 
-*Last updated: March 4, 2026 | Benefique Tax & Accounting | Davie, FL*
+*Last updated: March 4, 2026 | Benefique Intelligence | Davie, FL*
 *Serving healthcare practices and service businesses across South Florida*

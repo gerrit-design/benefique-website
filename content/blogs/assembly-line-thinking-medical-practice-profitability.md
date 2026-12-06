@@ -178,4 +178,4 @@ Monthly at minimum, with a quarterly deep dive. The monthly check is a 15-minute
 
 ---
 
-*Disclaimer: This article is for educational purposes only and does not constitute financial, tax, or medical practice management advice. Every practice has unique payer contracts, cost structures, and operational constraints. Consult with a qualified professional before making changes to your payer relationships, staffing models, or billing processes. Benefique Tax & Accounting provides fractional CFO services and can help you build a customized framework for your practice.*
+*Disclaimer: This article is for educational purposes only and does not constitute financial, tax, or medical practice management advice. Every practice has unique payer contracts, cost structures, and operational constraints. Consult with a qualified professional before making changes to your payer relationships, staffing models, or billing processes. Benefique Intelligence provides fractional CFO services and can help you build a customized framework for your practice.*

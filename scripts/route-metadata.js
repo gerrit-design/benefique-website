@@ -135,7 +135,7 @@ const radiologyBody = [
   ]),
   { links: [{ href: LINE_PATH, text: `Read the articles on the ${LINE_NAME}, stop by stop` }] },
   { h2: 'Proof' },
-  { ul: radiologyProof.stats.map((stat) => `${stat.value} — ${stat.label}`) },
+  { ul: radiologyProof.stats.map((stat) => `${stat.value} — ${stat.label}${stat.basis ? ` (${stat.basis.toLowerCase()})` : ''}`) },
   ...outcomeProofBlocks(),
   ...dataSecurityBlocks(),
   ...founderBlocks(),
@@ -244,7 +244,7 @@ function industryBody(key) {
   if (!ind) return undefined;
   const blocks = [
     {
-      p: `Benefique Tax & Accounting specializes in accounting and fractional CFO services for ${ind.industry} businesses in South Florida. We provide real-time financial reporting, monthly closes by the 7th, and industry-specific KPI dashboards to help you grow.`,
+      p: `Benefique Intelligence specializes in accounting and fractional CFO services for ${ind.industry} businesses in South Florida. We provide real-time financial reporting, monthly closes by the 7th, and industry-specific KPI dashboards to help you grow.`,
     },
   ];
   if (Array.isArray(ind.challenges) && ind.challenges.length) {
@@ -352,9 +352,9 @@ const routes = [
   // Core pages
   {
     path: '/',
-    title: 'Benefique | Healthcare Financial & Operational Intelligence',
+    title: 'Fractional CFO for Imaging & Healthcare Groups | Benefique Intelligence',
     h1: homeH1,
-    description: 'Benefique connects operational, billing and financial data for independent radiology and healthcare groups. Outsourced accounting, tax and fractional CFO expertise.',
+    description: 'Books, tax and a fractional CFO for multi-center imaging and healthcare groups ($5M–$50M). We check your billing company against the bank and follow every scan to the cash.',
     body: homeBody,
     faq: [...homeFaqs, ATTEST_FAQ].map((f) => ({ q: f.q, a: f.a })),
   },
@@ -473,12 +473,12 @@ const routes = [
   {
     path: '/davie-accounting',
     h1: locationH1('davie'),
-    title: 'Davie Accounting & CFO Services | Benefique Tax & Accounting',
+    title: 'Davie Accounting & CFO Services | Benefique Intelligence',
     description: 'Benefique is headquartered in Davie, FL — providing accounting and fractional CFO services to local healthcare practices and service businesses. Books closed by the 7th.',
     schema: {
       '@context': 'https://schema.org',
       '@type': 'AccountingService',
-      name: 'Benefique Tax & Accounting - Davie',
+      name: 'Benefique Intelligence - Davie',
       description: 'Accounting and fractional CFO services in Davie, FL for healthcare practices and service businesses.',
       url: `${SITE}/davie-accounting`,
       areaServed: { '@type': 'City', name: 'Davie' },
@@ -493,7 +493,7 @@ const routes = [
     schema: {
       '@context': 'https://schema.org',
       '@type': 'AccountingService',
-      name: 'Benefique Tax & Accounting - Plantation',
+      name: 'Benefique Intelligence - Plantation',
       description: 'Accounting, tax planning, and fractional CFO services for Plantation law firms, medical practices, and professional services companies.',
       url: `${SITE}/plantation-accounting`,
       areaServed: { '@type': 'City', name: 'Plantation' },
@@ -510,12 +510,12 @@ const routes = [
   {
     path: '/weston-accounting',
     h1: locationH1('weston'),
-    title: 'Weston Accounting & CFO Services | Benefique Tax & Accounting',
+    title: 'Weston Accounting & CFO Services | Benefique Intelligence',
     description: 'Accounting and fractional CFO services for Weston\'s growing healthcare and service business community. Tax planning, real-time reporting, monthly closes.',
     schema: {
       '@context': 'https://schema.org',
       '@type': 'AccountingService',
-      name: 'Benefique Tax & Accounting - Weston',
+      name: 'Benefique Intelligence - Weston',
       description: 'Accounting and fractional CFO services for Weston healthcare and service businesses.',
       url: `${SITE}/weston-accounting`,
       areaServed: { '@type': 'City', name: 'Weston' },
@@ -524,12 +524,12 @@ const routes = [
   },
   {
     path: '/weston-bookkeeping',
-    title: 'Bookkeeping Services in Weston, FL | Benefique Tax & Accounting',
+    title: 'Bookkeeping Services in Weston, FL | Benefique Intelligence',
     description: 'Professional bookkeeping services for Weston, FL businesses. Real-time books in QuickBooks Online, monthly closes by the 7th, payroll, tax planning. Based 10 minutes away in Davie.',
     schema: {
       '@context': 'https://schema.org',
       '@type': 'AccountingService',
-      name: 'Benefique Tax & Accounting - Weston Bookkeeping',
+      name: 'Benefique Intelligence - Weston Bookkeeping',
       description: 'Professional bookkeeping services for Weston, FL businesses. Real-time QuickBooks Online bookkeeping, payroll, and tax planning.',
       url: `${SITE}/weston-bookkeeping`,
       areaServed: { '@type': 'City', name: 'Weston' },
@@ -539,12 +539,12 @@ const routes = [
   {
     path: '/miramar-accounting',
     h1: locationH1('miramar'),
-    title: 'Miramar Accounting & CFO Services | Benefique Tax & Accounting',
+    title: 'Miramar Accounting & CFO Services | Benefique Intelligence',
     description: 'Real-time accounting and tax planning for Miramar businesses — healthcare, marine services, and more. Fractional CFO services with monthly closes by the 7th.',
     schema: {
       '@context': 'https://schema.org',
       '@type': 'AccountingService',
-      name: 'Benefique Tax & Accounting - Miramar',
+      name: 'Benefique Intelligence - Miramar',
       description: 'Real-time accounting and tax planning for Miramar businesses.',
       url: `${SITE}/miramar-accounting`,
       areaServed: { '@type': 'City', name: 'Miramar' },
@@ -554,12 +554,12 @@ const routes = [
   {
     path: '/fort-lauderdale-accounting',
     h1: locationH1('fort-lauderdale'),
-    title: 'Fort Lauderdale Accounting & CFO Services | Benefique Tax & Accounting',
+    title: 'Fort Lauderdale Accounting & CFO Services | Benefique Intelligence',
     description: 'Fort Lauderdale\'s trusted accounting firm for healthcare practices, marine services, and professional services. Fractional CFO, tax planning, real-time dashboards.',
     schema: {
       '@context': 'https://schema.org',
       '@type': 'AccountingService',
-      name: 'Benefique Tax & Accounting - Fort Lauderdale',
+      name: 'Benefique Intelligence - Fort Lauderdale',
       description: 'Fort Lauderdale accounting for healthcare practices, marine services, and professional services.',
       url: `${SITE}/fort-lauderdale-accounting`,
       areaServed: { '@type': 'City', name: 'Fort Lauderdale' },
@@ -569,12 +569,12 @@ const routes = [
   {
     path: '/aventura-accounting',
     h1: locationH1('aventura'),
-    title: 'Aventura Accounting & CFO Services | Benefique Tax & Accounting',
+    title: 'Aventura Accounting & CFO Services | Benefique Intelligence',
     description: 'Accounting and CFO services for Aventura businesses — medical practices, professional services, and hospitality. Real-time reporting and tax strategy.',
     schema: {
       '@context': 'https://schema.org',
       '@type': 'AccountingService',
-      name: 'Benefique Tax & Accounting - Aventura',
+      name: 'Benefique Intelligence - Aventura',
       description: 'Accounting and CFO services for Aventura businesses.',
       url: `${SITE}/aventura-accounting`,
       areaServed: { '@type': 'City', name: 'Aventura' },
@@ -589,7 +589,7 @@ const routes = [
     schema: {
       '@context': 'https://schema.org',
       '@type': 'AccountingService',
-      name: 'Benefique Tax & Accounting - Hollywood',
+      name: 'Benefique Intelligence - Hollywood',
       description: 'Accounting, tax planning, and fractional CFO services for Hollywood, FL dental practices, healthcare practices, and service businesses.',
       url: `${SITE}/hollywood-accounting`,
       areaServed: { '@type': 'City', name: 'Hollywood' },
@@ -609,7 +609,7 @@ const routes = [
     path: '/industries/radiology',
     h1: industryH1('radiology'),
     body: industryBody('radiology'),
-    title: 'Radiology & Imaging Center Accounting | Benefique Tax & Accounting',
+    title: 'Radiology & Imaging Center Accounting | Benefique Intelligence',
     description: 'Specialized accounting for radiology and imaging centers. Multi-location consolidation, insurance reimbursement tracking, equipment depreciation, and HIPAA-compliant financial reporting.',
     faq: [
       { q: 'What accounting challenges are unique to radiology practices?', a: 'Radiology practices face complex insurance reimbursement tracking across multiple payers, multi-location financial consolidation, expensive equipment depreciation schedules, and HIPAA-compliant reporting requirements that general accountants often miss.' },
@@ -621,7 +621,7 @@ const routes = [
     path: '/industries/dental',
     h1: industryH1('dental'),
     body: industryBody('dental'),
-    title: 'Dental Practice Accounting | Benefique Tax & Accounting',
+    title: 'Dental Practice Accounting | Benefique Intelligence',
     description: 'Accounting services built for dental practices. Insurance vs. cash pay tracking, multi-provider compensation, practice acquisition accounting, and DSO financial reporting.',
     faq: [
       { q: 'What makes dental practice accounting different from general business accounting?', a: 'Dental practices deal with split insurance/patient-pay revenue, multi-provider compensation models, high-cost equipment financing, practice acquisitions, and DSO reporting requirements that require specialized accounting expertise.' },
@@ -633,7 +633,7 @@ const routes = [
     path: '/industries/veterinary',
     h1: industryH1('veterinary'),
     body: industryBody('veterinary'),
-    title: 'Veterinary Practice Accounting | Benefique Tax & Accounting',
+    title: 'Veterinary Practice Accounting | Benefique Intelligence',
     description: 'Accounting and CFO services for veterinary practices. Pharmaceutical inventory management, multi-location accounting, equipment depreciation, and real-time financial dashboards.',
     faq: [
       { q: 'What accounting challenges do veterinary practices face?', a: 'Vet practices deal with pharmaceutical and supply inventory management, multi-location or mobile practice accounting, high equipment and facility costs, complex staff scheduling and payroll, and client payment plan tracking.' },
@@ -644,7 +644,7 @@ const routes = [
     path: '/industries/marine-services',
     h1: industryH1('marine-services'),
     body: industryBody('marine-services'),
-    title: 'Marine Services Accounting | Benefique Tax & Accounting',
+    title: 'Marine Services Accounting | Benefique Intelligence',
     description: 'Accounting for marine service businesses. Project-based revenue recognition, seasonal cash flow management, equipment and dock costs, subcontractor management, and parts inventory.',
     faq: [
       { q: 'How do you handle project-based accounting for marine services?', a: 'We set up job costing systems that track revenue and expenses per project, giving you profitability visibility at the job level. You know which projects make money and which don\'t before they\'re finished.' },
@@ -742,10 +742,10 @@ const routes = [
   },
   {
     path: '/radiology',
-    title: 'Radiology Financial Intelligence & Fractional CFO | Benefique',
+    title: 'Fractional CFO for Imaging Centers & Radiology Groups | Benefique Intelligence',
     body: radiologyBody,
     h1: radiologyOpening.h1,
-    description: 'Financial and operational intelligence for independent imaging groups. Analyze profitability, payer economics, collections and cash flow from referral to payment.',
+    description: "Your volume is up and your cash isn't. We keep the books, run the CFO work and follow every scan from referral to cash, by center, modality and payer.",
     schema: {
       '@context': 'https://schema.org',
       '@graph': [
@@ -753,8 +753,8 @@ const routes = [
           '@type': 'CollectionPage',
           '@id': `${SITE}/radiology`,
           url: `${SITE}/radiology`,
-          name: 'Radiology CFO Intelligence — Case Studies & Frameworks',
-          description: 'Financial intelligence case studies for multi-center radiology and imaging groups: PET tracer economics, revenue cycle and DSO, payer mix, per-claim profitability, multi-site scaling, and M&A / exit readiness.',
+          name: 'Radiology CFO — Case Studies & Frameworks',
+          description: 'Financial intelligence case studies for multi-center radiology and imaging groups: PET tracer economics, revenue cycle and DSO, payer mix, per-claim profitability, multi-center scaling, and M&A / exit readiness.',
           about: ['Radiology', 'Diagnostic imaging center', 'Fractional CFO', 'Medical revenue cycle', 'PET imaging'],
           isPartOf: { '@type': 'WebSite', name: 'Benefique Intelligence', url: SITE },
           publisher: { '@type': 'Organization', name: 'Benefique Intelligence', url: SITE },
@@ -921,7 +921,7 @@ const routes = [
     },
     faq: [
       { q: 'How do I find a case study for my type of business?', a: 'Start on the Knowledge Map. The left branch is by industry (Healthcare -- with a dedicated Radiology silo, plus veterinary, concierge, and dental). The right branch is by service (fractional CFO, real-time accounting, tax and entity strategy, M&A and exit readiness, R&D credits) and the other industries we serve, including legal and marine. Every node links to a real case study or framework.' },
-      { q: 'Where are the radiology case studies?', a: 'The Radiology silo at /radiology organizes every imaging case study into five areas: multi-site and scaling, PET tracer economics, revenue cycle (A/R and DSO), payer mix (commercial / PI / self-pay), and M&A and exit / quality-of-earnings readiness.' },
+      { q: 'Where are the radiology case studies?', a: 'The Radiology silo at /radiology organizes every imaging case study into five areas: multi-center and scaling, PET tracer economics, revenue cycle (A/R and DSO), payer mix (commercial / PI / self-pay), and M&A and exit / quality-of-earnings readiness.' },
     ],
   },
 ];

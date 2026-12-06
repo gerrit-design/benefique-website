@@ -1,7 +1,7 @@
 ---
 title: "Reduce Your DSO in 30 Days: 5 Strategies That Won't Lose Clients"
 date: "2026-03-03"
-author: "Benefique Tax & Accounting"
+author: "Benefique Intelligence"
 excerpt: "The average small business has $84,000 in unpaid invoices. These 5 strategies cut collection time without damaging relationships — most see results within 30 days."
 categories: ["Cash Flow Advisory", "Accounts Receivable"]
 readTime: "10 min read"
@@ -267,4 +267,4 @@ Late fees can work, but they're a last resort, not a first strategy. They signal
 
 *Disclaimer: This article is for informational purposes only and does not constitute tax, legal, or financial advice. Tax situations vary -- consult a qualified tax professional for advice specific to your circumstances.*
 
-*Benefique Tax & Accounting | Davie, FL | Serving healthcare practices and service businesses across South Florida*
+*Benefique Intelligence | Davie, FL | Serving healthcare practices and service businesses across South Florida*

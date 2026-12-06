@@ -1,7 +1,7 @@
 ---
 title: "10 KPIs Every Healthcare Practice Should Track in Real Time"
 date: "2026-03-05"
-author: "Benefique Tax & Accounting"
+author: "Benefique Intelligence"
 excerpt: "Collection rates, AR aging, overhead ratio, DSO, cash runway — these 10 KPIs should update daily, not monthly. Includes benchmarks for dental, radiology, and physician practices."
 categories: ["Cash Flow Advisory", "Healthcare Finance", "Financial Intelligence"]
 readTime: "11 min read"
@@ -290,5 +290,5 @@ QuickBooks is your accounting system -- it records transactions. A financial das
 
 *Disclaimer: This article is for informational purposes only and does not constitute tax, legal, or financial advice. Tax situations vary -- consult a qualified tax professional for advice specific to your circumstances.*
 
-*Last updated: March 5, 2026 | Benefique Tax & Accounting | Davie, FL*
+*Last updated: March 5, 2026 | Benefique Intelligence | Davie, FL*
 *Serving healthcare practices and service businesses across South Florida*

@@ -216,7 +216,7 @@ If you want the numbers pre-calculated and the dashboard delivered before your M
 
 ---
 
-*Gerrit Disbergen, EA is the founder of Benefique Tax & Accounting, a full-service accounting firm serving established South Florida businesses. Benefique provides real-time bookkeeping, tax strategy, and AI-assisted CFO analysis for businesses generating $500K to $10M+ annually.*
+*Gerrit Disbergen, EA is the founder of Benefique Intelligence, a full-service accounting firm serving established South Florida businesses. Benefique provides real-time bookkeeping, tax strategy, and AI-assisted CFO analysis for businesses generating $500K to $10M+ annually.*
 
 ---
 

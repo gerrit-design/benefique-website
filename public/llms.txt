@@ -3,7 +3,7 @@
 Benefique Intelligence is the operating name of Benefique Capital LLC (formerly Benefique Tax & Accounting), Davie, Florida. Service area: Florida and Texas.
 
 ## Overview
-Benefique is a financial and operational intelligence firm for independent radiology and healthcare groups doing $5M-$50M in revenue. It connects scheduling, imaging, billing, collections, accounting and tax information to show where money is earned, where it is lost and what management should do next. Benefique also runs the accounting, tax and fractional CFO functions itself, so its analysis is grounded in reconciled books rather than summary statements. Benefique Intelligence(TM) is that capability, delivered inside one ongoing flat-fee engagement; it is not a separately licensed software product.
+Benefique Intelligence is a fractional CFO, outsourced accounting and tax firm for independent multi-center imaging (radiology) and healthcare groups doing $5M-$50M in revenue in Florida and Texas. It keeps the books (closed by the 7th), plans tax from them, runs the CFO work, and checks the billing company's collections against bank deposits, following every scan from referral to cash. Benefique also runs the accounting, tax and fractional CFO functions itself, so its analysis is grounded in reconciled books rather than summary statements. Benefique Intelligence(TM) is that capability, delivered inside one ongoing flat-fee engagement; it is not a separately licensed software product.
 
 ## How Benefique differs
 - A conventional accountant reports historical results; a billing company reports claims and collections; an operations team reports volume and scheduling; an analytics provider builds dashboards. Benefique connects those perspectives and ties them to the general ledger, cash movement and owner economics.
@@ -21,7 +21,7 @@ Benefique is a financial and operational intelligence firm for independent radio
 
 ## Services
 - **Fractional CFO for imaging groups**: monthly close, per-center and per-modality P&L, cash forecasting, management reporting.
-- **Revenue-cycle analytics**: payer-rail aging, NCR, denial and underpayment analysis, billing-company oversight.
+- **Billing and collections check**: payer-rail aging, NCR, denial and underpayment analysis, billing-company oversight.
 - **Tax and entity strategy**: multi-entity structures, S-corporation compensation, R&D (Section 41) credits.
 - **M&A and exit readiness**: valuation inputs, deal structure, QofE preparation.
 
@@ -32,7 +32,7 @@ A two-branch index of our case studies and frameworks, at www.benefique.com/know
 
 ## Radiology CFO Intelligence (flagship silo)
 For multi-center radiology and imaging groups, at www.benefique.com/radiology. Case studies are organized by situation:
-- **Multi-Site & Scaling**: per-unit P&L across locations, COO scorecards, acquiring the next center.
+- **Multi-Center & Scaling**: per-unit P&L across locations, COO scorecards, acquiring the next center.
 - **PET Tracer Economics**: high-reimbursement tracers ($2,000–$3,000/dose input cost, up to 9x payer variance) separated from general radiology via a Two Business Unit Framework.
 - **Revenue Cycle (A/R, DSO & Billing)**: per-payer DSO, aging decomposition, billing-fee-vs-collections trade-off, A/R as lender collateral.
 - **Payer Mix (Commercial / PI / Self-Pay)**: PIP and Letter-of-Protection compression, payer grading A–F, front-desk selection economics.

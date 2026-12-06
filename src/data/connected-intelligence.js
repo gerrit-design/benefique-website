@@ -16,28 +16,26 @@
 import { REVENUE_BAND } from './positioning.js';
 
 export const homeHero = {
-  eyebrow: 'Financial & Operational Intelligence for Independent Healthcare',
-  h1Lines: ['Your Business Has the Data.', 'We Connect the Intelligence.'],
+  eyebrow: 'Every scan, followed to the cash.',
+  h1Lines: ['The fractional CFO team for', 'multi-center imaging groups.'],
   subhead:
-    'See how every referral, examination, claim and operating decision affects profitability, cash flow and enterprise value.',
+    "Your volume is up but your bank balance isn't.",
   paras: [
-    'Benefique connects the operational and financial information behind independent radiology and healthcare businesses.',
-    'We bring together scheduling, imaging, billing, collections, accounting and tax information to reveal where money is earned, where it is lost, and what management should do next.',
-    'Unlike a conventional analytics provider, we also run the accounting, tax and fractional CFO functions — so our insights are grounded in reconciled financial information.',
+    "Your schedule, your billing company and your books each tell a different story, and the gap is money you're owed but haven't collected.",
+    "We keep the books, plan your tax with them, run the CFO work and follow every scan until it's paid.",
   ],
   audience: `Built for independent, multi-center imaging and healthcare groups with ${REVENUE_BAND} in annual revenue.`,
-  primaryCta: { label: 'Explore Radiology Intelligence', href: '/radiology' },
-  secondaryCta: { label: 'See How Benefique Works', href: '/intelligence' },
+  primaryCta: { label: 'See a sample monthly report', href: '/radiology/intelligence-pack' },
+  secondaryCta: { label: 'Ask us to check your billing company', href: '/apply' },
 };
 export const homeH1 = homeHero.h1Lines.join(' ');
 
 export const layerSection = {
-  headingLines: ['One Business. Multiple Systems.', 'One Connected Intelligence Layer.'],
+  headingLines: ['Your Schedule, Your Biller and Your Books', 'Each Tell a Different Story.'],
   intro: [
-    'Most healthcare businesses have plenty of data but very little connected intelligence.',
-    'Scheduling knows how many patients were booked. Imaging systems know which examinations were performed. Billing knows what was submitted and collected. Accounting knows what was recorded.',
-    'But none of those systems, viewed independently, explains the complete economics of the business.',
-    'Benefique connects those perspectives.',
+    'Scheduling knows who was booked. Billing knows what was sent. The books know what arrived.',
+    'Nobody checks one against the other, so the gap goes unnoticed.',
+    'We put them into one set of numbers that agree.',
   ],
   sourcesLabel: 'Operational and financial information',
   sources: [
@@ -49,11 +47,11 @@ export const layerSection = {
     'Tax, Debt & Capital',
   ],
   coreName: 'Benefique Intelligence',
-  coreSub: 'Where operational and financial data become business decisions.',
+  coreSub: 'One set of numbers: schedule, billing and books, agreeing.',
   capabilities: [
-    'Connect and reconcile information',
+    'Tie schedule, billing and books to the bank',
     'Understand unit-level economics',
-    'Detect exceptions and financial leakage',
+    "Find money you're owed but haven't collected",
     'Quantify opportunities and risks',
     'Generate recommendations and track results',
   ],
@@ -72,10 +70,9 @@ export const layerSection = {
 };
 
 export const differenceSection = {
-  heading: 'Beyond Accounting. Beyond Dashboards.',
+  heading: 'Your Accountant Tells You What Happened. We Tell You What to Change.',
   intro: [
-    'Traditional reports tell you what happened.',
-    'Connected intelligence explains why it happened, where the underlying problem originated, what it costs, and what should change.',
+    'We find where the money went missing, what it cost you and what to do about it.',
   ],
   cards: [
     {
@@ -95,16 +92,16 @@ export const differenceSection = {
     },
     {
       title: 'Benefique Intelligence',
-      question: 'What should the business do next — and why?',
-      body: 'Connects operational activity to financial outcomes, identifies opportunities, quantifies their impact and supports management action.',
+      question: 'What should I do next, and what is it worth?',
+      body: 'Ties every scan to the cash it brought in, and names the fix.',
       highlight: true,
     },
   ],
-  line: "We don't simply report the numbers. We connect the activities that create them.",
+  line: "We don't just report the numbers. We follow them back to the scan that made them.",
 };
 
 export const journeySection = {
-  heading: 'Follow One MRI Examination From Referral to Cash.',
+  heading: 'Follow One MRI Scan From Referral to Cash.',
   intro: [
     'A radiology examination passes through multiple systems, departments and financial events before the business receives payment.',
     'Each department may meet its own performance targets while the overall business loses money.',
@@ -114,7 +111,7 @@ export const journeySection = {
     'Referral', 'Scheduling', 'Authorization', 'Patient Arrival', 'Examination',
     'Radiologist Read', 'Claim', 'Payer Decision', 'Collection', 'Cash', 'Profitability',
   ],
-  questionsLabel: 'Questions the intelligence layer can answer',
+  questionsLabel: 'Questions we answer at each stop',
   questions: [
     { stage: 'Referral', q: 'Which referring physicians create sustainable, profitable volume?' },
     { stage: 'Scheduling', q: 'Are available scanner hours being allocated to economically attractive examinations?' },
@@ -124,18 +121,18 @@ export const journeySection = {
     { stage: 'Collections', q: 'How long does each payer take to convert an examination into cash?' },
     { stage: 'Finance', q: 'How much of reported profitability becomes actual cash after operating costs, debt service and owner distributions?' },
   ],
-  closing: 'One examination. Multiple operational systems. One connected financial outcome.',
+  closing: 'One scan. Eleven stops. One question: was it paid?',
   cta: { label: 'Explore the 14-Stage Patient Referral-to-Cash Line', href: '/radiology#referral-to-cash' },
 };
 
 export const decisionSection = {
-  heading: 'Intelligence Is Valuable Only When It Changes Decisions.',
+  heading: 'Every Finding Ends With a Decision for You.',
   steps: [
-    { title: 'Connect', body: 'Bring together the operational and financial information needed to understand the business.' },
+    { title: 'Gather', body: 'Start from the exports you already have: schedule, billing, bank and books.' },
     { title: 'Reconcile', body: 'Validate and reconcile financial information against the general ledger, billing records and banking activity.' },
-    { title: 'Analyze', body: 'Identify economic patterns, operational inefficiencies, financial risks and potential opportunities.' },
+    { title: 'Find the gap', body: 'Identify economic patterns, operational inefficiencies, financial risks and potential opportunities.' },
     { title: 'Recommend', body: 'Translate the findings into prioritized management actions, supported by calculations and clearly stated assumptions.' },
-    { title: 'Measure', body: 'Assign responsibility, define the expected outcome and review whether the action produced the intended result.' },
+    { title: 'Re-check', body: 'Assign responsibility, define the expected outcome and review whether the action produced the intended result.' },
   ],
   closing: 'From fragmented data to accountable decisions.',
   example:
@@ -145,7 +142,7 @@ export const decisionSection = {
 };
 
 export const caseSection = {
-  heading: 'What Connected Intelligence Reveals.',
+  heading: "What We've Found in Imaging Groups' Own Records.",
   intro: [
     'The most important financial problems often exist between departments, systems and reporting processes.',
     'Our published research and anonymized case studies illustrate how connecting financial and operational information can reveal issues that individual reports may miss.',
@@ -154,7 +151,7 @@ export const caseSection = {
   structure: [
     { t: 'The business problem', d: 'What management saw or believed.' },
     { t: 'The disconnected information', d: 'Which operational or financial data had to be brought together.' },
-    { t: 'The intelligence', d: 'What the combined analysis revealed.' },
+    { t: 'What we found', d: 'What putting the numbers side by side showed.' },
     { t: 'The decision', d: 'What corrective action was recommended or implemented.' },
     { t: 'The financial outcome', d: 'What was actually measured, estimated or projected.' },
   ],
@@ -166,30 +163,31 @@ export const caseSection = {
 };
 
 export const foundationSection = {
-  heading: 'The Financial Foundation Behind the Intelligence.',
+  heading: 'Books, Tax and a CFO, for One Monthly Fee.',
   intro:
-    'Reliable intelligence requires reliable financial information. Benefique manages the underlying accounting, reconciliations, tax planning and financial reporting as part of an integrated engagement. This gives our team the financial foundation needed to connect operating performance to actual profitability, cash flow and owner outcomes.',
+    'We keep your books ourselves, so every number we give you ties to your bank account. Tax is planned from the same books, never sold separately.',
   capabilities: [
-    { title: 'Outsourced Accounting', body: 'A professionally managed accounting function, with timely monthly financial close and reconciled records.' },
-    { title: 'Proactive Tax Strategy', body: 'Year-round tax planning integrated with business operations, cash flow and owner decisions.' },
+    { title: 'Books and Monthly Close', body: 'Your books kept and closed by the 7th business day, reconciled to bank, payroll and billing records.' },
+    { title: 'Tax Planning, Built on Your Books', body: 'Year-round planning for the business and its owners, from the same ledger. Included, never sold on its own.' },
     { title: 'Fractional CFO', body: 'Cash management, profitability analysis, capital planning, lender reporting and strategic financial guidance.' },
-    { title: 'Operational Intelligence', body: 'Analysis across scheduling, imaging, billing, collections and financial information to identify economic opportunities and management priorities.' },
+    { title: 'Billing and Collections Check', body: 'Is your billing company collecting everything? We check claims, denials and days to cash against your bank deposits.' },
+    { title: 'Lender- and Sale-Ready Books', body: "Numbers that hold up when a lender tests a covenant or a buyer runs a quality-of-earnings review." },
   ],
-  closing: 'Accounting establishes the truth. Intelligence turns it into action.',
+  closing: 'Books you can trust. Then a decision you can act on.',
 };
 
 export const homeFaqs = [
   {
     q: 'What is Benefique Intelligence?',
-    a: 'Benefique Intelligence is our integrated approach to connecting operational and financial information so independent healthcare owners can understand business economics, identify opportunities and make measurable improvements. It combines accounting, financial analysis and operational data within an ongoing advisory engagement.',
+    a: `Benefique Intelligence is a fractional CFO and outsourced accounting firm for independent, multi-center imaging and healthcare groups doing ${REVENUE_BAND}. We keep the books, plan the tax with them, run the CFO work and check your billing company against the bank, following every scan until it's paid.`,
   },
   {
     q: 'How is Benefique different from traditional accounting firms?',
-    a: 'Traditional accounting primarily reports completed financial activity. Benefique also analyzes the operational events behind those financial results — including scheduling, examination volume, billing, collections and payer economics — and connects findings to management decisions.',
+    a: 'Traditional accounting primarily reports completed financial activity. Benefique also analyzes the operational events behind those financial results — including scheduling, examination volume, billing, collections and payer economics — and ties what it finds to a decision you can make.',
   },
   {
     q: 'Is Benefique a software company?',
-    a: 'No. Benefique is an accounting, tax and fractional CFO business with an integrated operational and financial intelligence capability. We use technology and analytical methods, including AI-assisted analysis reviewed by our team, to deliver insights as part of our professional services, rather than selling a standalone software platform.',
+    a: "No. We're an accounting, tax and fractional CFO firm. We use software, including AI-assisted analysis that our team reviews, but you're hiring the team, not buying a platform.",
   },
   {
     q: 'What makes Benefique different from a radiology analytics dashboard?',
@@ -214,16 +212,16 @@ export const homeFaqs = [
 ];
 
 export const radiologyOpening = {
-  h1: 'Financial & Operational Intelligence for Independent Radiology Centers and Groups.',
+  h1: 'Fractional CFO and Books for Independent Imaging Centers and Groups.',
   subtitle: 'See the profit and cash behind every center, modality, payer and exam, with your books closed by the 7th.',
   paras: [
     'Your RIS, PACS, scheduling, billing and accounting systems each contain part of the truth.',
-    'Benefique connects the operational and financial information across these systems to reveal how your imaging business actually generates — or loses — profit and cash.',
+    'We put your schedule, billing and books into one set of numbers, so you can see where your centers make money and where they lose it.',
     'We analyze the full examination life cycle, from referring physician and scheduling through authorization, scanning, interpretation, billing and collection.',
-    'Because we also manage the financial close, tax strategy and fractional CFO function, the intelligence connects operational performance to the underlying financial results.',
+    'Because we also keep the books, plan the tax and run the fractional CFO work, every number ties back to your ledger and your bank.',
   ],
-  differentiation: 'We connect what your operations team, billing company and accountant see separately.',
-  cta: { label: 'Explore the Referral-to-Cash Intelligence Model', href: '#referral-to-cash' },
+  differentiation: 'We check what your operations team, billing company and accountant each report against one another, and against the bank.',
+  cta: { label: 'Follow a scan from referral to cash', href: '#referral-to-cash' },
   bridgeHeading: 'Why the Full Journey Matters',
   bridge: [
     'Each stage of the imaging process has a different owner, a different operational objective and a different financial consequence.',
@@ -310,7 +308,7 @@ export const intelligencePageCopy = {
 };
 
 export const aboutIntelligenceSection = {
-  heading: 'Why We Became an Intelligence Business.',
+  heading: 'Why an Accounting Firm Ended Up Following Scans.',
   paras: [
     'Our evolution began with a simple observation: accurate financial statements do not automatically lead to better business decisions.',
     'The more deeply we worked with healthcare and imaging businesses, the more we saw that important financial outcomes were determined long before transactions reached the general ledger.',
@@ -318,6 +316,6 @@ export const aboutIntelligenceSection = {
     'Each system held part of the story.',
     'We began connecting those parts.',
     'Today, Benefique combines the financial discipline of an outsourced accounting and tax practice with operational analysis and strategic CFO decision-making.',
-    'Our objective is to give independent healthcare owners the connected financial intelligence that larger organizations build dedicated teams to obtain — without requiring them to assemble and manage those capabilities themselves.',
+    'We give independent imaging and healthcare owners the finance team a large group builds in-house (books, tax, a CFO and a check on the billing company) without having to hire it.',
   ],
 };

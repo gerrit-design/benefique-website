@@ -317,8 +317,8 @@ function Home() {
   return (
     <div>
       <Helmet>
-        <title>Benefique | Healthcare Financial &amp; Operational Intelligence</title>
-        <meta name="description" content="Benefique connects operational, billing and financial data for independent radiology and healthcare groups. Outsourced accounting, tax and fractional CFO expertise." />
+        <title>Fractional CFO for Imaging &amp; Healthcare Groups | Benefique Intelligence</title>
+        <meta name="description" content="Books, tax and a fractional CFO for multi-center imaging and healthcare groups ($5M–$50M). We check your billing company against the bank and follow every scan to the cash." />
         <link rel="canonical" href="https://www.benefique.com/" />
         <script type="application/ld+json">{JSON.stringify(localBusinessSchema)}</script>
       </Helmet>
@@ -477,7 +477,7 @@ function Home() {
         <div className="max-w-6xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-benefique-navy text-center mb-4">{foundationSection.heading}</h2>
           <p className="text-gray-600 text-center mb-10 max-w-3xl mx-auto">{foundationSection.intro}</p>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
             {foundationSection.capabilities.map((cap) => (
               <div key={cap.title} className="bg-white rounded-xl p-6 border border-gray-100">
                 <h3 className="text-lg font-bold text-benefique-navy mb-2">{cap.title}</h3>
@@ -1257,7 +1257,7 @@ function Blog() {
                 title: 'Radiology & Multi-Center Imaging',
                 isService: true,
                 serviceLink: '/radiology',
-                serviceLabel: 'See the full Radiology CFO Intelligence engagement →',
+                serviceLabel: 'See the full Radiology CFO engagement →',
                 posts: [
                   { slug: 'radiology-accounts-receivable-line-of-credit', title: 'Radiology A/R as Collateral: The Line-of-Credit Playbook' },
                   { slug: 'per-modality-profitability-imaging-center', title: 'Per-Modality Profitability at an Imaging Center' },
@@ -1824,7 +1824,7 @@ function WestonBookkeeping() {
   return (
     <div>
       <Helmet>
-        <title>Bookkeeping Services in Weston, FL | Benefique Tax & Accounting</title>
+        <title>Bookkeeping Services in Weston, FL | Benefique Intelligence</title>
         <meta name="description" content="Professional bookkeeping services for Weston, FL businesses. Real-time books in QuickBooks Online, monthly closes by the 7th, payroll, tax planning. Based 10 minutes away in Davie." />
         <link rel="canonical" href="https://www.benefique.com/weston-bookkeeping" />
       </Helmet>
@@ -1842,7 +1842,7 @@ function WestonBookkeeping() {
 
           <div className="bg-gray-50 border-l-4 border-benefique-orange p-6 rounded-r-xl mb-8 max-w-3xl">
             <p className="text-lg text-gray-700 leading-relaxed">
-              <strong>Benefique Tax & Accounting</strong> provides bookkeeping and full-service accounting
+              <strong>Benefique Intelligence</strong> provides bookkeeping and full-service accounting
               for Weston businesses from our office in Davie — 10 minutes down I-75. We work exclusively
               in QuickBooks Online, close your books by the 7th of every month, and respond within 24 hours.
             </p>
@@ -2087,7 +2087,7 @@ function LocationPage({ city, nearby, zipCodes, description }) {
           {/* Direct Answer Block for AI/Featured Snippets */}
           <div className="bg-gray-50 border-l-4 border-benefique-orange p-6 rounded-r-xl mb-8 max-w-3xl">
             <p className="text-lg text-gray-700 leading-relaxed">
-              <strong>Benefique Tax & Accounting</strong> provides full-service accounting and fractional CFO services 
+              <strong>Benefique Intelligence</strong> provides full-service accounting and fractional CFO services 
               for businesses in {city}, FL. We specialize in healthcare practices and service-based businesses, 
               offering real-time books, monthly closes by the 7th, and 24-hour response times.
             </p>
@@ -2437,7 +2437,7 @@ function IndustryPage({ industry, icon, services, challenges, testimonial, tool 
           {/* Direct Answer Block for AI/Featured Snippets */}
           <div className="bg-gray-50 border-l-4 border-benefique-orange p-6 rounded-r-xl mb-8 max-w-3xl">
             <p className="text-lg text-gray-700 leading-relaxed">
-              <strong>Benefique Tax & Accounting</strong> specializes in accounting and fractional CFO services 
+              <strong>Benefique Intelligence</strong> specializes in accounting and fractional CFO services 
               for {industry} businesses in South Florida. We provide real-time financial reporting, 
               monthly closes by the 7th, and industry-specific KPI dashboards to help you grow.
             </p>
@@ -2770,9 +2770,9 @@ function KnowledgeMap() {
     featured: {
       title: 'Radiology & Multi-Center Imaging',
       to: '/radiology',
-      desc: 'The full Radiology CFO Intelligence silo — case studies by exactly the situation you are in.',
+      desc: 'The full Radiology CFO silo — case studies by exactly the situation you are in.',
       subtabs: [
-        { label: 'Multi-Site & Scaling', to: '/blog/multi-center-imaging-owner-income-2026-sefl' },
+        { label: 'Multi-Center & Scaling', to: '/blog/multi-center-imaging-owner-income-2026-sefl' },
         { label: 'PET Tracer Economics', to: '/blog/per-modality-profitability-imaging-center' },
         { label: 'Revenue Cycle: A/R & DSO', to: '/blog/dso-benchmarks-imaging-centers-2026-sefl' },
         { label: 'Payer Mix (Commercial / PI)', to: '/blog/toxic-payers-losing-money-medical-practice' },
@@ -3005,7 +3005,7 @@ function IntelligencePage() {
               Apply to Work With Benefique <span aria-hidden="true">→</span>
             </Link>
             <Link to="/radiology" className="border-2 border-benefique-navy text-benefique-navy px-6 py-3 rounded-lg font-semibold hover:bg-benefique-navy hover:text-white transition">
-              Explore Radiology Intelligence
+              See our radiology work
             </Link>
           </div>
         </div>
@@ -3152,8 +3152,8 @@ function RadiologyLandingPage() {
         '@type': 'CollectionPage',
         '@id': `${SITE}/radiology`,
         url: `${SITE}/radiology`,
-        name: 'Radiology CFO Intelligence — Case Studies & Frameworks',
-        description: 'Financial intelligence case studies for multi-center radiology and imaging groups: PET tracer economics, revenue cycle and DSO, payer mix, per-claim profitability, multi-site scaling, and M&A/exit readiness.',
+        name: 'Radiology CFO — Case Studies & Frameworks',
+        description: 'Financial intelligence case studies for multi-center radiology and imaging groups: PET tracer economics, revenue cycle and DSO, payer mix, per-claim profitability, multi-center scaling, and M&A/exit readiness.',
         about: ['Radiology', 'Diagnostic imaging center', 'Fractional CFO', 'Medical revenue cycle', 'PET imaging'],
         isPartOf: { '@type': 'WebSite', name: 'Benefique Intelligence', url: SITE },
         publisher: { '@type': 'Organization', name: 'Benefique Intelligence', url: SITE },
@@ -3183,8 +3183,8 @@ function RadiologyLandingPage() {
   return (
     <div>
       <Helmet>
-        <title>Radiology Financial Intelligence & Fractional CFO | Benefique</title>
-        <meta name="description" content="Financial and operational intelligence for independent imaging groups. Analyze profitability, payer economics, collections and cash flow from referral to payment." />
+        <title>Fractional CFO for Imaging Centers & Radiology Groups | Benefique Intelligence</title>
+        <meta name="description" content="Your volume is up and your cash isn't. We keep the books, run the CFO work and follow every scan from referral to cash, by center, modality and payer." />
         <link rel="canonical" href="https://www.benefique.com/radiology" />
         <script type="application/ld+json">{JSON.stringify(radiologySchema)}</script>
       </Helmet>
@@ -3224,6 +3224,7 @@ function RadiologyLandingPage() {
                 <div key={s.value}>
                   <div className="text-2xl font-bold text-benefique-orange">{s.value}</div>
                   <div className="text-sm text-blue-100">{s.label}</div>
+                  {s.basis && <div className="text-xs font-semibold uppercase tracking-wider text-blue-200 mt-1">{s.basis}</div>}
                 </div>
               ))}
             </div>

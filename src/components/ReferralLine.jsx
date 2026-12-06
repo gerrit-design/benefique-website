@@ -337,7 +337,7 @@ export function ReferralLinePage({ posts }) {
             to="/radiology"
             className="inline-block bg-benefique-orange text-white font-semibold px-6 py-3 rounded-lg whitespace-nowrap hover:bg-orange-600 transition"
           >
-            Radiology CFO Intelligence &rarr;
+            Radiology CFO &rarr;
           </Link>
         </div>
       </section>
