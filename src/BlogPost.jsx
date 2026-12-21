@@ -290,7 +290,7 @@ export const blogPosts = {
     faqs: [
       { q: 'Should I take a partner or sell my imaging center outright?', a: 'It depends on what you want and what the business needs. Selling 100% gives the most cash now and ends your control. Selling a majority with rollover keeps a minority stake for a later sale. Selling a minority stake keeps control but usually at a lower price per share. If the partner refers patients, federal self-referral rules for imaging apply, so involve healthcare counsel early.' },
       { q: 'How much is my imaging center worth in 2026?', a: 'A single center or small tuck-in commonly trades around 4–7x EBITDA — the range RadNet\'s CFO has said on the record the company pays — while scaled public imaging platforms trade closer to 10–12x trailing EBITDA (per valuation firm VMG Health). Owner-operated centers under about $1M earnings are often priced on a 2–4x SDE multiple instead. The exact number inside the range is decided in diligence, not in the LOI.' },
-      { q: 'Why does a private-equity buyer lower the price after the LOI?', a: 'The LOI is a non-binding offer whose main job is to win your exclusivity. Once you sign the no-shop, the diligence and Quality of Earnings team can reset the price using your own add-backs, deferred capex, and revenue-concentration gaps. It is a structural feature of the process, not necessarily bad faith — which is why running your own QofE first removes most of the leverage. (There is no credible survey on how often this happens in company M&A; the 40–60% "retrade" figure often quoted is from commercial real estate, not business sales.)' },
+      { q: 'Why does a private-equity buyer lower the price after the LOI?', a: 'The LOI\'s price and deal terms are usually non-binding (its exclusivity and confidentiality clauses usually are binding), and its main job is to win your exclusivity. Once you sign the no-shop, the diligence and Quality of Earnings team can reset the price using your own add-backs, deferred capex, and revenue-concentration gaps. It is a structural feature of the process, not necessarily bad faith — which is why running your own QofE first removes most of the leverage. (There is no credible survey on how often this happens in company M&A; the 40–60% "retrade" figure often quoted is from commercial real estate, not business sales.)' },
       { q: 'What deal terms matter besides the multiple when selling an imaging center?', a: 'Cash at close, rollover equity (~10–30%), earnout (about a third of deals carry one, with a median near 43 percent of the closing payment), escrow/holdback (~1 percent of value, or a small reps-and-warranties insurance retention), the working-capital peg, reps and warranties, and the employment agreement plus non-compete. A 5–6x headline can leave materially less than that as certain cash at close, with the rest contingent or illiquid.' },
       { q: 'Does my PET tracer business make my imaging center worth more or less?', a: 'It can lower your blended multiple. PET tracer income is high-dollar per claim but concentrated, payer-variable (amyloid PET lost its national Medicare coverage determination in October 2023, so coverage now varies by region), and carries a tracer cost incurred before the claim is collected. Buyers price that risk through a lower blended multiple, an EBITDA haircut, or a larger earnout — so a center over-dependent on PET often clears lower, not higher.' },
       { q: 'How early should I prepare to sell my imaging center?', a: 'Two to five years out. The drivers that move your multiple — referral diversification, payer mix, the PET/radiology split, ending recurring one-time costs, three to four quarters of improving trend — take quarters to fix, not weeks. A seller who runs their own Quality of Earnings early clears closer to the headline than one who first sees the analysis in the buyer\'s report.' },
@@ -1499,10 +1499,12 @@ export const blogPosts = {
     categories: ['Tax Strategy'],
     readTime: '8 min read',
     featuredImage: '/images/blog/earnout-vs-cash-at-close-imaging-center-sale-tax.jpg',
+    heroImage: '/images/blog/earnout-vs-cash-at-close-imaging-center-sale-tax-hero.jpg',
+    heroImagePosition: 'center 65%',
     faqs: [
-      { q: 'Is an earnout taxed as capital gain?', a: 'Usually, if it is part of the price for a capital asset such as your shares or goodwill, and it is reported on the installment method as you receive it. Parts can be ordinary income: depreciation recapture in an asset sale (taxed in the year of sale), payments that depend on you staying employed, and imputed interest on late payments.' },
-      { q: 'When do I pay tax on an earnout?', a: 'Generally in the years you receive the payments, under the installment method. Depreciation recapture is the exception: it is taxed in the year of sale even if the money arrives later. You can elect out of the installment method and be taxed up front on the earnout\'s fair market value.' },
-      { q: 'What if the earnout is never paid?', a: 'Under the installment method you were taxed only on the gain in what you received, except that any depreciation recapture was already taxed in the year of sale and stays taxed. The basis you hadn\'t yet recovered usually becomes a loss once it is clear nothing more is due; a capital loss offsets only $3,000 a year of ordinary income, with the rest carried forward. You still received less cash than the headline price, which is the bigger cost.' },
+      { q: 'Is an earnout taxed as capital gain?', a: 'Usually, when it is part of the price for a capital asset such as your shares or goodwill. The installment method decides when it is taxed; what you sold decides whether it is capital gain. Parts can be ordinary income: depreciation recapture in an asset sale (taxed in the year of sale), payments that really compensate you for staying on, and interest on deferred payments.' },
+      { q: 'When do I pay tax on an earnout?', a: 'Generally in the years you receive the payments, under the installment method. Depreciation recapture in an asset sale is the exception: it is taxed in the year of sale even if the money arrives later. You can elect out of the installment method, which puts the earnout\'s fair market value into the sale-year amount realized.' },
+      { q: 'What if the earnout is never paid?', a: 'Under the installment method you were taxed only on the gain in what you received, except that any depreciation recapture was already taxed in the year of sale and stays taxed. When the right to further payments ends, the basis you hadn\'t yet recovered generally becomes a capital loss. Capital losses offset capital gains, then up to $3,000 a year of other income ($1,500 if married filing separately), with the rest carried forward. A buyer refusing to pay an amount already earned is a different, collection question. You still received less cash than the headline price, which is the bigger cost.' },
       { q: 'Is all-cash always better than an earnout?', a: 'No. An earnout can bridge a real disagreement about value, especially for a center whose newest growth hasn\'t shown up in the trailing numbers yet. Compare offers on likely after-tax cash by year and on who controls the result.' }
     ]
   },
@@ -1515,6 +1517,8 @@ export const blogPosts = {
     categories: ['Healthcare Finance'],
     readTime: '8 min read',
     featuredImage: '/images/blog/payer-contract-amendment-imaging-center.jpg',
+    heroImage: '/images/blog/payer-contract-amendment-imaging-center-hero.jpg',
+    heroImagePosition: 'center 55%',
     faqs: [
       { q: 'Is a percentage-of-Medicare contract good for an imaging center?', a: 'It depends on your current rates and your mix of exams. It also ties your income to Medicare\'s annual changes, which can go down. Model it by CPT code against your own volume before deciding.' },
       { q: 'What data do I need to evaluate a payer amendment?', a: 'Twelve months of that payer\'s claims by CPT code and component, the current and proposed rate for each code, your collection rate on that payer, and your cost per scan by modality.' },
@@ -1531,6 +1535,8 @@ export const blogPosts = {
     categories: ['Healthcare Finance'],
     readTime: '11 min read',
     featuredImage: '/images/blog/billing-company-behind-what-to-do.jpg',
+    heroImage: '/images/blog/billing-company-behind-what-to-do-hero.jpg',
+    heroImagePosition: 'center 55%',
     faqs: [
       { q: 'What happens if my billing company misses a timely filing deadline?', a: 'The payer can usually refuse to pay, and in many cases you cannot bill the patient. Ask for proof of the original submission, because a claim that was sent on time may still be recoverable. Check your billing contract for who carries the loss, and ask your attorney about your options.' },
       { q: 'Who works the old A/R when I change billing companies?', a: 'Whoever your contracts say, so decide it in writing before you switch. The outgoing company can work it down for a set period, the new company can take it over for a fee, or a separate team can handle it.' },
@@ -1881,14 +1887,33 @@ function BlogPost() {
       </div>
 
       {/* Featured Image */}
-      <div className="bg-benefique-navy">
+      <div className={post.heroImage ? "bg-benefique-navy relative overflow-hidden" : "bg-benefique-navy"}>
         <div className="max-w-6xl mx-auto">
-          <div className="aspect-[21/9] bg-gradient-to-br from-benefique-navy to-blue-900 flex items-center justify-center relative overflow-hidden">
-            {/* Placeholder gradient background */}
-            <div className="absolute inset-0 opacity-20">
-              <div className="absolute inset-0 bg-gradient-to-br from-benefique-orange to-transparent"></div>
-              <div className="absolute bottom-0 left-0 right-0 h-1/2 bg-gradient-to-t from-black/20 to-transparent"></div>
-            </div>
+          <div className={post.heroImage
+            ? "flex items-center justify-center min-h-[380px] md:min-h-[460px] py-16 md:py-20"
+            : "aspect-[21/9] bg-gradient-to-br from-benefique-navy to-blue-900 flex items-center justify-center relative overflow-hidden"}>
+            {post.heroImage ? (
+              <>
+                {/* Full-width photo (opt-in per post via heroImage), positioned against the outer wrapper and cropped to fill at every width */}
+                <img
+                  src={post.heroImage}
+                  alt=""
+                  aria-hidden="true"
+                  loading="eager"
+                  fetchpriority="high"
+                  className="absolute inset-0 w-full h-full object-cover"
+                  style={{ objectPosition: post.heroImagePosition || 'center' }}
+                />
+                {/* Darkening overlay so the title and excerpt stay readable */}
+                <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/55 to-black/70"></div>
+              </>
+            ) : (
+              /* Placeholder gradient background */
+              <div className="absolute inset-0 opacity-20">
+                <div className="absolute inset-0 bg-gradient-to-br from-benefique-orange to-transparent"></div>
+                <div className="absolute bottom-0 left-0 right-0 h-1/2 bg-gradient-to-t from-black/20 to-transparent"></div>
+              </div>
+            )}
             
             {/* Featured image title overlay */}
             <div className="relative z-10 text-center px-4 max-w-4xl">

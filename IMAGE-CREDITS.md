@@ -11,3 +11,6 @@ Unsplash+ (premium) images are NOT covered and must not be used. Check `premium:
 | billing-company-behind-what-to-do.jpg | https://unsplash.com/photos/stacks-of-paper-documents-and-file-folders-snNHKZ-mGfE | Wesley Tingey (@wesleyphotography) | Unsplash License, premium false, 2026-12-21 | 2026-12-21 |
 
 Images were downloaded at 1200x800 (crop) from images.unsplash.com.
+
+Hero versions (same photos, same licence, 2400px wide, uncropped) for the full-width article header:
+earnout-vs-cash-at-close-imaging-center-sale-tax-hero.jpg, payer-contract-amendment-imaging-center-hero.jpg, billing-company-behind-what-to-do-hero.jpg (added 2026-12-21).

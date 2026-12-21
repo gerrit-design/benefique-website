@@ -13,9 +13,9 @@ metaDescription: "What medical billing companies charge, what the fee should cov
 keywords: "medical billing fees ROI, healthcare DSO reduction, billing company ROI, radiology collections optimization, net collection rate, clean claim rate, revenue cycle management"
 ---
 
-**Quick answer:** Outsourced medical billing is usually priced as a percentage of collections. One billing company's 2026 pricing guide puts it at 4% to 10%, with most clinics paying 5% to 7%; per-claim, flat monthly and hourly pricing also exist. Before comparing rates, compare what each fee covers (denial work, appeals, patient statements and calls, reporting) and what it produces: days to cash and the share of allowed amounts collected. A lower rate that collects more slowly can cost more than it saves.
+**Quick answer:** Outsourced medical billing is usually priced as a percentage of collections. One billing company's 2026 pricing guide puts it at 4% to 10%, with most clinics paying 5% to 7%; per-claim, flat monthly and hourly pricing also exist. Before comparing rates, compare what each fee covers (denial work, appeals, patient statements and calls, reporting) and what it produces: days to cash and the share of allowed amounts collected. A lower rate that collects less of what you are owed can cost more than it saves; slower collection on its own costs much less.
 
-A 2% cut to your medical billing fees looks like $83,000 in annual savings. But if that cheaper billing company is even slightly slower — five extra days to collect, half a percentage point less effective on denials — you lose $87,000. The savings disappear and you are worse off than before.
+A 2% cut to your medical billing fees looks like $83,000 in annual savings. But if that cheaper billing company collects even slightly less (half a percentage point of billed charges, for example from denials it never wins) and takes five extra days, you lose about $87,000. Almost all of that is the lost collections; the five days cost about $4,500 a year. The savings disappear and you are worse off than before.
 
 > **Key Takeaway:** Medical billing fees are not a cost to minimize. They are an investment with a measurable return. The right question is not "what is our billing rate?" — it is "what is our billing ROI?" An imaging center collecting $4.1 million a year and paying 6% had a 63-day collection cycle that kept about $712,000 tied up and cost about $57,000 a year to carry. Paying 1% more for a billing partner that cut DSO by 10 days and improved collections by 1 percentage point would return about four times the extra fee every year, and free about $113,000 of cash once.
 
@@ -71,7 +71,7 @@ The [American Academy of Family Physicians](https://www.aafp.org/practice-operat
 
 This is where the math gets counterintuitive. One billing company's published 2026 guide puts outsourced billing at [4% to 10% of collections, with most clinics paying 5% to 7%](https://bellmedex.com/medical-billing-rates-and-prices/). Treat that as a vendor's range, not a survey, and check what each quote includes. Practice owners negotiate this rate every year. A 2-point cut from 6% to 4% on $4.1 million in collections saves $82,536 per year. That looks like real money.
 
-But billing fee savings are **linear**. You save exactly 2% of collections, nothing more. The risks of cheaper billing are **multiplicative** — they compound across your entire chargemaster.
+But billing fee savings are **linear**. You save exactly 2% of collections, nothing more. The risk of cheaper billing **scales** with everything you bill: a small drop in collection rate applies to your entire chargemaster.
 
 Here is the sensitivity analysis. For simplicity, the fee is calculated on today's collections; with a percentage fee, it also moves a little with what is collected.
 
@@ -86,7 +86,7 @@ Here is the sensitivity analysis. For simplicity, the fee is calculated on today
 
 The break-even on a 2% fee cut: your collection rate (cash collected ÷ billed charges) can drop by a maximum of **half a percentage point** before the savings are wiped out entirely. Half a point. On a $16 million chargemaster, that is $82,000 in lost collections — almost exactly equal to the fee savings.
 
-A cheaper billing company that takes one extra week to follow up on denials, that has a slightly lower clean claim rate, that posts payments a day slower — any of these will cost you more than the 2% you saved.
+What erases the saving is money not collected, not money collected a little later. Timing on its own is cheap: each extra day of DSO ties up $11,306 once and costs about $904 a year to carry at 8%, so a cheaper biller would need to run about 90 days slower before carrying cost alone matched the $82,536 saved. Payment posting that runs a day behind is mostly a bookkeeping lag: the deposit has already arrived, and only your reports show it late. It costs real money when it holds up the next step, such as secondary claims, patient statements or denial follow-up. What does cost you is yield. A lower clean-claim rate, or slower denial work that lets claims pass timely-filing and appeal deadlines, turns into write-offs, and half a percentage point of collection rate is about $82,000 a year here.
 
 ## What a 10-Day DSO Improvement Is Actually Worth
 
