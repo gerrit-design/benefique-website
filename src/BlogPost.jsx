@@ -1487,6 +1487,22 @@ export const blogPosts = {
       { q: 'How do banks underwrite medical A/R that includes LOP?', a: 'Conservative lenders exclude LOP entirely from the borrowing base. Most specialty medical A/R lenders will include LOP at a meaningfully reduced advance rate — often 20-40% versus 60-80% on commercial — provided the practice can produce realization history, aging distribution, and counterparty concentration data. Lenders who do not understand LOP tend to either refuse the business or mis-price the risk; the practices that secure the best terms present the data proactively.' },
       { q: 'Is a high A/R number always a problem?', a: 'No. It depends on the payer mix. A commercial-only practice with $6M of A/R against $3M of annual collections would be a crisis. A PI-heavy practice with the same ratios can be operating exactly as designed. The only way to tell the difference is to decompose A/R by payer and measure each cohort against its own expected cycle.' }
     ]
+  },
+  'billing-company-behind-what-to-do': {
+    file: '/content/blogs/billing-company-behind-what-to-do.md',
+    title: 'My Billing Company Is Behind: What Do I Do?',
+    date: '2026-12-21',
+    author: 'Gerrit Disbergen, EA',
+    excerpt: 'When a billing company falls behind, most owners ask for the total. The better question is which claims are about to expire. Here is how to sort the backlog, what to ask for each week, and how to decide whether to stay or switch.',
+    categories: ['Healthcare Finance'],
+    readTime: '11 min read',
+    featuredImage: '/images/blog/billing-company-behind-what-to-do.jpg',
+    faqs: [
+      { q: 'What happens if my billing company misses a timely filing deadline?', a: 'The payer can usually refuse to pay, and in many cases you cannot bill the patient. Ask for proof of the original submission, because a claim that was sent on time may still be recoverable. Check your billing contract for who carries the loss, and ask your attorney about your options.' },
+      { q: 'Who works the old A/R when I change billing companies?', a: 'Whoever your contracts say, so decide it in writing before you switch. The outgoing company can work it down for a set period, the new company can take it over for a fee, or a separate team can handle it.' },
+      { q: 'Who gets paid when the old company billed the claim and the new one collected it?', a: 'That depends on your contracts, so settle it before you give notice. Without a clear rule, both companies may charge a fee on the same payment. Ask for a claim-by-claim list with the final invoice.' },
+      { q: 'How long does it take to clear a billing backlog?', a: 'Divide the backlog by the number of extra claims payers accept each day beyond new ones. With 850 claims behind and 20 extra a day, that is about 43 working days at best, and payment comes later. If there are no extra claims, it will not clear.' }
+    ]
   }
 };
 
