@@ -29,17 +29,19 @@ These numbers are made up to show the method. They are allowed amounts, before w
 | Ultrasound abdomen, complete | 110 | $140 | $120 | $138 | -$220 |
 | **Total** | **400** | | | | **-$24,220** |
 
-"115% of Medicare" sounds generous. For this center it is an 18% cut on this payer, about $290,000 a year in allowed amounts, almost all of it from lumbar spine MRI, the exam with the most volume. A one-line summary from the payer won't show that. Your claims history will.
+"115% of Medicare" sounds generous. For this center it is an 18% cut on this payer, about $290,000 a year in allowed amounts before collection effects, 84% of it from lumbar spine MRI, the exam with the most volume. A one-line summary from the payer won't show that. Your claims history will.
 
-The Medicare amounts in your own model should come from the [Medicare fee schedules](https://www.cms.gov/medicare/payment/fee-schedules) for your locality and the right component (global, technical or professional), not from a national average.
+The Medicare amounts in your own model should come from the [Medicare fee schedules](https://www.cms.gov/medicare/payment/fee-schedules) for your locality, your setting (a freestanding center is normally paid on the non-facility rates), and the right component (global, technical or professional), not from a national average. Check how contrast is paid, too.
 
 ## The clauses that move cash besides the rate
 
 | Clause | What to check |
 |---|---|
-| What the rate is tied to | A fixed schedule, or a percentage of Medicare? Which year's Medicare schedule? If it updates every year, your rate falls when Medicare's does. |
+| What the rate is tied to | A fixed schedule, or a percentage of Medicare? Which year's schedule, which locality and setting, and which component? If it updates every year, your rate falls when Medicare's does. Is there a floor? |
+| Response deadline | Some amendments take effect unless you object in writing by a date. Note the deadline and send any objection in writing. |
+| Plans covered | Commercial only, or also Medicare Advantage, exchange plans, or networks the payer rents to other plans? |
 | Codes covered | Are all your CPT codes listed? What happens to codes that aren't, and to new codes? |
-| Multiple procedures | Does the payer reduce payment for the second and later scans in one session, like Medicare does? By how much? |
+| Multiple procedures | Medicare reduces payment for the second and later imaging services in the same session, mostly on the technical component. Does this payer copy that rule, change it or add its own? |
 | Effective date | Does it apply to scans already performed? Is there time to update your billing system before it starts? |
 | Filing and appeal limits | Has the timely filing window changed? Shorter limits raise the cost of any billing backlog. |
 | Authorization | New prior-authorization rules for imaging, or a new utilization-management vendor? |
@@ -51,18 +53,18 @@ Have your attorney read the final language. The table is a list of questions, no
 
 ## How to decide: sign, counter or walk
 
-1. **Model the cash.** Twelve months of the payer's claims by CPT code, old rate against new, multiplied by your actual collection rate on that payer. Include the multiple-procedure rule.
+1. **Model the cash.** Twelve months of the payer's claims by CPT code, old rate against new, multiplied by what you actually collect against allowed amounts on that payer (net collection rate), net of denials and patient balances you don't collect. Include the multiple-procedure rule.
 2. **Compare with cost per scan.** If the new rate on a high-volume exam falls below the extra cost of performing it (contrast, reading fees, staff time), every such scan for that payer loses money. Our article on [toxic payers](/blog/toxic-payers-losing-money-medical-practice) shows how to find them.
 3. **Look at what else the payer brings.** Referral relationships, other service lines, the share of your schedule it fills.
 4. **Counter with your numbers.** Ask for specific codes to be carved out at a fixed rate, a floor under the percentage, or a later effective date. A table like the one above is more persuasive than "we can't accept this."
-5. **Know your walk-away.** If you leave the network, which scans move to other payers, which leave, and what happens to the cash in the months in between?
+5. **Know your walk-away.** If you leave the network, which scans move to other payers, which leave, what costs go with them, and what happens to the cash in the months in between?
 6. **Track it after signing.** Compare the first months of payments with the amendment's rates by code. Underpayments can happen while billing systems catch up with a new schedule.
 
 Payer decisions are rarely about one rate. They depend on volume, cost per scan and what each payer brings to the schedule. [Our radiology work](/radiology) puts those side by side for each payer and center.
 
-The model above is quick when your claims data is clean, and much slower when nobody can say which CPT codes a payer actually paid last year. That gap is most of the work. See [how we work](/about).
+The model above is quick when your claims data is clean, and much slower when nobody can say which CPT codes a payer actually paid last year. In our experience, that gap is most of the work. See [how we work](/about).
 
-Picture the next call with the payer's network manager. You have the claims-level model, and you know the amendment's real cost is $290,000 a year, mostly on one exam. You ask for lumbar MRI at a fixed rate and accept the percentage on everything else. You're negotiating from your numbers, not theirs. If you want that model built from your own claims, [talk to us](/contact).
+Picture the next call with the payer's network manager. You have the claims-level model, and you know the amendment cuts about $290,000 a year from allowed amounts, mostly on one exam. You ask for lumbar MRI at a fixed rate and accept the percentage on everything else. You're negotiating from your numbers, not theirs. If you want that model built from your own claims, [talk to us](/contact).
 
 ## Frequently Asked Questions
 
@@ -80,6 +82,6 @@ Often, yes, especially if the payer's members are a meaningful share of your sch
 
 ### What happens if I don't sign?
 
-That depends on the existing contract. The payer may keep the current terms until the contract renews, or give notice to end it. Read the termination and amendment clauses, and model the effect of leaving the network before you decide.
+That depends on the existing contract. The payer may keep the current terms until the contract renews, or give notice to end it. Some amendments take effect automatically unless you object by a deadline, so check for one. Read the termination and amendment clauses, and model the effect of leaving the network before you decide.
 
 *This article is general information, not legal or billing-compliance advice. Contract terms vary; have your attorney review any amendment before you sign. The worked example is hypothetical.*

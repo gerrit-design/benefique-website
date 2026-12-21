@@ -95,6 +95,25 @@ The most misread term is **rollover equity**. Done well, it is a genuine "second
 
 The $10M headline was never the deal. Every step there is something you can model — and improve — before a buyer ever runs it.
 
+## Take a Partner or Sell Outright?
+
+A sale is not the only way to take money out or bring in help. Owners usually choose among four structures:
+
+| Option | Cash now | Your control after | Upside later | What to watch |
+|---|---|---|---|---|
+| **Sell 100%** | Most | None, beyond any transition role | None | Earnout and escrow terms; employment and non-compete terms |
+| **Sell a majority, roll over the rest** | Most of it | Minority; the buyer runs it | Your rolled stake when the platform sells again | The sponsor's timeline, your rights as a minority holder, and the rules for selling your stake |
+| **Sell a minority stake to an investor** | Some | You stay in control | Most of it stays yours | Usually a lower price per share than in a control sale; investor protections and veto rights; the investor's exit date |
+| **Joint venture with a hospital or radiology group** | Little or some | Shared | Shared | Governance, who supplies referrals, and regulatory review |
+
+Three questions usually decide it:
+
+1. **What do you want in five years:** cash, time, control, or a growing business without the day-to-day?
+2. **What does the business need:** capital for equipment or new centers, management depth, payer contracts, or referral relationships?
+3. **Who is the partner:** if a partner or investor refers patients to the center, the federal physician self-referral law (Stark) covers imaging. It restricts physicians from referring Medicare and Medicaid patients for MRI, CT, ultrasound and other radiology services to entities they have a financial relationship with, unless an exception applies ([42 U.S.C. § 1395nn](https://www.law.cornell.edu/uscode/text/42/1395nn); [CMS](https://www.cms.gov/medicare/regulations-guidance/physician-self-referral)). The federal anti-kickback statute and state laws can apply too. Structure any referral-source partnership with healthcare counsel before you sign.
+
+Whichever option you choose, the same groundwork raises the price: reconciled numbers by center and modality, documented add-backs, and a clear answer on how the price is paid and taxed. For that last part, see [upfront cash vs earnout, and how each is taxed](/blog/earnout-vs-cash-at-close-imaging-center-sale-tax). [Cash Machine or Exit Machine](/blog/cash-machine-vs-exit-machine) helps decide whether to sell at all.
+
 ## Imaging Is Two Businesses — and Buyers Price the Mix
 
 Here is the part general-practice advisors miss, and the part to state carefully so it survives scrutiny. A modern imaging center is really two businesses: a durable **Radiology Unit** (MRI, CT, ultrasound, X-ray, standard PET) and a volatile **PET Tracer Unit** (high-reimbursement specialty tracers).
@@ -156,6 +175,9 @@ To be clear about scope: this is financial-readiness work — a defensible *esti
 The number a buyer pays is not the number on your P&L. It is the number that survives the data room — the cleared price, and the cash at close beneath it — and every one of those numbers can be estimated and strengthened years before you sign an LOI. The owner who knows all three walks into the room defending a number instead of hoping for one. That is the difference a year of preparation makes, and it is the quietest edge in the entire transaction.
 
 ## Frequently Asked Questions
+
+**Should I take a partner or sell my imaging center outright?**
+It depends on what you want and what the business needs. Selling 100% gives the most cash now and ends your control. Selling a majority with rollover keeps a minority stake for a later sale. Selling a minority stake keeps control but usually at a lower price per share. If the partner refers patients, federal self-referral rules for imaging apply, so involve healthcare counsel early.
 
 **How much is my imaging center worth in 2026?**
 A single center or small tuck-in commonly trades around 4–7x EBITDA — the range RadNet's CFO has said on the record the company pays — while scaled public imaging platforms trade closer to 10–12x trailing EBITDA ([VMG Health](https://vmghealth.com/insights/published-article/imaging-center-valuation-what-is-your-facility-worth/)). Owner-operated centers under about $1M earnings are often priced on a 2–4x SDE multiple instead. The exact number inside the range is decided in diligence, not in the LOI.

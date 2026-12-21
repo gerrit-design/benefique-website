@@ -112,11 +112,11 @@ This is why the billing fee conversation is wrong. The fee is the input. The ret
 
 If you cannot answer these eight questions about your billing company, you do not know whether you are getting a good deal or a bad one — regardless of the percentage they charge.
 
-**1. Clean Claim Rate** — What percentage of claims are paid on first submission without rework? Target: above 90%. Every dirty claim adds 30 to 60 days to the cycle. The imaging center we analyzed had an estimated 56% first-pass rate. That means 44% of claims needed rework — each one burning a month or more.
+**1. Clean Claim Rate** — What percentage of claims are paid on first submission without rework? Target: above 90%. Every dirty claim adds 30 to 60 days to the cycle. In this example, the estimated first-pass rate is 56%. That means 44% of claims needed rework — each one burning a month or more.
 
 **2. Denial Rate by Payer** — Which payers are denying claims, and why? If 40% of denials are "missing prior authorization," that is an operations problem, not a billing problem. If 40% are "wrong modifier," that is a billing problem. You cannot fix what you have not separated.
 
-**3. Denial Turnaround Time** — When a claim is denied, how many hours until the billing company reworks and resubmits it? Target: under 48 hours. If denials sit in a queue for 30 days, claims die in the 120+ aging bucket. In this practice, 752 insurance claims totaling $597,000 had aged past 120 days — money that should have been collected months ago.
+**3. Denial Turnaround Time** — When a claim is denied, how many hours until the billing company reworks and resubmits it? Target: under 48 hours. If denials sit in a queue for 30 days, claims die in the 120+ aging bucket. In this example, 752 insurance claims totaling $597,000 have aged past 120 days — money that should have been collected months ago.
 
 **4. First-Touch Follow-Up Time** — When a claim is not paid within 30 days, how quickly does the billing company contact the payer? Target: first touch by day 21, before the claim even enters the 31-60 aging bucket.
 
@@ -130,9 +130,33 @@ If you cannot answer these eight questions about your billing company, you do no
 
 If your billing company cannot produce these numbers on a monthly dashboard, that is your answer. If it is already falling behind, start with [what to do when your billing company is behind](/blog/billing-company-behind-what-to-do). A billing partner that does not measure its own performance is not managing your revenue cycle — it is processing your claims.
 
+## Worksheet: Compare Billing Fees Against Outcomes
+
+Use this to compare your current billing company with a proposal, or two proposals with each other. Fill in each column from the last 12 months, by payer class where you can. A blank cell is a finding: it means nobody is measuring it.
+
+| Line | What to ask for | Current biller | Proposal |
+|---|---|---|---|
+| **Fee** | % of collections, any monthly minimum, and charges outside the percentage (setup, statements, credentialing, appeals) | | |
+| **Scope** | Who does coding, eligibility and authorization checks, denial rework, appeals, patient statements and calls, payment posting, and monthly reporting | | |
+| **Clean claim rate** | Claims paid on first submission, by payer | | |
+| **Denial rate and rework time** | Denials by reason and payer; days from denial to resubmission | | |
+| **Days to submit** | Days from scan to claim sent | | |
+| **DSO by payer class** | Days to cash for Medicare, commercial, PIP and LOP, measured separately | | |
+| **Collections vs allowed amount** | Payments ÷ contracted allowed amount (net collection rate), by payer | | |
+| **A/R over 90 days** | Share and dollars, by payer class, with the trend | | |
+| **Timely-filing write-offs** | Dollars written off because a deadline passed, and who approved them | | |
+| **Reporting** | Which of these numbers arrive every month without being asked | | |
+
+Then put the differences in dollars, using the same method as the tables above:
+
+1. **Fee difference** = (proposed rate − current rate) × annual collections.
+2. **Speed** = days of DSO saved × daily collections. That cash is freed once; it is also worth your cost of capital every year.
+3. **Yield** = change in collections vs allowed amount × annual allowed amounts.
+4. **Compare** the fee difference with speed (carrying cost) plus yield. If a proposal can't commit to numbers on the outcome lines, you can't run the comparison, and that is itself the answer.
+
 ## Same Center, Same Scans, 66 Days Apart
 
-One of the most revealing findings from the analysis: DSO varies dramatically by payer, not by practice. The same imaging center, the same MRI machine, the same radiologist reading the scan — but wildly different collection speeds depending on who is paying.
+DSO varies dramatically by payer, not by practice. The same imaging center, the same MRI machine, the same radiologist reading the scan — but wildly different collection speeds depending on who is paying.
 
 | Payer | DSO | A/R Balance | 120+ % | Status |
 |-------|-----|------------|--------|--------|
