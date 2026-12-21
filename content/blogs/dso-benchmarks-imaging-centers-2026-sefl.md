@@ -143,7 +143,7 @@ Now the same center runs a focused 90-day program: Tier-1 compressed by 3 days, 
 
 A 4.6-day weighted DSO compression. At $4.2M of revenue, that's about $53K in cash freed — by managing only the buckets the operator can actually control. LOP wasn't touched. Medicare wasn't touched. The win came entirely from Tier-1, Tier-2, and PIP discipline. The same compression at a $10M operator would free $126K; at a $25M operator, $315K. The leverage scales linearly.
 
-This is the calculation your accountant doesn't run, your billing company won't run, and your bank doesn't have data to run. (See: [Your Billing Company Costs 6%. Slow Collections Cost 10x That.](/blog/medical-billing-fees-vs-collections-dso))
+This is the calculation your accountant doesn't run, your billing company won't run, and your bank doesn't have data to run. (See: [Medical Billing Fees: What They Cost and Should Buy](/blog/medical-billing-fees-vs-collections-dso))
 
 ## Per-Modality DSO Variance — Why PET Tracer Scans Collect Slower
 

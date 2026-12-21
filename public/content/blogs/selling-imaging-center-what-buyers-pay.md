@@ -15,6 +15,8 @@ keywords: "imaging center valuation, sell imaging center, radiology practice EBI
 
 # Selling Your Imaging Center: What Buyers Actually Pay
 
+**Quick answer:** For an independent imaging-center owner, a buyer's offer comes in three numbers: the headline price in the letter of intent, the price that survives the buyer's quality-of-earnings review, and the cash you actually receive at closing after rollover equity, earnout and escrow. Buyers price adjusted EBITDA they can verify, so the owner who has reconciled, center-level numbers and a documented add-back schedule before the first call keeps more of the headline. How the price is paid also changes your tax: see [upfront cash vs earnout, and how each is taxed](/blog/earnout-vs-cash-at-close-imaging-center-sale-tax). If you are still deciding whether to sell, take a partner or keep running for cash, start with [Cash Machine or Exit Machine](/blog/cash-machine-vs-exit-machine).
+
 In September 2023, the Federal Trade Commission sued the private-equity firm Welsh, Carson, Anderson & Stowe over an anesthesia roll-up — and the case cited the firm's own stated intent to deploy a similar strategy in radiology through its imaging platform, US Radiology Specialists ([FTC](https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-secures-settlement-private-equity-firm-antitrust-roll-scheme-case)). That is not a forecast. RadNet has allocated more than $340 million to acquisitions in 2026 alone — AI capabilities and imaging centers both ([Radiology Business, 2026](https://radiologybusiness.com/topics/healthcare-management/mergers-and-acquisitions/radnet-has-allocated-over-340m-acquisitions-already-2026-leaders-discuss-why-and-whats-next)); SimonMed (American Securities), RAYUS (Wellspring), and Akumin (Stonepeak) are all PE-backed platforms consolidating centers like yours.
 
 So a buyer will call. The number they open with is not the number you will get.
@@ -134,6 +136,18 @@ Sell-side readiness, in practice:
 3. **Stress the revenue durability** — referrer concentration, payer mix, PET coverage exposure. Find the haircuts first.
 4. **Reconcile your sources** — operational billing data, the accounting system, and bank-grade aged receivables, to a tight and explainable variance, so receivables credibility removes one reset lever.
 5. **Normalize owner compensation to market** — so your Adjusted EBITDA is a number a platform buyer will underwrite.
+
+**The records a buyer will ask for.** Have these ready, reconciled and by center, before you sign an LOI:
+
+- Three years of monthly financial statements on the accrual basis, tied to bank statements.
+- Profit by center and by modality, and the same split for PET if you run it.
+- An add-back schedule, with the evidence for each item.
+- Receivables by payer class with collection history, and LOP receivables by law firm.
+- Payer contracts, current rates and the dates of every amendment; each radiologist's enrollment status.
+- Referral concentration: the share of scans from your top referrers, and its trend.
+- Equipment list with age, loan or lease terms and expected replacement dates; facility leases and whether they can be assigned.
+- Radiologist and key-staff agreements, licenses and accreditation.
+- Your entity type and tax position, reviewed early with your tax adviser, because the deal structure (asset or equity sale, earnout, rollover) decides what you keep.
 
 If you are financing the *buyer's* side instead, the [SBA's acquisition-financing programs](https://www.sba.gov/funding-programs/loans/7a-loans) underwrite to that same defensible-earnings number — one more reason the seller who has it ready closes cleaner.
 

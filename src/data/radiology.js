@@ -11,13 +11,13 @@ export const radiologyHero = {
   // Segments so the page can bold the named frameworks and the prerenderer can
   // flatten the same sentence to plain text. One source, two renderings.
   intro: [
-    { t: 'Independent imaging centers are winning demand faster than their back offices can convert it into cash. We compress the ' },
+    { t: 'Independent imaging centers are winning demand faster than their back offices can convert it into cash. We help you compress the ' },
     { t: 'referral → auth → scan → claim → paid', b: true },
     { t: ' cycle, separate your ' },
     { t: 'PET Tracer Unit', b: true },
     { t: ' from your ' },
     { t: 'Radiology Unit', b: true },
-    { t: ', and turn billing-company activity into economic outcomes your lender will fund — profit and cash read by center, by modality, by payer, by tracer and by claim. Engagements run remotely off the systems you already have; our current imaging work spans Florida and Texas. This is the intelligence your accountant and your billing company will not build for you. It is also what a buyer\'s quality-of-earnings team tests in a PE process, and what your ' },
+    { t: ', and turn billing-company activity into economic outcomes your lender will fund — profit and cash read by center, by modality, by payer, by tracer and by claim. We are your CFO team, not a billing company: your billers keep submitting and working claims, and we follow every scan from referral to cash, matched against the bank, so you can see where it is stuck. Engagements run remotely off the systems you already have; our current imaging work spans Florida and Texas. This is the intelligence your accountant and your billing company will not build for you. It is also what a buyer\'s quality-of-earnings team tests in a PE process, and what your ' },
     { t: 'imaging center valuation', href: '/blog/selling-imaging-center-what-buyers-pay' },
     { t: ' rests on once the LOI turns into diligence.' },
   ],
@@ -97,14 +97,15 @@ export const radiologyClusters = [
   {
     title: 'Revenue Cycle: A/R, DSO & Billing',
     anchor: 'revenue-cycle',
-    blurb: 'Per-payer DSO, aging decomposition, the billing-fee-versus-collections trade-off, and A/R your lender will actually fund.',
+    blurb: 'We do not bill claims. We read what your billing company produces against the bank: per-payer DSO, aging decomposition, the billing-fee-versus-collections trade-off, and A/R your lender will actually fund.',
     posts: [
       { slug: 'net-collection-rate-imaging-centers', title: 'Net Collection Rate for Imaging Centers: Formula & 2026 Benchmarks' },
       { slug: 'dso-benchmarks-imaging-centers-2026-sefl', title: 'DSO Targets for Imaging Centers by Payer Class: 2026 SE Florida' },
       { slug: 'imaging-rcm-glossary', title: 'The Imaging RCM Glossary: 16 Terms That Decide Whether Your Center Gets Paid' },
-      { slug: 'radiology-accounts-receivable-line-of-credit', title: 'How to Reduce Radiology Accounts Receivable (and Why Banks Misread the Aging Report)' },
+      { slug: 'radiology-accounts-receivable-line-of-credit', title: 'How to Reduce Radiology Accounts Receivable (and Explain It to Your Bank)' },
       { slug: 'dso-lying-medical-practice-cash-flow', title: 'Your DSO Is Lying to You — Why Averages Hide Your Real Cash Flow Problem' },
-      { slug: 'medical-billing-fees-vs-collections-dso', title: 'Your Billing Company Costs 6%. Slow Collections Cost 10x That.' },
+      { slug: 'billing-company-behind-what-to-do', title: 'My Billing Company Is Behind: What Do I Do?' },
+      { slug: 'medical-billing-fees-vs-collections-dso', title: 'Medical Billing Fees: What They Cost and Should Buy' },
       { slug: 'ai-cash-flow-waterfall-explained', title: 'How AI Found That $1M in Profit Left Zero Cash in the Bank' },
     ],
   },
@@ -113,6 +114,7 @@ export const radiologyClusters = [
     anchor: 'payer-mix',
     blurb: 'PIP and Letter-of-Protection compression, payer grading A–F, and the front-desk selection economics that lock in profit before billing touches the claim.',
     posts: [
+      { slug: 'payer-contract-amendment-imaging-center', title: 'Should You Sign That Payer Contract Amendment?' },
       { slug: 'radiology-cash-flow-by-payer', title: 'Radiology Cash Flow by Payer: Why the P&L Lies' },
       { slug: 'texas-lop-imaging-accounts-receivable', title: 'LOP Economics in Texas: Why Imaging A/R Works Differently Than Florida' },
       { slug: 'toxic-payers-losing-money-medical-practice', title: '7 Payers, 41 Procedures, $80,593 Lost' },
@@ -138,6 +140,7 @@ export const radiologyClusters = [
     blurb: 'Buying the next center, or getting ready to sell. Valuation logic, deal structure, owner economics, and quality-of-earnings readiness.',
     posts: [
       { slug: 'selling-imaging-center-what-buyers-pay', title: 'Selling Your Imaging Center: What Buyers Actually Pay (SDE, EBITDA, Multiples)' },
+      { slug: 'earnout-vs-cash-at-close-imaging-center-sale-tax', title: 'Earnout vs Cash at Close: How a Center Sale Is Taxed' },
       { slug: 'how-to-acquire-second-imaging-center', title: 'How to Acquire a Second Imaging Center: The Financial Roadmap' },
       { slug: 'cash-machine-vs-exit-machine', title: 'Cash Machine vs Exit Machine: Which Are You Building?' },
       { slug: 'multi-center-imaging-owner-income-2026-sefl', title: 'Multi-Center Imaging Owner Income: 2026 SE Florida Model Ranges' },
