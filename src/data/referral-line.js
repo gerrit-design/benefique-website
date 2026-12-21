@@ -98,6 +98,7 @@ export const LINE_POSTS = {
   'high-cost-procedure-economics-medical-practice': { stop: 'F2', also: 'O3' },
   'radiology-cash-flow-by-payer': { stop: 'F2' },
   'toxic-payers-losing-money-medical-practice': { stop: 'F2' },
+  'payer-contract-amendment-imaging-center': { stop: 'F2' },
   'dso-benchmarks-imaging-centers-2026-sefl': { stop: 'F3' },
   'lop-cash-cycle-personal-injury-practice-ar': { stop: 'F3' },
   'lop-economics-real-yield-vs-face-value': { stop: 'F3' },
@@ -115,6 +116,7 @@ export const LINE_POSTS = {
   'multi-center-imaging-owner-income-2026-sefl': { stop: 'F6' },
   'how-to-acquire-second-imaging-center': { stop: 'F8' },
   'selling-imaging-center-what-buyers-pay': { stop: 'F8' },
+  'earnout-vs-cash-at-close-imaging-center-sale-tax': { stop: 'F8', also: 'F6' },
   'three-views-one-business': { stop: 'F8', also: 'F7' },
 };
 

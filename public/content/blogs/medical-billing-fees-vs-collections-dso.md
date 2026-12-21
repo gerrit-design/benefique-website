@@ -1,23 +1,25 @@
 ---
-title: "Your Billing Company Costs 6%. Slow Collections Cost 10x That."
-description: "Medical billing fees aren't a cost to cut — they're an investment to measure. See the DSO math that proves paying more for faster collections generates 4x returns."
+title: "Medical Billing Fees: What They Cost and Should Buy"
+description: "What medical billing companies charge, what the fee should cover, and the DSO math that shows why a cheaper biller can cost you more."
 date: "2026-04-17"
 author: "Gerrit Disbergen, EA"
-excerpt: "Every practice owner negotiates billing fees down. The math says you should probably pay more. A South Florida imaging center discovered that $66K per year in invisible carrying costs dwarfed the billing fee savings they were chasing."
+excerpt: "Billing companies typically charge a percentage of collections. The fee matters less than what it buys: how fast and how completely claims turn into cash. Here is how to compare fees against outcomes."
 categories: "Healthcare Finance"
 readTime: "10 min read"
 featuredImage: "/images/blog/medical-billing-fees-vs-collections-dso.jpg"
 slug: "medical-billing-fees-vs-collections-dso"
-metaTitle: "Medical Billing Fees vs DSO: Why Paying More Pays Off"
-metaDescription: "Medical billing fees aren't a cost to cut — they're an investment to measure. See the DSO math that proves paying more for faster collections generates 4x returns."
+metaTitle: "Medical Billing Fees: What They Cost and Should Buy"
+metaDescription: "What medical billing companies charge, what the fee should cover, and the DSO math that shows why a cheaper biller can cost you more."
 keywords: "medical billing fees ROI, healthcare DSO reduction, billing company ROI, radiology collections optimization, net collection rate, clean claim rate, revenue cycle management"
 ---
 
+**Quick answer:** Outsourced medical billing is usually priced as a percentage of collections. One billing company's 2026 pricing guide puts it at 4% to 10%, with most clinics paying 5% to 7%; per-claim, flat monthly and hourly pricing also exist. Before comparing rates, compare what each fee covers (denial work, appeals, patient statements and calls, reporting) and what it produces: days to cash and the share of allowed amounts collected. A lower rate that collects more slowly can cost more than it saves.
+
 A 2% cut to your medical billing fees looks like $83,000 in annual savings. But if that cheaper billing company is even slightly slower — five extra days to collect, half a percentage point less effective on denials — you lose $87,000. The savings disappear and you are worse off than before.
 
-> **Key Takeaway:** Medical billing fees are not a cost to minimize. They are an investment with a measurable return. The right question is not "what is our billing rate?" — it is "what is our billing ROI?" A South Florida imaging center paying 6% discovered that its 63-day collection cycle was trapping $832,000 in cash and costing $66,000 per year in invisible carrying costs. Paying 1% more for a billing partner that cut DSO by 10 days and improved collections by 1 percentage point would generate a 423% return on the extra spend.
+> **Key Takeaway:** Medical billing fees are not a cost to minimize. They are an investment with a measurable return. The right question is not "what is our billing rate?" — it is "what is our billing ROI?" An imaging center collecting $4.1 million a year and paying 6% had a 63-day collection cycle that kept about $712,000 tied up and cost about $57,000 a year to carry. Paying 1% more for a billing partner that cut DSO by 10 days and improved collections by 1 percentage point would return about four times the extra fee every year, and free about $113,000 of cash once.
 
-## The $66,000 Line Item That Doesn't Exist
+## The $57,000 Line Item That Doesn't Exist
 
 There is a cost in every medical practice that never appears on the profit and loss statement. It has no account number. No line item. No monthly report flags it. But it is real, it is large, and it compounds every single day.
 
@@ -25,19 +27,19 @@ It is the **cost of waiting to get paid**.
 
 When your practice performs a scan or sees a patient, the work is done. The cost of performing that work — staff wages, rent, supplies, equipment leases — is incurred immediately. But the payment from the insurance company does not arrive for weeks. Sometimes months. The gap between performing the work and receiving the cash is measured by a metric called **DSO (Days Sales Outstanding)**.
 
-Here is what DSO looks like in dollars. We analyzed a South Florida imaging center with $4.1 million in annual collections. The insurance DSO was 63 days — meaning on average, it took 63 days from billing a claim to receiving payment.
+Here is what DSO looks like in dollars. Take an imaging center with $4.1 million in annual collections ($4,126,800 in the tables below) on about $16.4 million of billed charges. The insurance DSO was 63 days — meaning on average, it took 63 days from billing a claim to receiving payment.
 
 | Metric | Value |
 |--------|-------|
-| Daily cash collections | $13,201 |
+| Daily cash collections ($4,126,800 ÷ 365) | $11,306 |
 | Insurance DSO | 63 days |
-| **Cash trapped in pipeline** | **$831,678** |
+| **Cash trapped in pipeline** | **$712,297** |
 | Cost of capital | 8% |
-| **Annual carrying cost** | **$66,070** |
+| **Annual carrying cost** | **$56,984** |
 
-That $832,000 is revenue the practice has earned but cannot touch. It sits in the collection pipeline — between the billing company and the insurance payer — generating zero return while the practice finances its operations with debt and credit card float.
+That $712,000 is revenue the practice has earned but cannot touch. It sits in the collection pipeline — between the billing company and the insurance payer — generating zero return while the practice finances its operations with debt and credit card float.
 
-The $66,000 annual carrying cost is the interest and opportunity cost of financing that wait. It does not appear on any financial statement. The practice owner has no idea it exists.
+The $57,000 annual carrying cost is the interest and opportunity cost of financing that wait. It does not appear on any financial statement. The practice owner has no idea it exists.
 
 **If your practice is on a cash basis** — and most are — the problem is even more hidden. On cash-basis accounting, revenue only appears on the P&L when the cash actually arrives. A scan performed in January that collects in March is March revenue, not January revenue. The slow collection cycle does not just trap working capital — it [delays revenue recognition itself and distorts your monthly financials](/blog/dso-lying-medical-practice-cash-flow).
 
@@ -51,38 +53,38 @@ The formula is simple. You need two numbers: your average daily collections and 
 
 For the cost of capital, use whatever interest rate you are paying on your line of credit, equipment loans, or credit cards. If you have no debt, use 5% — that is the opportunity cost of cash sitting idle instead of earning a return.
 
-Here is what different DSO levels cost at $13,201 per day in collections:
+Here is what different DSO levels cost at $11,306 per day in collections:
 
 | DSO | Cash Trapped | Annual Carry Cost (8%) | vs. 45-Day Target |
 |-----|-------------|----------------------|-------------------|
-| 45 days (MGMA benchmark) | $594,045 | $47,524 | Baseline |
-| 55 days | $726,055 | $58,084 | +$132K trapped |
-| 63 days (this practice) | $831,663 | $66,533 | +$238K trapped |
-| 75 days | $990,075 | $79,206 | +$396K trapped |
-| 90 days | $1,188,090 | $95,047 | +$594K trapped |
+| 45 days | $508,784 | $40,703 | Baseline |
+| 55 days | $621,847 | $49,748 | +$113K trapped |
+| 63 days (this practice) | $712,297 | $56,984 | +$204K trapped |
+| 75 days | $847,973 | $67,838 | +$339K trapped |
+| 90 days | $1,017,567 | $81,405 | +$509K trapped |
 
-The [Medical Group Management Association (MGMA)](https://www.mgma.com/) benchmarks best-in-class healthcare DSO at 45 days or less. The average across healthcare is 47 days. At 63 days, this practice is carrying $238,000 more in trapped cash than a practice that hits the benchmark — and paying $19,000 per year in extra carrying costs for the privilege.
+The [American Academy of Family Physicians](https://www.aafp.org/practice-operations/practice-finances) suggests keeping days in A/R below 50, ideally 30 to 40. That target is not specific to imaging, and payer mix moves it. At 63 days, this practice is carrying about $204,000 more than it would at 45 days, and paying about $16,000 a year more to carry it.
 
-**Every single day you shorten the cycle frees $13,201 in cash.** That is a permanent improvement. Once the pipeline is shorter, the cash flows faster forever. It is not a one-time event — it is a structural change to how fast your practice converts work into money.
+**Every single day you shorten the cycle frees about $11,300 in cash.** That is a permanent improvement. Once the pipeline is shorter, the cash flows faster forever. It is not a one-time event — it is a structural change to how fast your practice converts work into money.
 
 ## Why Cutting Your Medical Billing Fees Backfires
 
-This is where the math gets counterintuitive. Standard medical billing fees run [4% to 10% of collections, with 5% to 8% being typical](https://bellmedex.com/charges-for-medical-billing-services/) for full-service outsourced billing. Practice owners negotiate this rate every year. A 2-point cut from 6% to 4% on $4.1 million in collections saves $82,536 per year. That looks like real money.
+This is where the math gets counterintuitive. One billing company's published 2026 guide puts outsourced billing at [4% to 10% of collections, with most clinics paying 5% to 7%](https://bellmedex.com/medical-billing-rates-and-prices/). Treat that as a vendor's range, not a survey, and check what each quote includes. Practice owners negotiate this rate every year. A 2-point cut from 6% to 4% on $4.1 million in collections saves $82,536 per year. That looks like real money.
 
 But billing fee savings are **linear**. You save exactly 2% of collections, nothing more. The risks of cheaper billing are **multiplicative** — they compound across your entire chargemaster.
 
-Here is the sensitivity analysis:
+Here is the sensitivity analysis. For simplicity, the fee is calculated on today's collections; with a percentage fee, it also moves a little with what is collected.
 
-| Scenario | Billing Rate | DSO Change | NCR Change | Annual Impact |
+| Scenario | Billing Rate | DSO Change | Collection Rate Change | Annual Impact |
 |----------|-------------|-----------|-----------|---------------|
 | Cut fees, no consequences | 4% (-2pts) | No change | No change | **+$82,536** |
-| Cut fees, slightly slower | 4% (-2pts) | +5 days worse | -0.5 pt | **-$4,689** |
-| Cut fees, noticeably slower | 4% (-2pts) | +10 days worse | -1.0 pt | **-$91,914** |
+| Cut fees, slightly slower | 4% (-2pts) | +5 days worse | -0.5 pt | **-$3,968** |
+| Cut fees, noticeably slower | 4% (-2pts) | +10 days worse | -1.0 pt | **-$90,472** |
 | Keep current | 6% | No change | No change | $0 |
-| Pay more, faster collections | 7% (+1pt) | -10 days better | +1.0 pt | **+$133,182** |
-| Pay more, much faster | 8% (+2pts) | -15 days better | +2.0 pts | **+$261,126** |
+| Pay more, faster collections | 7% (+1pt) | -10 days better | +1.0 pt | **+$131,740** |
+| Pay more, much faster | 8% (+2pts) | -15 days better | +2.0 pts | **+$258,958** |
 
-The break-even on a 2% fee cut: your Net Collection Rate (NCR) can drop by a maximum of **half a percentage point** before the savings are wiped out entirely. Half a point. On a $16 million chargemaster, that is $82,000 in lost collections — almost exactly equal to the fee savings.
+The break-even on a 2% fee cut: your collection rate (cash collected ÷ billed charges) can drop by a maximum of **half a percentage point** before the savings are wiped out entirely. Half a point. On a $16 million chargemaster, that is $82,000 in lost collections — almost exactly equal to the fee savings.
 
 A cheaper billing company that takes one extra week to follow up on denials, that has a slightly lower clean claim rate, that posts payments a day slower — any of these will cost you more than the 2% you saved.
 
@@ -90,19 +92,19 @@ A cheaper billing company that takes one extra week to follow up on denials, tha
 
 Now flip the question. Instead of asking "how do I cut billing costs," ask "what would I pay for a billing partner that collects faster?"
 
-A billing company that cuts your DSO by 10 days and improves your NCR by 1 percentage point produces:
+A billing company that cuts your DSO by 10 days and improves your collection rate (cash ÷ billed charges) by 1 percentage point produces:
 
 | Benefit | Value |
 |---------|-------|
-| One-time cash freed (10 days × $13,201) | $132,012 |
-| Annual carrying cost reduction | $10,487 |
-| Additional annual collections (+1pt NCR on $16.4M charges) | $163,963 |
-| **Total Year 1 benefit** | **$306,462** |
-| Extra billing cost (1% more on $4.1M) | ($41,268) |
-| **Net annual ROI** | **+$265,194** |
-| **Return on extra billing spend** | **423%** |
+| One-time cash freed (10 days × $11,306) | $113,063 |
+| Annual carrying cost reduction | $9,045 |
+| Additional annual collections (+1 pt on $16.4M charges) | $163,963 |
+| **Recurring annual benefit** | **$173,008** |
+| Extra billing cost (1% more on $4.13M) | ($41,268) |
+| **Net recurring gain per year** | **+$131,740** |
+| **Recurring benefit ÷ extra fee** | **About 4.2×** |
 
-Read that again. Paying $41,000 more per year for billing generates $306,000 in benefits. The return is over 4x.
+Paying about $41,000 more per year produces about $173,000 a year in faster and fuller collections, roughly four times the extra fee, plus about $113,000 of cash freed once. That only holds if the better results actually arrive, so measure them.
 
 This is why the billing fee conversation is wrong. The fee is the input. The return is collections speed plus collections yield. A practice that [manages its collection cycle like an assembly line](/blog/assembly-line-thinking-medical-practice-profitability) — measuring every stage from scan to cash — will always outperform a practice that shops for the cheapest billing rate.
 
@@ -122,11 +124,11 @@ If you cannot answer these eight questions about your billing company, you do no
 
 **6. Payment Posting Lag** — How many days between receiving a payment and posting it to the account? Target: under 1 day. Unposted payments delay secondary insurance filing.
 
-**7. A/R Over 90 Days Percentage** — What portion of insurance A/R has aged past 90 days? Target: under 15%. [The practice we analyzed was at 41%](https://www.physicianspractice.com/view/important-financial-metric-your-practice-should-track) — nearly three times the benchmark.
+**7. A/R Over 90 Days Percentage** — What portion of insurance A/R has aged past 90 days? Track it monthly and by payer; a rising share is the warning. The practice in this example was at 41%.
 
 **8. Collections Yield vs. Allowed Amount** — Not collections versus chargemaster (which will always be low in healthcare), but collections versus the contracted allowed amount. This tells you whether the billing company is capturing the full rate you negotiated with each payer. Target: above 95%.
 
-If your billing company cannot produce these numbers on a monthly dashboard, that is your answer. A billing partner that does not measure its own performance is not managing your revenue cycle — it is processing your claims.
+If your billing company cannot produce these numbers on a monthly dashboard, that is your answer. If it is already falling behind, start with [what to do when your billing company is behind](/blog/billing-company-behind-what-to-do). A billing partner that does not measure its own performance is not managing your revenue cycle — it is processing your claims.
 
 ## Same Center, Same Scans, 66 Days Apart
 
@@ -152,7 +154,7 @@ The difference between compliance accounting and intelligence accounting is exac
 
 Your billing company has this data. Your aging report has this data. The question is whether anyone is translating it into the language that owners actually use — dollars freed per day, return on billing spend, and the specific payers where follow-up discipline turns into cash.
 
-The owner of that imaging center reviewed the analysis on a Tuesday afternoon. By Wednesday morning, the billing company had a list of 752 insurance claims in the 120+ bucket with instructions to triage each one: reworkable, expired, or hand back to operations for missing documentation. The expected recovery from the cleanup sprint alone was $180,000 to $240,000. The owner also approved a 48-hour denial turnaround policy — something that had never been measured before, let alone enforced. He did not cut the billing rate. He raised the standard. And for the first time, he could see exactly what each day in the pipeline was costing him. That started with one number he had never been shown: $13,201 per day.
+Picture the owner of that imaging center after seeing these numbers. The billing company gets a list of every insurance claim over 120 days, with instructions to sort each one: rework it, write it off as expired, or send it back to the front desk for missing paperwork. Denials get a turnaround deadline that is measured every week. The fee doesn't go down; the standard goes up. For the first time, the owner can see what each day in the pipeline costs: about $11,300.
 
 If you want to see what your collection cycle is actually costing your practice — the trapped cash, the invisible carrying cost, and the specific payers where the pipeline is leaking — [reach out for a working capital analysis](/contact). We will map your assembly line from scan to cash and show you exactly where the days are hiding.
 
@@ -160,11 +162,11 @@ If you want to see what your collection cycle is actually costing your practice 
 
 ### What is a normal medical billing fee percentage?
 
-Medical billing companies typically charge 4% to 10% of net collections, with 5% to 8% being the standard range for full-service outsourced billing. Some charge per claim ($2 to $4) or hourly ($20 to $35). The percentage alone does not tell you whether the fee is a good deal — you need to measure what that fee produces in collection speed and yield.
+One billing company's 2026 pricing guide puts it at 4% to 10% of collections, with most clinics paying 5% to 7%. Others charge per claim, a flat monthly fee or by the hour. Ask exactly what the fee covers: denial work, appeals, patient statements and calls, and reporting. The percentage alone does not tell you whether the fee is a good deal — you need to measure what that fee produces in collection speed and yield.
 
 ### What is a good DSO for a healthcare practice?
 
-The Medical Group Management Association (MGMA) benchmarks best-in-class DSO at 45 days or less. The industry average is approximately 47 days. Anything above 60 days means significant cash is trapped in the pipeline. For radiology and imaging centers, DSO varies dramatically by payer — Medicare typically pays in 20 to 25 days while commercial payers can take 60 to 90 days.
+The American Academy of Family Physicians suggests days in A/R below 50, ideally 30 to 40. Those are not imaging-specific targets. Anything above 60 days usually means significant cash is tied up. For radiology and imaging centers, DSO varies dramatically by payer — Medicare typically pays in 20 to 25 days while commercial payers can take 60 to 90 days.
 
 ### How much does one day of DSO reduction actually save?
 
@@ -180,8 +182,8 @@ The most common causes are low clean claim rate (claims rejected on first submis
 
 ---
 
-**Ready to see what your collection cycle is actually costing you?** [Schedule a working capital analysis](/contact) and we will map your scan-to-cash pipeline — payer by payer, stage by stage — and show you exactly where the cash is trapped. Most practices find six figures in recoverable cash within the first 30 days.
+**Ready to see what your collection cycle is actually costing you?** [Schedule a working capital analysis](/contact) and we will map your scan-to-cash pipeline — payer by payer, stage by stage — and show you exactly where the cash is trapped.
 
 **Billing ROI is only measurable once cash is split by rail.** The [Radiology Intelligence Pack](/radiology/intelligence-pack) reads days to cash rail by rail against net revenue per scan, which is where a billing company's real contribution - or its absence - becomes visible. Fictional group, synthetic figures. In an [engagement](/radiology) we measure your own.
 
-*Disclaimer: This article is for informational purposes only and does not constitute tax, legal, or financial advice. Tax situations vary — consult a qualified tax professional for advice specific to your circumstances. Practice examples are anonymized composites based on real client data; identifying details have been changed.*
+*Disclaimer: This article is for informational purposes only and does not constitute tax, legal, or financial advice. Tax situations vary — consult a qualified tax professional for advice specific to your circumstances. Practice examples are anonymized composites based on real client data; identifying details have been changed. Fee ranges come from a billing company's published guide, not an independent survey.*

@@ -400,16 +400,16 @@ export const blogPosts = {
   },
   'medical-billing-fees-vs-collections-dso': {
     file: '/content/blogs/medical-billing-fees-vs-collections-dso.md',
-    title: 'Your Billing Company Costs 6%. Slow Collections Cost 10x That.',
+    title: 'Medical Billing Fees: What They Cost and Should Buy',
     date: '2026-04-17',
     author: 'Gerrit Disbergen, EA',
-    excerpt: 'Every practice owner negotiates billing fees down. The math says you should probably pay more. A South Florida imaging center discovered that $66K per year in invisible carrying costs dwarfed the billing fee savings they were chasing.',
+    excerpt: 'Billing companies typically charge a percentage of collections. The fee matters less than what it buys: how fast and how completely claims turn into cash. Here is how to compare fees against outcomes.',
     categories: ['Healthcare Finance', 'Cash Flow'],
     readTime: '10 min read',
     featuredImage: '/images/blog/medical-billing-fees-vs-collections-dso.jpg',
     faqs: [
-      { q: 'What is a normal medical billing fee percentage?', a: 'Medical billing companies typically charge 4% to 10% of net collections, with 5% to 8% being the standard range for full-service outsourced billing. Some charge per claim ($2 to $4) or hourly ($20 to $35). The percentage alone does not tell you whether the fee is a good deal \u2014 you need to measure what that fee produces in collection speed and yield.' },
-      { q: 'What is a good DSO for a healthcare practice?', a: 'The Medical Group Management Association (MGMA) benchmarks best-in-class DSO at 45 days or less. The industry average is approximately 47 days. Anything above 60 days means significant cash is trapped in the pipeline. For radiology and imaging centers, DSO varies dramatically by payer \u2014 Medicare typically pays in 20 to 25 days while commercial payers can take 60 to 90 days.' },
+      { q: 'What is a normal medical billing fee percentage?', a: 'One billing company\'s 2026 pricing guide puts outsourced billing at 4% to 10% of collections, with most clinics paying 5% to 7%. Others charge per claim, a flat monthly fee or by the hour. Ask exactly what the fee covers (denial work, appeals, patient statements and calls, reporting) and measure what it produces in collection speed and yield.' },
+      { q: 'What is a good DSO for a healthcare practice?', a: 'The American Academy of Family Physicians suggests days in A/R below 50, ideally 30 to 40. Those targets are not imaging-specific. Anything above 60 days usually means significant cash is tied up. For imaging centers, DSO varies widely by payer: Medicare often pays within a few weeks while some commercial payers take 60 to 90 days.' },
       { q: 'How much does one day of DSO reduction actually save?', a: 'One day of DSO reduction frees your average daily collections in cash \u2014 permanently. For a practice collecting $4 million per year, that is approximately $11,000 per day. A 10-day improvement frees $110,000 in one-time cash plus ongoing carrying cost savings at whatever interest rate you pay on debt or credit lines.' },
       { q: 'Should I switch billing companies to save on fees?', a: 'Not without measuring what you have first. Request your current billing company\'s clean claim rate, denial turnaround time, and A/R over 90 days percentage. If those numbers are strong and your DSO is at or below 45 days, the current fee may be a bargain. If those numbers are weak, switching could help \u2014 but only if the new company can demonstrate better KPIs, not just a lower rate.' },
       { q: 'What causes high DSO in medical practices?', a: 'The most common causes are low clean claim rate (claims rejected on first submission), slow denial rework (denied claims sitting in a queue instead of being resubmitted within 48 hours), payer-specific submission errors (wrong modifiers, missing authorizations), and delayed charge capture (days between performing the service and entering the charge). Each of these adds 15 to 60 days to the collection cycle.' }
@@ -466,17 +466,18 @@ export const blogPosts = {
   },
   'radiology-accounts-receivable-line-of-credit': {
     file: '/content/blogs/radiology-accounts-receivable-line-of-credit.md',
-    title: 'How to Reduce Radiology Accounts Receivable (and Why Banks Misread the Aging Report)',
+    title: 'How to Reduce Radiology Accounts Receivable (and Explain It to Your Bank)',
     date: '2026-04-14',
     author: 'Gerrit Disbergen, EA',
-    excerpt: 'Your banker sees 58% of your A/R sitting in the 120+ bucket and thinks your practice is a disaster. It isn\'t. Here\'s the three-number framework that translates a radiology aging report into language a commercial credit team understands — and the template we send when a bank asks for A/R.',
+    excerpt: 'Most of a radiology aging report was never going to be cash. Here is how an owner brings A/R down: find where the money is stuck, read the aging by payer class, work denials by dollars, and measure the result in deposits. Then translate the rest for your bank.',
     categories: ['Healthcare Finance', 'Cash Flow Advisory'],
     readTime: '11 min read',
     featuredImage: '/images/blog/radiology-accounts-receivable-line-of-credit.jpg',
     faqs: [
+      { q: 'How do I reduce radiology accounts receivable?', a: 'Find where the money is stuck first: match completed scans to claims and claims to deposits. Then split the aging by payer class, work denials by dollar value before filing deadlines close, book contractual allowances when claims go out, run LOP A/R as its own book, and measure the result in deposits rather than a smaller aging total.' },
       { q: 'Why is most of my radiology A/R in the 120+ day bucket?', a: 'Because of how healthcare billing works, not because of a collection problem. The 120+ concentration is driven almost entirely by the Letter of Protection segment, which settles on a 12-to-36-month cycle through the personal injury litigation process. A practice with 35-45% LOP in its A/R will normally show 55-60% in 120+ days even with a perfectly run billing operation.' },
-      { q: 'What is a good Net Collection Rate for a radiology practice?', a: 'For a Florida radiology practice, 25-35% NCR is the normal range, depending on payer mix. The absolute number matters less than the stability: a practice holding a consistent NCR over twelve rolling months is performing correctly, even if the number looks low compared to commercial business expectations. Stability, not magnitude, is the billing health indicator.' },
-      { q: 'Is LOP (Letter of Protection) A/R actually collectible?', a: 'Yes, when it sits against tier-1 Florida personal injury firms, which is where most of it does. Morgan & Morgan, Farah & Farah, Steinger Greene, and similar established firms have multi-decade settlement histories and reliable payment practices on executed LOPs. The issue is not collectibility — it is the 12-to-36-month duration, which means charges are recognized immediately but cash realizes over the settlement cycle.' },
+      { q: 'What is a good gross collection rate for a radiology practice?', a: 'In Florida radiology we typically see a 25-35% gross collection rate (cash collected divided by billed charges), depending on payer mix. That is different from the net collection rate, which compares payments with allowed amounts and should be close to 100%. The absolute number matters less than the stability: a practice holding a consistent gross collection rate over twelve rolling months is performing correctly, even if the number looks low compared to commercial business expectations. Stability, not magnitude, is the billing health indicator.' },
+      { q: 'Is LOP (Letter of Protection) A/R actually collectible?', a: 'Usually, when it sits with established personal-injury firms that have a record of settling and paying providers. Show that record from your own data, firm by firm. The issue is not collectibility — it is the 12-to-36-month duration, which means charges are recognized immediately but cash realizes over the settlement cycle.' },
       { q: 'How should I explain healthcare A/R to my commercial banker?', a: 'Send the aging report with a one-page translation memo covering six things: a chargemaster explainer, a payer-class breakdown, an LOP counterparty table, a twelve-month cash run rate with coefficient of variation, any specialty receivables segmented out, and raw enough data for the credit team to run their own DSCR calculation. Do not compute the DSCR for them — they prefer to run it themselves on inputs they trust.' },
       { q: 'Should I include LOP receivables in my borrowing base?', a: 'Usually yes, but with a separate advance rate reflecting the longer duration. A flat commercial borrowing base that either fully includes or fully excludes LOP paper will misprice the facility in both directions. The right conversation to have with the credit team is a tiered advance rate — higher on commercial and PIP, moderate on LOP against tier-1 firms, excluded on self-pay and unknown counterparties.' }
     ]
@@ -1486,6 +1487,38 @@ export const blogPosts = {
       { q: 'What is a realistic LOP realization rate?', a: 'Industry norms run 30-55% of billed charges at settlement distribution. Realization depends on case outcome, counterparty relationships, and the quality of the underlying medical documentation. A practice with a three-year history of closed LOP cases can compute its own empirical realization rate and apply it to the current LOP book to produce a credible cash expectation for the next 24-36 months.' },
       { q: 'How do banks underwrite medical A/R that includes LOP?', a: 'Conservative lenders exclude LOP entirely from the borrowing base. Most specialty medical A/R lenders will include LOP at a meaningfully reduced advance rate — often 20-40% versus 60-80% on commercial — provided the practice can produce realization history, aging distribution, and counterparty concentration data. Lenders who do not understand LOP tend to either refuse the business or mis-price the risk; the practices that secure the best terms present the data proactively.' },
       { q: 'Is a high A/R number always a problem?', a: 'No. It depends on the payer mix. A commercial-only practice with $6M of A/R against $3M of annual collections would be a crisis. A PI-heavy practice with the same ratios can be operating exactly as designed. The only way to tell the difference is to decompose A/R by payer and measure each cohort against its own expected cycle.' }
+    ]
+  },
+  'earnout-vs-cash-at-close-imaging-center-sale-tax': {
+    file: '/content/blogs/earnout-vs-cash-at-close-imaging-center-sale-tax.md',
+    title: 'Earnout vs Cash at Close: How a Center Sale Is Taxed',
+    date: '2026-12-21',
+    author: 'Gerrit Disbergen, EA',
+    excerpt: 'Two offers can carry the same headline price and leave you with very different cash, taxed in different years. Here is how an earnout is taxed compared with cash at close, with a worked example, and the terms to negotiate before you sign.',
+    categories: ['Tax Strategy'],
+    readTime: '8 min read',
+    featuredImage: '/images/blog/earnout-vs-cash-at-close-imaging-center-sale-tax.jpg',
+    faqs: [
+      { q: 'Is an earnout taxed as capital gain?', a: 'Usually, if it is part of the price for a capital asset such as your shares or goodwill, and it is reported on the installment method as you receive it. Parts can be ordinary income: depreciation recapture in an asset sale (taxed in the year of sale), payments that depend on you staying employed, and imputed interest on late payments.' },
+      { q: 'When do I pay tax on an earnout?', a: 'Generally in the years you receive the payments, under the installment method. Depreciation recapture is the exception: it is taxed in the year of sale even if the money arrives later. You can elect out of the installment method and be taxed up front on the earnout\'s fair market value.' },
+      { q: 'What if the earnout is never paid?', a: 'Under the installment method you were taxed only on the gain in what you received. The basis you hadn\'t yet recovered usually becomes a loss once it is clear nothing more is due; a capital loss can be limited in what it offsets. You still received less cash than the headline price, which is the bigger cost.' },
+      { q: 'Is all-cash always better than an earnout?', a: 'No. An earnout can bridge a real disagreement about value, especially for a center whose newest growth hasn\'t shown up in the trailing numbers yet. Compare offers on likely after-tax cash by year and on who controls the result.' }
+    ]
+  },
+  'payer-contract-amendment-imaging-center': {
+    file: '/content/blogs/payer-contract-amendment-imaging-center.md',
+    title: 'Should You Sign That Payer Contract Amendment?',
+    date: '2026-12-21',
+    author: 'Gerrit Disbergen, EA',
+    excerpt: 'A payer amendment that sounds like a raise can be a cut where your volume is. Here is how an imaging owner models an amendment by CPT code, which clauses move cash besides the rate, and how to decide whether to sign, counter or walk away.',
+    categories: ['Healthcare Finance'],
+    readTime: '8 min read',
+    featuredImage: '/images/blog/payer-contract-amendment-imaging-center.jpg',
+    faqs: [
+      { q: 'Is a percentage-of-Medicare contract good for an imaging center?', a: 'It depends on your current rates and your mix of exams. It also ties your income to Medicare\'s annual changes, which can go down. Model it by CPT code against your own volume before deciding.' },
+      { q: 'What data do I need to evaluate a payer amendment?', a: 'Twelve months of that payer\'s claims by CPT code and component, the current and proposed rate for each code, your collection rate on that payer, and your cost per scan by modality.' },
+      { q: 'Can I negotiate a payer contract amendment?', a: 'Often, yes, especially if the payer\'s members are a meaningful share of your schedule or you serve an area where they need access. Specific, numbers-based requests (a carve-out, a floor, a later start date) work better than a general refusal.' },
+      { q: 'What happens if I don\'t sign?', a: 'That depends on the existing contract. The payer may keep the current terms until the contract renews, or give notice to end it. Read the termination and amendment clauses, and model the effect of leaving the network before you decide.' }
     ]
   },
   'billing-company-behind-what-to-do': {

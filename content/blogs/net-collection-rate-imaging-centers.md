@@ -101,7 +101,7 @@ Industry medians run materially below the adjudicated-class targets at operators
 2. **Reconcile adjustments monthly.** "Contractual adjustment" is where lazy write-offs hide. Every adjustment should map to a contract term, a statute, or a documented yield policy — anything else is a collections failure being re-labeled.
 3. **Start cohort tracking on PIP and LOP now.** Even a simple date-of-service × collection-month grid in a spreadsheet builds the vintage curves you'll want in every future lender and buyer conversation.
 4. **Work the denial queue by dollars, not date.** A 96% NCR operation is usually distinguished from a 91% one by whether six-week-old high-dollar denials get reworked before timely-filing kills them.
-5. **Put NCR next to DSO on the monthly scorecard.** DSO measures speed; NCR measures completeness. A billing operation can look fast while leaking, or slow while airtight — you need both numbers to know which conversation to have. (And if your billing fee debate is stuck on rate, read [Your Billing Company Costs 6%. Slow Collections Cost 10x That.](/blog/medical-billing-fees-vs-collections-dso))
+5. **Put NCR next to DSO on the monthly scorecard.** DSO measures speed; NCR measures completeness. A billing operation can look fast while leaking, or slow while airtight — you need both numbers to know which conversation to have. (And if your billing fee debate is stuck on rate, read [Medical Billing Fees: What They Cost and Should Buy](/blog/medical-billing-fees-vs-collections-dso))
 
 ## The Bottom Line
 
