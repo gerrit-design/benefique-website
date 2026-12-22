@@ -29,7 +29,7 @@ So a buyer will call. The number they open with is not the number you will get.
 
 Owners think a sale is one number times one multiple. It is three numbers, and they fall in sequence:
 
-1. **The headline** — the price in the Letter of Intent (LOI). It is non-binding, it is usually the top of the range, and its real job is to win your exclusivity.
+1. **The headline** — the price in the Letter of Intent (LOI). Its price and deal terms are usually non-binding, though clauses such as exclusivity (the no-shop) and confidentiality usually do bind you from signing. The price is usually the top of the range, and its real job is to win your exclusivity.
 2. **The cleared price** — what survives diligence, after the buyer reconstructs your earnings and applies a multiple to *that*.
 3. **The cash at close** — what actually hits your account after rollover equity, earnout, and escrow are carved out of the cleared price.
 
@@ -61,7 +61,7 @@ That spread *is* the roll-up: a buyer acquires your single center in the ~4–7x
 
 The sale process has a predictable shape, and the leverage shifts at a specific moment.
 
-1. **The LOI.** A buyer offers an attractive headline number. It is non-binding by design; its job is less to set the final price than to win your **exclusivity** and frame the deal.
+1. **The LOI.** A buyer offers an attractive headline number. Its price and deal terms are non-binding by design, but the exclusivity and confidentiality clauses usually bind you from the day you sign, so read which clauses the LOI lists as binding. Its job is less to set the final price than to win your **exclusivity** and frame the deal.
 2. **The no-shop.** You sign, agreeing not to talk to other buyers — typically for 30–90 days, with PE buyers pushing the longer end. The moment you do, the competing bids leave the room and your leverage transfers to the buyer ([Newport LLC](https://newportllc.com/blog/avoiding-a-re-trade-in-an-ma-transaction)).
 3. **Diligence and Quality of Earnings.** The buyer reconstructs your earnings line by line. Normalized-EBITDA / QofE work is where reported profit meets defensible profit, and where price gets reset ([Morgan & Westfield, QofE guide](https://morganandwestfield.com/knowledge/quality-of-earnings-in-ma/)).
 4. **The reset.** Findings become price adjustments, or value gets pushed into contingent structure.
@@ -94,6 +94,25 @@ The most misread term is **rollover equity**. Done well, it is a genuine "second
 - After ~20% rollover and an earnout, the **cash at close** might be **~$5M**.
 
 The $10M headline was never the deal. Every step there is something you can model — and improve — before a buyer ever runs it.
+
+## Take a Partner or Sell Outright?
+
+A sale is not the only way to take money out or bring in help. Owners usually choose among four structures:
+
+| Option | Cash now | Your control after | Upside later | What to watch |
+|---|---|---|---|---|
+| **Sell 100%** | Most | None, beyond any transition role | None | Earnout and escrow terms; employment and non-compete terms |
+| **Sell a majority, roll over the rest** | Most of it | Minority; the buyer runs it | Your rolled stake when the platform sells again | The sponsor's timeline, your rights as a minority holder, and the rules for selling your stake |
+| **Sell a minority stake to an investor** | Some | You stay in control | Most of it stays yours | Usually a lower price per share than in a control sale; investor protections and veto rights; the investor's exit date |
+| **Joint venture with a hospital or radiology group** | Little or some | Shared | Shared | Governance, who supplies referrals, and regulatory review |
+
+Three questions usually decide it:
+
+1. **What do you want in five years:** cash, time, control, or a growing business without the day-to-day?
+2. **What does the business need:** capital for equipment or new centers, management depth, payer contracts, or referral relationships?
+3. **Who is the partner:** if a partner or investor refers patients to the center, the federal physician self-referral law (Stark) covers imaging. It restricts physicians from referring Medicare and Medicaid patients for MRI, CT, ultrasound and other radiology services to entities they have a financial relationship with, unless an exception applies ([42 U.S.C. § 1395nn](https://www.law.cornell.edu/uscode/text/42/1395nn); [CMS](https://www.cms.gov/medicare/regulations-guidance/physician-self-referral)). The federal anti-kickback statute and state laws can apply too. Structure any referral-source partnership with healthcare counsel before you sign.
+
+Whichever option you choose, the same groundwork raises the price: reconciled numbers by center and modality, documented add-backs, and a clear answer on how the price is paid and taxed. For that last part, see [upfront cash vs earnout, and how each is taxed](/blog/earnout-vs-cash-at-close-imaging-center-sale-tax). [Cash Machine or Exit Machine](/blog/cash-machine-vs-exit-machine) helps decide whether to sell at all.
 
 ## Imaging Is Two Businesses — and Buyers Price the Mix
 
@@ -157,11 +176,14 @@ The number a buyer pays is not the number on your P&L. It is the number that sur
 
 ## Frequently Asked Questions
 
+**Should I take a partner or sell my imaging center outright?**
+It depends on what you want and what the business needs. Selling 100% gives the most cash now and ends your control. Selling a majority with rollover keeps a minority stake for a later sale. Selling a minority stake keeps control but usually at a lower price per share. If the partner refers patients, federal self-referral rules for imaging apply, so involve healthcare counsel early.
+
 **How much is my imaging center worth in 2026?**
 A single center or small tuck-in commonly trades around 4–7x EBITDA — the range RadNet's CFO has said on the record the company pays — while scaled public imaging platforms trade closer to 10–12x trailing EBITDA ([VMG Health](https://vmghealth.com/insights/published-article/imaging-center-valuation-what-is-your-facility-worth/)). Owner-operated centers under about $1M earnings are often priced on a 2–4x SDE multiple instead. The exact number inside the range is decided in diligence, not in the LOI.
 
 **Why does a private-equity buyer lower the price after the LOI?**
-The LOI is a non-binding offer whose main job is to win your exclusivity. Once you sign the no-shop, the diligence and Quality of Earnings team can reset the price using your own add-backs, deferred capex, and revenue-concentration gaps. It is a structural feature of the process, not necessarily bad faith — which is why running your own QofE first removes most of the leverage. (There is no credible survey on how often this happens in company M&A; the 40–60% "retrade" figure often quoted is from commercial real estate, not business sales.)
+The LOI's price and deal terms are usually non-binding (its exclusivity and confidentiality clauses usually are binding), and its main job is to win your exclusivity. Once you sign the no-shop, the diligence and Quality of Earnings team can reset the price using your own add-backs, deferred capex, and revenue-concentration gaps. It is a structural feature of the process, not necessarily bad faith — which is why running your own QofE first removes most of the leverage. (There is no credible survey on how often this happens in company M&A; the 40–60% "retrade" figure often quoted is from commercial real estate, not business sales.)
 
 **What deal terms matter besides the multiple when selling an imaging center?**
 Cash at close, rollover equity (~10–30%), earnout (about a third of deals, median ~43% of the closing payment), escrow/holdback (~1% of value, or a small RWI retention), the working-capital peg, reps and warranties, and the employment agreement plus non-compete. A 5–6x headline can leave materially less than that as certain cash at close, with the rest contingent or illiquid.

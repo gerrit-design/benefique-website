@@ -15,9 +15,9 @@ keywords: "radiology accounts receivable, radiology line of credit, gross collec
 
 **Quick answer:** To reduce radiology accounts receivable, first find where the money is stuck: match completed scans to claims and claims to deposits. Then split the aging report by payer class, work denials by dollar value before filing deadlines close, book contractual allowances when claims go out so the aging shows expected cash, run LOP and personal-injury A/R as its own book, and measure success in deposits, not in a smaller aging total. Much of the 120+ day balance in a Florida practice is normal: a 25–35% gross collection rate (cash ÷ billed charges) and LOP settlement timing explain it, and that is what your bank needs to see explained.
 
-Most radiology practice owners lose pricing on their lines of credit because their banker has never been taught what a chargemaster is. The gross A/R on your aging report is not your expected cash, and the 120+ day bucket is not a collection problem — both are structural features of how healthcare billing works. If your credit team is applying a commercial-A/R borrowing base to your radiology receivables, they are mispricing you.
+Most radiology practice owners lose pricing on their lines of credit because their banker has never been taught what a chargemaster is. The gross A/R on your aging report is not your expected cash, and a large 120+ day bucket is not automatically a collection problem — much of it can be a structural feature of how healthcare billing works. If your credit team is applying a commercial-A/R borrowing base to your radiology receivables, they are mispricing you.
 
-> **Key Takeaway:** Three numbers matter in healthcare banking, not one. Gross charges billed, cash collected, and the gross collection rate between them. For a Florida radiology practice, a 25–35% gross collection rate with 55–60% of gross A/R in 120+ days is *normal and healthy* — it reflects the chargemaster-to-contract spread and the LOP settlement cycle, not bad debt. Your job as the borrower is to translate the aging report into that framework before the credit committee applies the wrong formula to it.
+> **Key Takeaway:** Three numbers matter in healthcare banking, not one. Gross charges billed, cash collected, and the gross collection rate between them. For a Florida radiology practice, a 25–35% gross collection rate with 55–60% of gross A/R in 120+ days *can be* normal: it can reflect the chargemaster-to-contract spread and the LOP settlement cycle rather than bad debt. Whether it is depends on three checks: payments close to the allowed amounts payer by payer, each payer class aging within its own normal cycle, and LOP balances that actually turn into cash. Your job as the borrower is to translate the aging report into that framework before the credit committee applies the wrong formula to it.
 
 
 ## Where to Start: Questions for Your Billing Company
@@ -45,7 +45,7 @@ This means the three numbers a radiology banker actually needs to see are:
 | **Cash collected** | Actual deposits from operating account | The real revenue line |
 | **Gross collection rate** | Cash collected ÷ gross charges | The only KPI that matters |
 
-Everything else — the aging buckets, the 120+ concentration, the LOP balance — is downstream of these three. If the first three numbers are stable and the ratio between them is consistent with industry benchmarks, your A/R is working correctly, regardless of what the aging visual looks like.
+Everything else — the aging buckets, the 120+ concentration, the LOP balance — is downstream of these three. Stable numbers here are necessary but not enough: a billing company that leaks the same share every month also looks stable. Before calling the A/R healthy, check payments against allowed amounts by payer, the aging by payer class, and how much LOP paper actually settles.
 
 ## How a Radiology Chargemaster Actually Works
 
@@ -72,11 +72,11 @@ For a Florida radiology practice, typical gross collection rate ranges by payer 
 
 *LOP-heavy practices show a mechanically lower current-period gross collection rate because charges are recognized immediately but cash realizes over a 12–36 month settlement window. On a steady-state multi-year basis, the economics are similar — the timing is just stretched.
 
-A practice running at a 30% gross collection rate is not collecting "30 cents on the dollar." It is *billing at 3.3x the realized rate* and collecting every dollar the contracts entitle it to. Don't confuse it with the net collection rate (payments ÷ the amounts payers allowed), which should sit close to 100%; our [net collection rate guide](/blog/net-collection-rate-imaging-centers) explains the difference. The ranges above are what we see in Florida imaging, not a published standard; what matters most to a lender is that the rate is stable month to month.
+A practice running at a 30% gross collection rate is not collecting "30 cents on the dollar." It is *billing at 3.3x the realized rate*. Whether it collects every dollar the contracts entitle it to is a separate question. Don't confuse it with the net collection rate (payments ÷ the amounts payers allowed), which should sit close to 100%; our [net collection rate guide](/blog/net-collection-rate-imaging-centers) explains the difference. The ranges above are what we see in Florida imaging, not a published standard; a lender will want the rate to be stable month to month, alongside a net collection rate close to 100%.
 
 ## Reading a Radiology Aging Report by Payer Class
 
-Once the gross collection rate frames the top-line economics, the aging report starts making sense when you read it by payer class rather than by aging bucket. Different payers settle on completely different cycles, and a healthy A/R will always have *something* sitting in 120+ days regardless of how well the billing team is running.
+Once the gross collection rate frames the top-line economics, the aging report starts making sense when you read it by payer class rather than by aging bucket. Different payers settle on completely different cycles, and even a well-run A/R will always have *something* sitting in 120+ days.
 
 Here is how the major payer classes behave in a Florida radiology practice:
 
@@ -89,9 +89,9 @@ Here is how the major payer classes behave in a Florida radiology practice:
 | **Research / Clinical Trial** | 30–60 days | 0–15% | Contracted B2B, behaves like commercial |
 | **Patient / Self-Pay** | 60–120 days | 3–12% | Slowest insurance-style collection |
 
-The 120+ concentration you see on the aging report is driven almost entirely by the LOP segment. An imaging center with 40% LOP in its A/R will show something like 55–60% in 120+ days no matter how well the billing team is running, because LOP settlements take one to three years to clear through the personal injury litigation cycle. That is not a collection problem. That is the settlement calendar of the Florida plaintiffs' bar.
+The 120+ concentration you see on the aging report is driven almost entirely by the LOP segment. An imaging center with 40% LOP in its A/R can show something like 55–60% in 120+ days even when billing runs well, because LOP settlements take one to three years to clear through the personal injury litigation cycle. That is the settlement calendar of the Florida plaintiffs' bar, not necessarily a collection problem; the test is whether the LOP tail settles at the rates your history shows.
 
-A banker looking at this report without the payer-class overlay will see "58% over 120 days" and apply a 50% borrowing-base haircut. The same banker looking at the report *with* the overlay will see a healthy, diversified receivable book with a long-tail asset class that happens to carry 12-to-36-month duration. Those are two completely different credit conclusions from identical data.
+A banker looking at this report without the payer-class overlay will see "58% over 120 days" and apply a 50% borrowing-base haircut. The same banker looking at the report *with* the overlay can see a diversified receivable book with a long-tail asset class that happens to carry 12-to-36-month duration. Those are two completely different credit conclusions from identical data.
 
 ## LOP Counterparty Quality: Why 120+ Days Is Not Stale Paper
 
@@ -122,9 +122,11 @@ Pull the last twelve months of operating-account deposits. Compute the standard 
 | CV Range | What It Means |
 |---|---|
 | **Under 20%** | Exceptional stability; credit committee dream |
-| **20–30%** | Healthy, normal range for a well-run practice |
+| **20–30%** | Typical range for a well-run practice |
 | **30–40%** | Acceptable but monitor for payer concentration or seasonality |
 | **Over 40%** | Real question worth investigating |
+
+These bands are our working guide, not a published standard. Stable deposits show the cash is predictable; they don't show it is complete. Pair the stability number with payments against allowed amounts by payer.
 
 A practice running at 21% CV on its monthly cash has a more predictable revenue line than most commercial businesses. A line of credit sized against that cash stream — at any reasonable multiple — is a much cleaner credit decision than a borrowing-base formula applied to a long-tailed receivable. If the credit team has not asked for monthly cash CV, hand it to them anyway.
 
@@ -166,13 +168,13 @@ One South Florida imaging center we worked with went into a line-of-credit conve
 Find where the money is stuck first: match completed scans to claims and claims to deposits. Then split the aging by payer class, work denials by dollar value before filing deadlines close, book contractual allowances when claims go out, run LOP A/R as its own book, and measure the result in deposits rather than a smaller aging total.
 
 **Why is most of my radiology A/R in the 120+ day bucket?**
-Because of how healthcare billing works, not because of a collection problem. The 120+ concentration is driven almost entirely by the Letter of Protection segment, which settles on a 12-to-36-month cycle through the personal injury litigation process. A practice with 35–45% LOP in its A/R will normally show 55–60% in 120+ days even with a perfectly run billing operation.
+Often because of how healthcare billing works rather than a collection problem. In LOP-heavy practices, the 120+ concentration is driven mostly by the Letter of Protection segment, which settles on a 12-to-36-month cycle through the personal injury litigation process. A practice with 35–45% LOP in its A/R can show 55–60% in 120+ days even when billing runs well. Check that each payer class is within its own normal cycle and that the LOP balances actually settle.
 
 **What is a good gross collection rate for a radiology practice?**
-For a Florida radiology practice, a 25–35% gross collection rate is the normal range, depending on payer mix. The absolute number matters less than the stability: a practice holding a consistent gross collection rate over twelve rolling months is performing correctly, even if the number looks "low" compared to commercial business expectations. Stability, not magnitude, is the billing health indicator.
+In Florida radiology we typically see a 25–35% gross collection rate (cash collected ÷ billed charges), depending on payer mix. A low number is not by itself a warning, and a stable one is not by itself proof. Check it alongside the net collection rate (payments ÷ allowed amounts, which should be close to 100%) and the aging by payer class.
 
 **Is LOP (Letter of Protection) A/R actually collectible?**
-Usually, when it sits with established personal-injury firms that have a record of settling and paying providers. Show that record from your own data, firm by firm. The issue is not collectibility — it is the 12-to-36-month duration, which means charges are recognized immediately but cash realizes over the settlement cycle.
+Usually, when it sits with established personal-injury firms that have a record of settling and paying providers. Show that record from your own data, firm by firm. The main issue is usually the 12-to-36-month duration, which means charges are recognized immediately but cash realizes over the settlement cycle.
 
 **How should I explain healthcare A/R to my commercial banker?**
 Send the aging report with a one-page translation memo covering six things: a chargemaster explainer, a payer-class breakdown, an LOP counterparty table, a twelve-month cash run rate with coefficient of variation, any specialty receivables segmented out, and raw enough data for the credit team to run their own DSCR calculation. Do not compute the DSCR for them — they prefer to run it themselves on inputs they trust.
